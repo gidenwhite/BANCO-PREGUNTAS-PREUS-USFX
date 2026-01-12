@@ -1,0 +1,371 @@
+﻿id;question;option_a;option_b;option_c;option_d;answer_letter
+1;¿Cuál es la principal diferencia entre la teoría de Lamarck y la de Darwin sobre la evolución?;Lamarck propuso la selección natural y Darwin el uso y desuso;Darwin propuso que las características adquiridas se heredan;Lamarck sostuvo que los rasgos adquiridos por uso se heredan mientras Darwin propuso la selección natural de variaciones heredables;Ambos propusieron la misma teoría pero en diferentes épocas;C
+2;¿Qué proceso metabólico implica la ruptura de enlaces químicos y liberación de energía almacenada en ATP?;Anabolismo;Catabolismo;Fotosíntesis;Homeostasis;B
+3;En la nomenclatura binomial de Linneo ¿cómo se escribe correctamente el nombre científico del perro?;canis familiaris;Canis Familiaris;Canis familiaris;CANIS FAMILIARIS;C
+4;¿Cuál de las siguientes NO es una evidencia científica de la evolución?;Registro fósil;Biogeografía;Generación espontánea;Embriología comparada;C
+5;¿Qué tipo de reproducción asexual ocurre cuando una célula se divide en dos células hijas idénticas?;Gemación;Fragmentación;Fisión binaria;Esporulación;C
+6;¿Cuál es la unidad básica de clasificación taxonómica según el sistema de Linneo?;Género;Familia;Especie;Orden;C
+7;Según la teoría quimiosintética de Oparin-Haldane ¿qué nombre recibieron los mares primitivos donde se formaron los primeros compuestos orgánicos?;Océano primordial;Caldo primitivo;Sopa prebiótica;Agua ancestral;B
+8;¿Qué reino está constituido por organismos procariotas que viven en ambientes extremos como aguas con altas concentraciones de sales?;Eubacteria;Archaea;Protozoa;Chromista;B
+9;En el neodarwinismo ¿cuál es la unidad fundamental donde ocurren los cambios evolutivos?;La célula;El gen;El organismo;La población;B
+10;¿Qué proceso permite a los organismos mantener relativamente constantes sus condiciones internas a pesar de cambios externos drásticos?;Metabolismo;Homeostasis;Irritabilidad;Adaptación;B
+11;¿Cuál de las siguientes características distingue al Reino Chromista?;Organismos procariotas sin núcleo;Organismos con algún tipo de cubierta rígida y fototropía;Organismos exclusivamente heterótrofos;Organismos con pared celular de celulosa;B
+12;¿Qué experimento demostró que las moscas no se generaban espontáneamente de la carne en putrefacción?;Experimento de Louis Pasteur con matraces de cuello de cisne;Experimento de Francesco Redi con frascos tapados;Experimento de Oparin con atmósfera primitiva;Experimento de Miller-Urey;B
+13;¿En qué fase del método científico se utiliza principalmente la estadística?;Observación;Formulación de hipótesis;Análisis de resultados;Experimentación;C
+14;¿Qué tipo de fecundación ocurre cuando el macho deposita sus gametos en el cuerpo de la hembra?;Fecundación externa;Fecundación cruzada;Fecundación interna;Autofecundación;C
+15;¿Cuál es la principal fuente de energía que sostiene prácticamente toda la vida en la Tierra?;El calor geotérmico;La luz del Sol;Las reacciones químicas del suelo;La energía nuclear;B
+16;¿Qué rama de la biología estudia las interacciones entre los seres vivos y su medio ambiente?;Fisiología;Etología;Ecología;Biogeografía;C
+17;¿Qué término describe la condición en la cual un individuo posee sistemas reproductores masculinos y femeninos?;Partenogénesis;Hermafroditismo;Dimorfismo sexual;Reproducción alternante;B
+18;¿Cuál de los siguientes niveles de organización está formado por poblaciones de diversas especies que interactúan?;Ecosistema;Comunidad;Biosfera;Población;B
+19;¿Qué tipo de organismos se denominan heterótrofos?;Los que producen su propio alimento mediante fotosíntesis;Los que obtienen energía alimentándose de otros organismos;Los que realizan quimiosíntesis;Los que solo realizan respiración anaeróbica;B
+20;Según la teoría de la panspermia ¿cómo llegó la vida a la Tierra?;Se originó en los océanos primitivos;Fue creada por fuerzas divinas;Llegó desde el espacio exterior en meteoritos o cometas;Surgió espontáneamente de la materia inerte;C
+21;¿Qué proceso de la reproducción sexual consiste en la formación de gametos haploides a través de la meiosis?;Fecundación;Gametogénesis;Desarrollo embrionario;Partenogénesis;B
+22;¿Cuál es el dominio que incluye a los reinos Protozoa Chromista Fungi Plantae y Animalia?;Archaea;Eubacteria;Eukarya;Monera;C
+23;¿Qué principio de la teoría de Darwin establece que en cada generación se produce más descendencia de la que puede sobrevivir?;Lucha por la supervivencia;Variaciones heredables;Sobreproducción;Selección natural;C
+24;¿Qué tipo de adaptación se refiere a funciones internas del organismo?;Adaptación estructural;Adaptación fisiológica;Adaptación conductual;Adaptación morfológica;B
+25;¿Cuál de las siguientes NO es una categoría taxonómica principal?;Especie;Dominio;Tejido;Familia;C
+26;¿Qué científico refutó completamente la teoría de la generación espontánea en el siglo XIX?;Francesco Redi;Aristóteles;Louis Pasteur;Alexander Oparin;C
+27;¿Cómo se denominan las estructuras llamadas agregados moleculares que según Oparin dieron origen a las primeras células?;Protobiontes;Coacervados;Micelas;Liposomas;B
+28;¿Qué tipo de reproducción asexual se observa en las levaduras?;Fisión binaria;Esporulación;Gemación;Fragmentación;C
+29;¿Cuál es la característica que define a una especie biológica?;Organismos que comparten el mismo hábitat;Organismos similares que pueden reproducirse y tener descendencia fértil;Organismos con la misma apariencia física;Organismos del mismo género;B
+30;¿Qué gas NO estaba presente en la atmósfera primitiva según la teoría quimiosintética?;Metano;Oxígeno;Amoníaco;Vapor de agua;B
+31;¿Qué rama de la biología se encarga de clasificar los seres vivos en grupos o jerarquías?;Ecología;Taxonomía;Fisiología;Etología;B
+32;¿En qué consiste el desarrollo según las características de los seres vivos?;Aumento del tamaño celular únicamente;Incremento del número de células exclusivamente;Cambios cualitativos y funcionales como la diferenciación celular;Proceso de reproducción celular;C
+33;¿Qué tipo de organismos del Reino Bacteria son autótrofos quimiosintéticos?;Los que realizan fotosíntesis;Los que obtienen energía de la descomposición de sustancias inorgánicas;Los que se alimentan de materia orgánica;Los que viven en simbiosis;B
+34;¿Cuál es la principal ventaja de la reproducción sexual sobre la asexual?;Mayor velocidad reproductiva;Producción de mayor número de descendientes;Generación de variabilidad genética;No requiere búsqueda de pareja;C
+35;¿Qué disciplina estudia las relaciones evolutivas de parentesco entre las especies?;Taxonomía;Sistemática;Anatomía comparada;Paleontología;B
+36;¿Qué característica comparten todos los organismos vivos según la biología molecular?;Código genético universal;Mismo número de cromosomas;Idéntica estructura celular;Mismo tipo de reproducción;A
+37;¿Qué tipo de arqueas viven en ambientes con temperaturas cercanas al punto de ebullición?;Metanógenas;Halófilas;Termófilas;Acidófilas;C
+38;¿Cuál es el mecanismo principal de adaptación evolutiva propuesto por Darwin?;Uso y desuso de órganos;Herencia de características adquiridas;Selección natural;Mutación dirigida;C
+39;¿Qué proceso implica la unión de moléculas sencillas para formar moléculas complejas con acumulación de energía?;Catabolismo;Metabolismo;Anabolismo;Respiración;C
+40;¿Qué tipo de reproducción asexual permite a organismos como la estrella de mar regenerarse?;Gemación;Fragmentación;Fisión binaria;Partenogénesis;B
+41;¿En qué reino se clasifican las diatomeas y algas pardas?;Protozoa;Chromista;Plantae;Fungi;B
+42;¿Qué característica define a los organismos autótrofos fotosintéticos?;Obtienen energía de otros organismos;Captan energía de la luz y la almacenan en moléculas como azúcares;Se alimentan de materia en descomposición;Realizan quimiosíntesis;B
+43;¿Cuál es la diferencia principal entre fisión binaria y gemación?;La fisión produce células idénticas la gemación produce protuberancias;La fisión ocurre en eucariotas la gemación en procariotas;La fisión es sexual la gemación es asexual;La fisión requiere oxígeno la gemación no;A
+44;¿Qué evidencia evolutiva se basa en la comparación de similitudes y diferencias estructurales entre especies?;Registro fósil;Anatomía comparada;Biología molecular;Biogeografía;B
+45;¿Qué término describe la capacidad de los organismos para detectar y responder a estímulos del ambiente?;Homeostasis;Metabolismo;Irritabilidad biológica;Adaptación;C
+46;¿Cuál es la principal fuente de variación genética en la síntesis moderna de la evolución?;Uso y desuso de órganos;Mutaciones y recombinación genética;Características adquiridas;Adaptación al medio;B
+47;¿Qué científico propuso el sistema de tres dominios para clasificar los organismos?;Carl Linneo;Charles Darwin;Carl Woese;Robert Whittaker;C
+48;¿Qué tipo de reproducción involucra la formación de nuevos individuos a partir de óvulos no fecundados?;Gemación;Fragmentación;Partenogénesis;Esporulación;C
+49;¿Cuál de las siguientes afirmaciones describe mejor el concepto de evolución biológica?;Cambios en un individuo durante su vida;Modificación de la composición genética de una población a lo largo de generaciones;Desarrollo embrionario de un organismo;Adaptación inmediata al ambiente;B
+50;¿Qué nivel de organización ecológica incluye toda la superficie del planeta Tierra habitada por seres vivos?;Ecosistema;Comunidad;Población;Biosfera;D
+51;¿Qué término describe la capacidad de los organismos para responder a cambios del ambiente?;Homeostasis;Excitabilidad;Metabolismo;Fototropismo;B
+52;¿Qué tipo de receptores detectan estímulos relacionados con la posición de las extremidades y la orientación del cuerpo en el espacio?;Exterorreceptores;Interorreceptores;Propioceptores;Mecanorreceptores;C
+53;¿Cuál es la principal diferencia entre tropismos y nastias en plantas?;Los tropismos son permanentes y las nastias temporales;Los tropismos relacionan dirección del estímulo con dirección del movimiento mientras las nastias no;Los tropismos son respuestas químicas y las nastias son físicas;Los tropismos ocurren en raíces y las nastias en hojas;B
+54;¿Qué tipo de receptores se encuentran en la retina del ojo de los vertebrados?;Quimiorreceptores;Fotorreceptores;Mecanorreceptores;Termorreceptores;B
+55;¿Cómo se denomina el movimiento de crecimiento vegetal en respuesta a la humedad?;Hidrotropismo;Geotropismo;Fototropismo;Quimiotropismo;A
+56;¿Qué estructuras captan los estímulos del medio y los traducen en señales eléctricas?;Moduladores;Efectores;Receptores;Neurotransmisores;C
+57;¿Cuál es el tipo de nastia que responde a vibraciones o golpes?;Tigmonastia;Sismonastia;Termonastia;Fotonastia;B
+58;¿Qué tipo de receptores captan estímulos dolorosos provocados por lesiones en los tejidos?;Nociceptores;Termorreceptores;Propioceptores;Mecanorreceptores;A
+59;¿Qué órgano se encarga de descifrar procesar y elaborar una respuesta ante un estímulo?;Receptor;Modulador;Efector;Transmisor;B
+60;¿Cuál es la principal estructura celular que recibe estímulos del entorno?;Núcleo;Mitocondria;Membrana plasmática;Retículo endoplásmico;C
+61;¿Qué tipo de tropismo se considera negativo cuando el órgano crece en dirección contraria al estímulo?;Fototropismo negativo;Hidrotropismo positivo;Geotropismo positivo;Quimiotropismo negativo;A
+62;¿Qué proteínas están involucradas en la contracción de células musculares?;Hemoglobina y mioglobina;Actina y miosina;Colágeno y elastina;Queratina y fibrina;B
+63;¿Cuál de los siguientes NO es un tipo de estímulo físico?;Lumínico;Gravitacional;Oloroso;Vibratorio;C
+64;¿Qué tipo de respuesta ocurre cuando una glándula produce y libera una sustancia como resultado de un estímulo?;Respuesta motora;Respuesta secretora;Respuesta sensitiva;Respuesta refleja;B
+65;¿Dónde se localizan los receptores que detectan olores en los seres humanos?;Lengua;Piel;Cavidad nasal;Oído interno;C
+66;¿Qué mecanismo de respuesta celular resulta de una cadena de señales que activan genes específicos para especializar la célula?;Proliferación;Apoptosis;Diferenciación;Contracción;C
+67;¿Cuál es el nombre del proceso controlado de muerte celular programada?;Necrosis;Mitosis;Apoptosis;Meiosis;C
+68;¿Qué tipo de receptores perciben estímulos que se originan dentro del organismo como la presión sanguínea?;Exterorreceptores;Propioceptores;Interorreceptores;Fotorreceptores;C
+69;¿Qué tipo de nastia responde ante cambios de temperatura en las plantas?;Fotonastia;Tigmonastia;Termonastia;Sismonastia;C
+70;¿Qué sustancias producidas por células se transportan por la sangre para transmitir información a células blanco?;Neurotransmisores;Hormonas;Enzimas;Antígenos;B
+71;¿Cuál es el término que describe el movimiento de células eucariotas mediante la formación de pseudópodos?;Movimiento flagelar;Movimiento ameboide;Movimiento ciliar;Movimiento contráctil;B
+72;¿Qué tipo de fototropismo presenta el tallo de una planta que crece hacia la luz?;Fototropismo negativo;Fototropismo positivo;Fototropismo lateral;Fototropismo neutro;B
+73;¿En qué ubicación se encuentran principalmente los mecanorreceptores en el cuerpo humano?;Solo en el cerebro;En piel músculos articulaciones tendones y oído;Únicamente en la retina;Solo en la cavidad nasal;B
+74;¿Qué tipo de movimiento vegetal NO tiene relación entre la dirección del estímulo y la dirección del movimiento?;Tropismo;Nastia;Tactismo;Gravitropismo;B
+75;¿Cuál es la función principal de los neurotransmisores?;Regular la temperatura corporal;Comunicar células del sistema nervioso;Almacenar energía celular;Formar estructuras de soporte;B
+76;¿Qué tipo de respuesta permite a los animales desplazarse buscar alimento y huir de depredadores?;Respuesta secretora;Respuesta motora;Respuesta sensorial;Respuesta hormonal;B
+77;¿Dónde se localizan los propioceptores en el cuerpo?;Solo en la piel;En músculos articulaciones y canales semicirculares del oído;Únicamente en el sistema digestivo;Solo en el cerebro;B
+78;¿Qué ejemplo representa una respuesta secretora en animales?;La contracción muscular al correr;La secreción de adrenalina ante peligro;El parpadeo ante luz intensa;El movimiento de la mano;B
+79;¿Qué tipo de tropismo dirige el crecimiento de las raíces hacia abajo por efecto de la gravedad?;Fototropismo positivo;Geotropismo positivo;Hidrotropismo negativo;Tigmotropismo positivo;B
+80;¿Cuál de las siguientes estructuras NO es considerada un órgano de los sentidos en humanos?;Ojos;Oídos;Hígado;Lengua;C
+81;¿Qué tipo de receptores detectan presión tacto y vibración?;Termorreceptores;Quimiorreceptores;Mecanorreceptores;Fotorreceptores;C
+82;¿Qué ocurre cuando un bebé succiona el pezón de la madre según el documento?;Se produce una respuesta motora en el bebé;La glándula mamaria aumenta la producción de leche;Se activan los fotorreceptores;Se genera un tropismo positivo;B
+83;¿Cuál es la característica principal de los receptores según su especialización?;Responden a cualquier tipo de estímulo;Solo reaccionan ante un tipo específico de estímulo;Funcionan únicamente de noche;Requieren energía externa para activarse;B
+84;¿Qué tipo de estímulo captan los quimiorreceptores?;Presión y tacto;Luz y radiación;Olores y sabores;Temperatura y calor;C
+85;¿Cuál es el nombre del movimiento vegetal en respuesta al contacto físico?;Fototropismo;Hidrotropismo;Tigmotropismo;Quimiotropismo;C
+86;¿Qué componentes celulares actúan como receptores para detectar estímulos específicos?;Lípidos;Proteínas;Carbohidratos;Ácidos nucleicos;B
+87;¿Qué tipo de desplazamiento celular ocurre cuando las células se alejan del estímulo?;Desplazamiento positivo;Desplazamiento negativo;Desplazamiento neutro;Desplazamiento lateral;B
+88;¿En qué consiste la fotonastia en las plantas?;Respuesta al contacto físico;Reacción ante variaciones en la intensidad de la luz;Respuesta a sustancias químicas;Movimiento por gravedad;B
+89;¿Qué estructura del sistema nervioso comunica los centros de procesamiento con los órganos efectores?;Hormonas;Nervios;Receptores;Glándulas;B
+90;¿Dónde se encuentran los receptores intracelulares que responden a señales específicas?;Solo en la membrana plasmática;En el citoplasma o el núcleo;Únicamente en el exterior de la célula;Solo en los ribosomas;B
+91;¿Qué mecanismo de respuesta celular implica un aumento en el número de células?;Diferenciación;Apoptosis;Proliferación;Secreción;C
+92;¿Cuál es la función de la irritabilidad biológica?;Eliminar células dañadas;Permitir responder a cambios del ambiente;Regular la temperatura interna;Producir hormonas;B
+93;¿Qué órganos ejecutan las respuestas ante un estímulo en los animales?;Receptores;Moduladores;Efectores;Transmisores;C
+94;¿Qué tipo de termorreceptores existen en los vertebrados según el documento?;Solo receptores de calor;Receptores específicos para el calor y otros para el frío;Solo receptores de frío;Receptores que no distinguen temperatura;B
+95;¿Cuál es un ejemplo de respuesta secretora en vegetales?;Fototropismo del tallo;Producción de resina néctar o látex;Crecimiento de raíces hacia abajo;Cierre de estomas por sequía;B
+96;¿Qué término describe el movimiento de orientación de órganos vegetales en relación directa con la dirección del estímulo?;Nastia;Tropismo;Tactismo;Reflejo;B
+97;¿Qué ventaja proporciona a los animales la capacidad de desplazarse comparado con las plantas?;Pueden realizar fotosíntesis más eficientemente;Pueden buscar alimento huir de depredadores y refugiarse;Tienen mayor capacidad de reproducción asexual;Pueden sintetizar más hormonas;B
+98;¿Dónde se procesan e interpretan los estímulos captados por los receptores en los animales?;En los órganos efectores;En el cerebro o ganglios nerviosos;En los músculos;En las glándulas;B
+99;¿Qué caracteriza a un geotropismo negativo en plantas?;El órgano crece hacia abajo siguiendo la gravedad;El órgano crece hacia arriba en contra de la gravedad;El órgano no responde a la gravedad;El órgano crece horizontalmente;B
+100;¿Cuál es la finalidad de la apoptosis en el organismo?;Aumentar el número de células;Eliminar células dañadas o infectadas protegiendo al organismo;Producir más hormonas;Facilitar la reproducción celular;B
+101;¿Qué porcentaje aproximado de la materia viva está constituido por carbono hidrógeno oxígeno y nitrógeno?;75%;85%;96%;100%;C
+102;¿Cuál es la principal razón por la que el agua tiene un calor específico muy elevado?;Su capacidad de disolver sustancias;La energía se emplea primero en romper puentes de hidrógeno antes de acelerar el movimiento molecular;Su alta tensión superficial;Su polaridad molecular;B
+103;¿Qué tipo de enlace une a dos aminoácidos entre sí en la formación de proteínas?;Enlace glucosídico;Enlace peptídico;Enlace fosfodiéster;Puente de hidrógeno;B
+104;¿Cuál es el monosacárido más abundante utilizado como fuente de energía en la mayoría de los organismos?;Fructosa;Ribosa;Galactosa;Glucosa;D
+105;¿Qué propiedad del agua resulta de la combinación de fuerzas adhesivas y cohesivas?;Polaridad;Capilaridad;Poder disolvente;Calor específico;B
+106;¿Cuántos átomos de carbono contiene una hexosa?;Tres;Cinco;Seis;Siete;C
+107;¿Qué polisacárido constituye aproximadamente el 90% del algodón?;Almidón;Glucógeno;Celulosa;Quitina;C
+108;¿Cuál de los siguientes aminoácidos NO es esencial para adultos humanos pero sí para niños?;Lisina;Arginina;Triptófano;Metionina;B
+109;¿Qué componente estructural principal forma el esqueleto externo de insectos y cangrejos?;Celulosa;Colágeno;Quitina;Queratina;C
+110;¿Cuál es la diferencia fundamental entre ADN y ARN respecto a sus bases nitrogenadas?;El ADN tiene uracilo y el ARN tiene timina;El ADN tiene timina y el ARN tiene uracilo;El ADN tiene citosina y el ARN no;Ambos tienen las mismas bases;B
+111;¿Qué tipo de ácido graso contiene uno o más enlaces dobles entre átomos de carbono adyacentes?;Ácido graso saturado;Ácido graso insaturado;Ácido graso esencial;Ácido graso trans;B
+112;¿Cuál es la forma de almacenamiento de energía en tejidos animales equivalente al almidón vegetal?;Celulosa;Glucógeno;Maltosa;Amilosa;B
+113;¿Qué mineral interviene en la absorción del hierro y formación de hemoglobina y citocromos?;Magnesio;Calcio;Cobre;Zinc;C
+114;¿Cuál es el nivel de organización proteica que resulta de la interacción de dos o más cadenas polipeptídicas?;Estructura primaria;Estructura secundaria;Estructura terciaria;Estructura cuaternaria;D
+115;¿Qué tipo de moléculas son los fosfolípidos según sus propiedades?;Hidrofílicas;Hidrófobas;Anfipáticas;Apolares;C
+116;¿Cuál es el componente del cartílago derivado de un aminosacárido?;Glucosamina;Galactosamina;N-acetilglucosamina;Quitina;B
+117;¿Qué pentosa es componente del ARN?;Desoxirribosa;Ribosa;Glucosa;Fructosa;B
+118;¿Cuál es la función principal de los triacilgliceroles en los seres vivos?;Estructural de membranas;Reserva de energía;Catalizadores de reacciones;Transmisión de información genética;B
+119;¿Qué tipo de enlace mantiene unidas las dos cadenas de nucleótidos en la molécula de ADN?;Enlaces peptídicos;Puentes de hidrógeno;Enlaces glucosídicos;Enlaces éster;B
+120;¿Cuántos grupos hidroxilo contiene una molécula de glicerol?;Uno;Dos;Tres;Cuatro;C
+121;¿Qué disacárido se compone de una molécula de glucosa y otra de galactosa?;Sacarosa;Maltosa;Lactosa;Celobiosa;C
+122;¿Cuál es el aminoácido más simple que tiene un átomo de hidrógeno como grupo R?;Alanina;Glicina;Valina;Leucina;B
+123;¿Qué forma de almidón es ramificada y más frecuente?;Amilosa;Amilopectina;Glucógeno;Celulosa;B
+124;¿Qué tipo de ARN copia la información genética del ADN y la transporta a los ribosomas?;ARN ribosomal;ARN de transferencia;ARN mensajero;ARN nuclear;C
+125;¿Cuál es la región de la molécula de agua que tiene una carga negativa parcial?;Región del hidrógeno;Región del oxígeno;Región central;No tiene cargas parciales;B
+126;¿Qué bases nitrogenadas en el ADN siempre se unen entre sí mediante puentes de hidrógeno?;Adenina con citosina;Guanina con timina;Adenina con timina;Citosina con timina;C
+127;¿Cuál es el grupo funcional característico de los ácidos grasos?;Grupo amino;Grupo carboxilo;Grupo fosfato;Grupo hidroxilo;B
+128;¿Qué nivel de estructura proteica se representa como un collar de perlas simple y lineal?;Estructura primaria;Estructura secundaria;Estructura terciaria;Estructura cuaternaria;A
+129;¿Qué elemento químico es característico de los grupos funcionales hidrofílicos?;Carbono;Hidrógeno;Oxígeno;Nitrógeno;C
+130;¿Cuál es el polisacárido que forma las paredes celulares de los hongos?;Celulosa;Quitina;Almidón;Glucógeno;B
+131;¿Qué propiedad del agua permite que sus moléculas se adhieran a otros tipos de sustancias?;Cohesión;Adhesión;Capilaridad;Tensión superficial;B
+132;¿Cuántas unidades de glucosa aproximadamente compone la amilopectina?;100;500;1000;5000;C
+133;¿Qué tipo de proteínas aceleran miles de reacciones químicas en un organismo?;Proteínas estructurales;Enzimas;Proteínas de transporte;Anticuerpos;B
+134;¿Cuál es el componente principal junto con proteínas que forma los ribosomas?;ARN mensajero;ARN de transferencia;ARN ribosomal;ADN;C
+135;¿Qué bases nitrogenadas se clasifican como púricas?;Adenina y guanina;Timina y citosina;Citosina y uracilo;Timina y uracilo;A
+136;¿Dónde se almacena principalmente el glucógeno en los vertebrados?;Células adiposas;Células hepáticas y musculares;Células nerviosas;Células epiteliales;B
+137;¿Qué tipo de ácido graso tiende a ser líquido a temperatura ambiente?;Ácido graso saturado;Ácido graso monoinsaturado o poliinsaturado;Ácido graso esencial;Ácido graso trans;B
+138;¿Cuál es la proporción aproximada de átomos en los carbohidratos?;Un carbono por cada hidrógeno y dos oxígenos;Un carbono por cada dos hidrógenos y un oxígeno;Dos carbonos por cada hidrógeno y un oxígeno;Un carbono por cada oxígeno e hidrógeno;B
+139;¿Qué estructura secundaria de las proteínas resulta de enlaces de hidrógeno en la cadena polipeptídica?;Solo estructura globular;Hélice y lámina plegada;Solo estructura fibrilar;Estructura ramificada;B
+140;¿Cuál es la función de la hemoglobina como ejemplo de proteína?;Función enzimática;Función de reserva;Función de transporte;Función estructural;C
+141;¿Qué compuesto biológico importante se puede formar combinando carbohidratos con proteínas?;Fosfolípidos;Glucoproteínas;Nucleótidos;Esteroides;B
+142;¿Cuántos anillos de carbono contiene la estructura básica de un esteroide?;Dos;Tres;Cuatro;Cinco;C
+143;¿Qué mineral participa en la prevención de caries dentales?;Calcio;Flúor;Magnesio;Sodio;B
+144;¿Cuál es la función del ARN de transferencia durante la síntesis de proteínas?;Copiar información del ADN;Transportar aminoácidos al ribosoma;Formar la estructura del ribosoma;Almacenar información genética;B
+145;¿Qué tipo de enlaces unen los nucleótidos en las cadenas de ácidos nucleicos?;Enlaces peptídicos;Enlaces glucosídicos;Enlaces fosfodiéster;Puentes de hidrógeno;C
+146;¿Cuál es la principal diferencia estructural entre amilosa y amilopectina?;La amilosa es ramificada y la amilopectina no;La amilosa no es ramificada y la amilopectina sí;Ambas son ramificadas;Ambas son lineales;B
+147;¿Qué propiedad del agua se entiende como la resistencia de su superficie a romperse?;Adhesión;Capilaridad;Tensión superficial;Poder disolvente;C
+148;¿Cuál de los siguientes NO es un elemento que forma parte de los ácidos nucleicos?;Carbono;Hidrógeno;Azufre;Fósforo;C
+149;¿Qué porcentaje aproximado del peso corporal humano corresponde al agua?;50%;60%;70%;80%;C
+150;¿Cuál es la característica que define a los oligoelementos?;Se requieren en grandes cantidades;Se requieren en cantidades muy bajas;No son esenciales para la vida;Solo los utilizan las plantas;B
+151;¿Cuál es la principal diferencia entre una solución y un coloide según el tamaño de partículas?;Las soluciones tienen partículas más grandes que los coloides;Los coloides tienen partículas más grandes que las soluciones pero no sedimentan fácilmente;Los coloides y las soluciones tienen el mismo tamaño de partículas;Las suspensiones tienen partículas más pequeñas que los coloides;B
+152;¿Qué fenómeno óptico ocurre cuando las partículas de un coloide dispersan la luz?;Efecto Doppler;Efecto Tyndall;Refracción simple;Polarización;B
+153;¿Cuál es el rango normal de pH de la sangre humana?;6.8 a 7.0;7.0 a 7.2;7.35 a 7.45;7.5 a 7.8;C
+154;¿Qué nombre recibe el fenómeno por el cual una célula vegetal aumenta de volumen al estar en medio hipotónico?;Plasmólisis;Turgencia;Crenación;Hemólisis;B
+155;¿Cuál es la definición correcta de difusión?;Movimiento de agua a través de membrana selectivamente permeable;Mezcla aleatoria de partículas por su energía cinética;Transporte activo que requiere ATP;Movimiento contra gradiente de concentración;B
+156;¿Qué tipo de solución contiene la misma concentración de soluto que el interior celular?;Hipotónica;Hipertónica;Isotónica;Coloidal;C
+157;¿Cuál es el componente de la sangre que actúa como ejemplo de coloide?;Glucosa disuelta;Proteínas plasmáticas como la albúmina;Sales minerales;Glóbulos rojos;B
+158;¿Qué condición médica se presenta cuando el pH sanguíneo desciende por debajo de 7.35?;Alcalosis;Acidosis;Homeostasis;Neutralidad;B
+159;¿Hacia dónde se mueven las moléculas de soluto durante la difusión?;Hacia áreas de mayor concentración;Hacia áreas de menor concentración;No se mueven;Se mueven aleatoriamente sin dirección neta inicial pero logran equilibrio;D
+160;¿Qué componente actúa como base débil en el sistema amortiguador ácido carbónico-bicarbonato?;Ácido carbónico H2CO3;Ion bicarbonato HCO3−;Ion hidrógeno H+;Ion hidróxido OH−;B
+161;¿Qué ocurre con una célula animal cuando se coloca en una solución hipotónica?;Se deshidrata completamente;Mantiene su volumen sin cambios;Puede hincharse hasta explotar;Se encoge por plasmólisis;C
+162;¿Qué característica distingue a las suspensiones de las soluciones y coloides?;Tienen partículas que tienden a sedimentar con el tiempo;Son siempre transparentes;No contienen fase dispersa;Tienen partículas más pequeñas que las soluciones;A
+163;¿Cuál es el solvente principal en los organismos vivos?;Alcohol;Agua;Aceite;Éter;B
+164;¿Qué fenómeno ocurre cuando una célula expulsa agua y se deshidrata en solución hipertónica?;Turgencia;Homeostasis;Plasmólisis;Difusión;C
+165;¿Qué indica un pH inferior a 7 en una solución?;Mayor concentración de OH− que H+;Igual concentración de H+ y OH−;Mayor concentración de H+ que OH−;Ausencia de iones;C
+166;¿Cuál es la función principal de los sistemas amortiguadores o buffers?;Aumentar la temperatura;Convertir ácidos y bases fuertes en débiles;Acelerar reacciones químicas;Disolver solutos;B
+167;¿Qué tipo de mezcla forma el plasma sanguíneo donde se disuelven glucosa y sales minerales?;Suspensión;Coloide;Solución;Emulsión;C
+168;¿Por qué las células vegetales no explotan en medio hipotónico a diferencia de las animales?;Tienen menor permeabilidad;Tienen pared celular que las contiene;No absorben agua;Tienen mayor concentración de solutos;B
+169;¿Qué ocurre cuando una solución alcanza el equilibrio por difusión?;Las partículas dejan de moverse;Las partículas se distribuyen uniformemente;Todas las partículas se concentran en un extremo;El solvente se separa del soluto;B
+170;¿Cuál es el rango de la escala de pH?;−5 a 5;0 a 10;0 a 14;1 a 20;C
+171;¿Qué tipo de solución es el agua destilada respecto a una célula normal?;Isotónica;Hipertónica;Hipotónica;Neutra;C
+172;¿Qué caracteriza a una solución básica o alcalina?;pH inferior a 7;Mayor concentración de H+ que OH−;pH superior a 7;pH igual a 7;C
+173;¿Cuál es un ejemplo de solución isotónica utilizada médicamente?;Agua destilada;Suero fisiológico;Solución de glucosa al 50%;Agua con sal concentrada;B
+174;¿Qué dirección sigue el agua durante la ósmosis?;Desde solución concentrada a diluida;Desde solución diluida a concentrada;No tiene dirección preferencial;Solo entra nunca sale;B
+175;¿Qué propiedad tienen los ácidos fuertes que los diferencia de los débiles?;Se ionizan con dificultad;Se ionizan fácilmente y aportan numerosos H+;No aportan iones H+;Son siempre orgánicos;B
+176;¿Cuál es la condición que se presenta cuando el pH sanguíneo supera 7.45?;Acidosis;Alcalosis;Neutralidad;Homeostasis normal;B
+177;¿Qué componentes de la sangre se consideran una suspensión?;Glucosa disuelta;Sales minerales;Células sanguíneas como glóbulos rojos y blancos;Proteínas plasmáticas;C
+178;¿Qué tipo de membrana permite el paso selectivo de sustancias durante la ósmosis?;Membrana impermeable;Membrana selectivamente permeable;Membrana totalmente permeable;Membrana lipídica pura;B
+179;¿Cuál es el pH aproximado de una solución neutra?;5;6;7;8;C
+180;¿Qué ejemplo cotidiano representa una mezcla de gases?;Agua salada;Aire;Leche;Arena en agua;B
+181;¿Qué ocurre con las células cuando están en una solución isotónica?;Aumentan de volumen;Disminuyen de volumen;Conservan su volumen;Explotan;C
+182;¿Cómo actúa el ion bicarbonato cuando hay exceso de H+ en el organismo?;Como ácido fuerte;Como base débil que elimina el exceso de H+;Como catalizador;Como solvente;B
+183;¿Qué caracteriza a las soluciones como tipo de mezcla?;Son heterogéneas;Son homogéneas y transparentes;Tienen partículas que sedimentan;Son siempre turbias;B
+184;¿Qué determina si una sustancia es soluto o solvente en una solución?;El soluto siempre es sólido;El solvente es la sustancia que disuelve;El soluto siempre es más abundante;No hay diferencia entre ambos;B
+185;¿Qué función cumple el sistema ácido carbónico-bicarbonato en el organismo?;Transportar oxígeno;Mantener el pH mediante amortiguación;Digerir alimentos;Sintetizar proteínas;B
+186;¿Qué significa que las moléculas difundan a favor del gradiente de concentración?;Se mueven de menor a mayor concentración;Se mueven de mayor a menor concentración;No se mueven;Requieren energía ATP;B
+187;¿Cuál de las siguientes características NO corresponde a un coloide?;Partículas que dispersan la luz;Partículas más grandes que en soluciones;Sedimentación rápida y completa;Estabilidad sin sedimentación inmediata;C
+188;¿Qué líquido corporal puede ser bastante ácido debido a su función de eliminar exceso de ácido?;Sangre;Saliva;Orina;Semen;C
+189;¿Qué nombre recibe la energía que permite el movimiento aleatorio de partículas en difusión?;Energía potencial;Energía cinética;Energía química;Energía térmica estática;B
+190;¿Cuál es el efecto de agregar un ácido fuerte a una solución con sistema amortiguador?;El pH cambia drásticamente;El amortiguador convierte el ácido fuerte en débil minimizando cambio de pH;El pH se vuelve neutro inmediatamente;No ocurre ningún cambio;B
+191;¿Qué porcentaje de la madera es celulosa aproximadamente según el contexto de mezclas biológicas?;10%;25%;50%;90%;C
+192;¿Cuál es la principal razón por la que el citoplasma celular es considerado un coloide?;Contiene agua pura;Las proteínas están dispersas en agua sin sedimentar fácilmente;Es completamente homogéneo;No contiene partículas;B
+193;¿Qué sucede cuando el agua entra masivamente a una célula en medio hipotónico?;La célula realiza fotosíntesis;La célula experimenta turgencia;La célula se encoge;La célula no cambia;B
+194;¿Cuál es la base química de la escala de pH?;Concentración de oxígeno;Concentración de H+ en moles por litro;Concentración de carbono;Temperatura de la solución;B
+195;¿Qué tipo de partículas caracterizan la fase dispersa en una suspensión?;Partículas muy pequeñas que no sedimentan;Partículas mucho más grandes que tienden a sedimentar;Partículas del mismo tamaño que el solvente;Partículas invisibles;B
+196;¿Qué ocurre a nivel molecular cuando una solución alcanza el equilibrio?;El movimiento molecular cesa completamente;Las partículas se distribuyen uniformemente pero siguen en movimiento;Solo el soluto se mueve;El solvente se evapora;B
+197;¿Por qué la mayoría de las reacciones químicas del cuerpo ocurren en medio acuoso?;El agua es un mal conductor;El agua es el principal solvente biológico;El agua no reacciona con nada;El agua es siempre ácida;B
+198;¿Qué característica tiene una base fuerte en comparación con una débil?;Aporta menos OH− y se ioniza poco;Aporta numerosos OH− y se ioniza fácilmente;No contiene OH−;Tiene pH neutro;B
+199;¿Qué componente químico puede funcionar tanto como ácido débil como base débil según las necesidades del organismo?;Glucosa;Sistema ácido carbónico-bicarbonato;Cloruro de sodio;Oxígeno molecular;B
+200;¿Qué implica que una membrana sea selectivamente permeable?;Permite el paso de todas las sustancias sin restricción;Permite el paso selectivo de ciertas sustancias;No permite el paso de ninguna sustancia;Solo permite el paso de gases;B
+201;¿Quién fue el científico que observó por primera vez células en cortes de corcho utilizando un microscopio?;Anton van Leeuwenhoek;Robert Hooke;Matthias Schleiden;Theodor Schwann;B
+202;¿Cuál es la principal diferencia estructural entre células procariotas y eucariotas?;Las procariotas tienen mitocondrias y las eucariotas no;Las eucariotas tienen núcleo definido y las procariotas no;Las procariotas son más grandes que las eucariotas;Las eucariotas carecen de ribosomas;B
+203;¿Qué porcentaje aproximado del volumen celular total constituye el citosol?;25%;40%;55%;70%;C
+204;¿Qué tipo de transporte celular requiere gasto directo de energía y mueve sustancias contra el gradiente de concentración?;Difusión simple;Ósmosis;Transporte activo;Difusión facilitada;C
+205;¿Cuál es la función principal de los peroxisomas en la célula?;Síntesis de proteínas;Conversión del peróxido de hidrógeno en agua y oxígeno;Almacenamiento de lípidos;Producción de ATP;B
+206;¿Qué estructura celular está formada por microfilamentos filamentos intermedios y microtúbulos?;Membrana plasmática;Citoesqueleto;Retículo endoplásmico;Nucleoplasma;B
+207;¿Cuál es el nombre de la región constreñida donde se unen las dos cromátidas hermanas de un cromosoma?;Telómero;Centrómero;Nucleolo;Carioteca;B
+208;¿Qué organelo celular contiene su propio ADN y se hereda exclusivamente por vía materna?;Núcleo;Cloroplasto;Mitocondria;Ribosoma;C
+209;¿Qué nombre recibe el proceso por el cual los lisosomas digieren organelos de la propia célula?;Apoptosis;Autofagia;Exocitosis;Pinocitosis;B
+210;¿Cuál es la composición principal de la pared celular vegetal?;Quitina;Peptidoglicano;Celulosa;Colágeno;C
+211;¿Qué tipo de plastidio almacena almidón en células vegetales?;Cromoplasto;Leucoplasto amiloplasto;Cloroplasto;Proplasto;B
+212;¿Qué estructura del cloroplasto contiene la clorofila y es responsable de capturar la energía solar?;Estroma;Membrana externa;Tilacoides;Grana exclusivamente;C
+213;¿Cuál es la función principal del aparato de Golgi?;Síntesis de lípidos;Empaquetamiento y transporte de moléculas;Producción de ATP;Digestión celular;B
+214;¿Qué nombre recibe la membrana selectivamente permeable que rodea la vacuola central en células vegetales?;Tonoplasto;Carioteca;Plasmalema;Glicocálix;A
+215;¿Cuál es el postulado fundamental de la Teoría Celular sobre el origen de las células?;Las células se forman por generación espontánea;Toda célula proviene de otra célula preexistente;Las células pueden surgir de materia inorgánica;Solo las células eucariotas se dividen;B
+216;¿Qué tipo de endocitosis permite a los glóbulos blancos fagocitar bacterias patógenas?;Pinocitosis;Fagocitosis;Exocitosis;Transcitosis;B
+217;¿Cuál es la principal función de los ribosomas en la célula?;Transporte de lípidos;Síntesis de proteínas;Producción de energía;Degradación de toxinas;B
+218;¿Qué organelo se encarga de la síntesis de ARN ribosomal?;Nucleolo;Retículo endoplásmico;Aparato de Golgi;Mitocondria;A
+219;¿Cuál es el nombre del líquido que llena el interior del cloroplasto y contiene enzimas fotosintéticas?;Matriz mitocondrial;Estroma;Nucleoplasma;Citosol;B
+220;¿Qué tipo de cromatina es transcripcionalmente activa y se observa de color más claro?;Heterocromatina;Eucromatina;Cromatina condensada;Cromosoma;B
+221;¿Cuántos pares de cromosomas tienen las células somáticas humanas?;22;23;44;46;B
+222;¿Qué proteína es el componente principal de los microfilamentos del citoesqueleto?;Tubulina;Actina;Queratina;Colágeno;B
+223;¿Qué cara del aparato de Golgi recibe materiales procedentes del retículo endoplásmico?;Cara trans;Cara cis;Cara convexa interna;Cara de salida;B
+224;¿Qué tipo de transporte pasivo utiliza proteínas transportadoras o permeasas?;Difusión simple;Ósmosis;Difusión facilitada;Transporte activo;C
+225;¿Qué organelo está compuesto por una pila de sacos membranosos aplanados llamados cisternas en el aparato de Golgi?;Lisosoma;Dictiosoma;Peroxisoma;Vacuola;B
+226;¿Cuál es la función de las crestas mitocondriales?;Almacenar ADN mitocondrial;Sitio donde ocurren reacciones de producción de energía;Síntesis de lípidos;Digestión de proteínas;B
+227;¿Qué estructura permite el intercambio de materiales entre el núcleo y el citoplasma?;Membrana plasmática;Poros nucleares;Ribosomas;Cilios;B
+228;¿Qué tipo de células carecen de centriolos?;Células animales;Células vegetales superiores;Células de hongos;Células de algas;B
+229;¿Cuál es el movimiento característico de los flagelos eucariotas?;Movimiento de remo sincronizado;Movimiento ondulante como un látigo;Movimiento rotatorio;No se mueven;B
+230;¿Qué proceso celular implica la fusión de vesículas con la membrana plasmática para expulsar contenidos?;Endocitosis;Fagocitosis;Exocitosis;Pinocitosis;C
+231;¿Qué componente del núcleo es una matriz semifluida rica en proteínas?;Cromatina;Nucleoplasma;Carioteca;Nucleolo;B
+232;¿Cuál es la función principal del retículo endoplásmico liso?;Síntesis de proteínas;Síntesis y transporte de lípidos;Digestión celular;Producción de ATP;B
+233;¿Qué nombre reciben las pilas compactas de tilacoides en los cloroplastos?;Estroma;Grana;Laminillas;Cisternas;B
+234;¿Qué tipo de ARN se sintetiza principalmente en el nucleolo?;ARN mensajero;ARN de transferencia;ARN ribosomal;ARN nuclear;C
+235;¿Cuál es la principal característica de la bomba Na+K+-ATPasa?;Transporta sustancias a favor del gradiente;Expulsa Na+ al exterior e introduce K+ al citosol;Solo transporta sodio;No requiere energía;B
+236;¿Qué región del cromosoma protege los extremos para evitar que se enreden o desgasten?;Centrómero;Telómero;Cromátida;Brazo q;B
+237;¿Qué organelo es exclusivo de células vegetales y permite la fotosíntesis?;Mitocondria;Cloroplasto;Peroxisoma;Lisosoma;B
+238;¿Cuál es la composición de cada ribosoma?;Una sola subunidad de ARNr y proteínas;Dos subunidades de ARNr y proteínas;Solo proteínas;Solo ARNr;B
+239;¿Qué tipo de leucoplasto almacena grasas?;Amiloplasto;Oleoplasto;Proteinoplasto;Proplasto;B
+240;¿Cuál es la función de las proteínas histonas en el núcleo?;Sintetizar ARN;Condensar y organizar el ADN;Transportar nutrientes;Formar ribosomas;B
+241;¿Qué ocurre con las células animales cuando se encuentran en una solución hipotónica?;Se encogen por plasmólisis;Pueden hincharse hasta explotar por citólisis;Mantienen su volumen;Se deshidratan completamente;B
+242;¿Cuál es el nombre del proceso de muerte celular programada en el que participan los lisosomas?;Necrosis;Apoptosis;Autofagia;Mitosis;B
+243;¿Qué dominios están constituidos por células procariotas?;Archaea y Eukarya;Eubacteria y Eukarya;Archaea y Eubacteria;Solo Eukarya;C
+244;¿Cuál es la principal función de las vacuolas contráctiles en protozoarios?;Almacenar alimento;Bombear el exceso de agua fuera de la célula;Realizar fotosíntesis;Sintetizar proteínas;B
+245;¿Qué estructura celular se compone de tubulina y participa en el movimiento de cromosomas durante la división?;Microfilamentos;Filamentos intermedios;Microtúbulos;Centriolos exclusivamente;C
+246;¿Cuántas membranas poseen las mitocondrias?;Una;Dos;Tres;Ninguna;B
+247;¿Qué nombre recibe el conjunto ordenado de cromosomas de un individuo?;Genoma;Cariotipo;Nucleotipo;Cariograma;B
+248;¿Cuál es la función de los cromoplastos en células vegetales?;Realizar fotosíntesis;Dar color a flores y frutos mediante pigmentos carotenoides;Almacenar almidón;Sintetizar proteínas;B
+249;¿Qué proceso permite a las células introducir microgotas de líquidos mediante vesículas pequeñas?;Fagocitosis;Pinocitosis;Exocitosis;Difusión;B
+250;¿Por qué mecanismo se multiplican las mitocondrias?;Mitosis;Meiosis;Fisión binaria;Gemación;C
+251;¿Cuál es la suma de todas las actividades químicas que ocurren en un organismo?;Homeostasis;Metabolismo;Catabolismo;Anabolismo;B
+252;¿Cuántas moléculas de ATP se producen aproximadamente durante la respiración aeróbica completa de una molécula de glucosa?;2 a 4;10 a 15;20 a 25;36 a 38;D
+253;¿Qué ruta metabólica incluye la síntesis de moléculas complejas a partir de sustancias más simples?;Catabolismo;Glucólisis;Anabolismo;Fermentación;C
+254;¿Dónde ocurre la glucólisis en las células eucariotas?;Mitocondria;Núcleo;Citosol;Retículo endoplásmico;C
+255;¿Cuál es el producto final de la fermentación alcohólica además del CO2?;Lactato;Etanol;Piruvato;Acetil CoA;B
+256;¿Cuántas moléculas de ATP se obtienen de la glucólisis con ganancia neta?;2;4;6;8;A
+257;¿En qué estructura del cloroplasto se llevan a cabo las reacciones de la fase luminosa de la fotosíntesis?;Estroma;Tilacoides;Membrana externa;Grana exclusivamente;B
+258;¿Qué proceso del ciclo de Calvin incorpora CO2 del aire en moléculas orgánicas?;Reducción del carbono;Fijación del carbono;Fosforilación oxidativa;Cadena transportadora de electrones;B
+259;¿Cuál es la fase del ciclo celular donde el ADN se replica?;Fase G1;Fase S;Fase G2;Profase;B
+260;¿Qué nombre recibe el conjunto de cuatro cromátidas formado por cromosomas homólogos apareados en meiosis?;Díada;Tétrada;Quiasma;Centrómero;B
+261;¿En qué fase de la mitosis los cromosomas se alinean en el ecuador del huso?;Profase;Prometafase;Metafase;Anafase;C
+262;¿Cuál es el proceso por el cual los cromosomas homólogos intercambian material genético durante la meiosis?;Segregación;Entrecruzamiento o crossing-over;Condensación;Citocinesis;B
+263;¿Cuántas células haploides se producen al final de la meiosis?;Una;Dos;Tres;Cuatro;D
+264;¿Qué estructura proteica se encuentra en el centrómero y permite la unión con microtúbulos?;Cinetocoro;Telómero;Nucleolo;Centriolo;A
+265;¿Dónde ocurre el ciclo de Krebs en células eucariotas?;Citosol;Matriz mitocondrial;Membrana plasmática;Núcleo;B
+266;¿Qué tipo de fermentación realizan las células musculares humanas durante ejercicio intenso?;Alcohólica;Láctica;Acética;Butírica;B
+267;¿Cuál es el aceptor final de electrones en la respiración aeróbica?;CO2;H2O;O2;NADH;C
+268;¿Qué fase del ciclo celular es la más larga?;Profase;Metafase;Interfase;Telofase;C
+269;¿Cuál es el nombre del proceso de división física del citoplasma?;Cariocinesis;Citocinesis;Mitosis;Meiosis;B
+270;¿Qué compuesto se conoce como la moneda energética de la célula?;ADP;ATP;NADH;FADH2;B
+271;¿Cuántos grupos fosfato contiene una molécula de ATP?;Uno;Dos;Tres;Cuatro;C
+272;¿En qué fase de la meiosis ocurre el entrecruzamiento?;Profase I;Metafase I;Profase II;Metafase II;A
+273;¿Qué estructura se forma en células vegetales durante la citocinesis?;Anillo contráctil;Placa celular;Surco de división;Fragmoplasto exclusivamente;B
+274;¿Cuál es el producto de la fase luminosa de la fotosíntesis además del ATP?;Glucosa;NADPH;Piruvato;Lactato;B
+275;¿Qué nombre reciben los puntos de unión donde se entrelazan las cromátidas durante la meiosis?;Centrómeros;Quiasmas;Telómeros;Cinetocoros;B
+276;¿Cuál es la principal diferencia entre respiración aeróbica y fermentación?;La fermentación produce más ATP;La respiración aeróbica requiere oxígeno como aceptor final de electrones;La fermentación ocurre en mitocondrias;La respiración aeróbica no produce CO2;B
+277;¿Qué tipo de muerte celular es programada y ordenada?;Necrosis;Lisis;Apoptosis;Plasmólisis;C
+278;¿Cuál es el resultado de la mitosis a partir de una célula madre?;Cuatro células haploides;Dos células diploides genéticamente idénticas;Cuatro células diploides;Dos células haploides;B
+279;¿Qué fase de la mitosis es la más rápida?;Profase;Metafase;Anafase;Telofase;C
+280;¿Dónde se almacena temporalmente la energía en las células vivas?;En carbohidratos;En lípidos;En ATP;En proteínas;C
+281;¿Qué ocurre durante la anafase de la mitosis?;Los cromosomas se alinean en el ecuador;Las cromátidas hermanas se separan y se mueven hacia polos opuestos;Se forma la envoltura nuclear;Los cromosomas se condensan;B
+282;¿Cuál es el nombre del proceso que convierte glucosa en piruvato?;Ciclo de Krebs;Glucólisis;Fosforilación oxidativa;Ciclo de Calvin;B
+283;¿Qué tipo de células se dividen por meiosis?;Células somáticas;Células sexuales o gametos;Células nerviosas;Todas las células eucariotas;B
+284;¿Cuántas divisiones celulares ocurren durante la meiosis?;Una;Dos;Tres;Cuatro;B
+285;¿Qué significa que la replicación del ADN es semiconservativa?;Ambas hebras son nuevas;Una hebra es original y otra es nueva en cada molécula hija;Ambas hebras son originales;Solo se replica una hebra;B
+286;¿En qué fase de la interfase se sintetizan proteínas y organelos nuevos?;Fase S;Fase G1;Fase G2;Fase M;B
+287;¿Qué organelo es responsable de la mayoría de la producción de ATP celular?;Núcleo;Ribosoma;Mitocondria;Cloroplasto;C
+288;¿Cuál es el subproducto liberado durante la fase luminosa de la fotosíntesis?;CO2;H2O;O2;Glucosa;C
+289;¿Qué nombre recibe la fase entre la meiosis I y meiosis II donde no se duplica el ADN?;Interfase;Intercinesis;Profase;Citocinesis;B
+290;¿Qué estructura desaparece durante la profase de la mitosis?;Membrana plasmática;Membrana nuclear;Citoplasma;Ribosomas;B
+291;¿Cuál es la función principal del ciclo de Krebs?;Producir glucosa;Degradar acetil CoA y transferir hidrógeno a portadores;Fijar CO2;Sintetizar lípidos;B
+292;¿Qué tipo de muerte celular provoca inflamación y daño a tejidos circundantes?;Apoptosis;Necrosis;Autofagia;Muerte programada;B
+293;¿Cuál es el número de cromosomas en células haploides humanas?;23;46;92;12;A
+294;¿Qué se forma cuando los cromosomas homólogos se separan durante la anafase I?;Células diploides;Células con cromosomas formados por cromátidas hermanas;Células con cromosomas simples;Gametos maduros;B
+295;¿Dónde ocurre la cadena de transporte de electrones en células eucariotas?;Citosol;Membrana interna mitocondrial;Núcleo;Retículo endoplásmico;B
+296;¿Qué proceso celular asegura la variabilidad genética en la descendencia?;Mitosis;Citocinesis;Meiosis con entrecruzamiento;Replicación del ADN;C
+297;¿Cuál es el nombre del conjunto ordenado de cromosomas de un individuo?;Genoma;Cariotipo;Genotipo;Fenotipo;B
+298;¿Qué molécula transporta aminoácidos específicos durante la síntesis de proteínas?;ARN mensajero;ARN ribosomal;ARN de transferencia;ADN;C
+299;¿Cuál es la función del anticodón en el ARNt?;Unirse al ribosoma;Reconocer el codón del ARNm;Transportar energía;Replicar ADN;B
+300;¿Qué nombre recibe la secuencia de tres nucleótidos en el ARNm que codifica un aminoácido?;Anticodón;Codón;Gen;Intrón;B
+301;¿En qué dirección se sintetiza la nueva cadena de ADN durante la replicación?;3' a 5';5' a 3';No tiene dirección específica;En ambas direcciones simultáneamente;B
+302;¿Qué proceso del dogma central ocurre en el núcleo celular?;Traducción;Transcripción;Replicación de proteínas;Síntesis de lípidos;B
+303;¿Cuál es la función de la DNA polimerasa?;Transcribir ADN a ARN;Añadir nucleótidos complementarios durante la replicación;Traducir ARN a proteínas;Degradar ADN;B
+304;¿Qué tipo de ARN contiene la información para producir una proteína?;ARN ribosomal;ARN de transferencia;ARN mensajero;ARN nuclear;C
+305;¿Dónde se lleva a cabo la síntesis de proteínas?;Núcleo;Mitocondria;Ribosomas en el citoplasma;Aparato de Golgi;C
+306;¿Qué estructura se forma durante la replicación cuando las cadenas de ADN se separan?;Horquilla de replicación;Codón;Ribosoma;Nucleosoma;A
+307;¿Cuál es la base nitrogenada del ARN que reemplaza a la timina del ADN?;Citosina;Guanina;Uracilo;Adenina;C
+308;¿Qué nombre recibe el flujo unidireccional de información genética ADN-ARN-Proteína?;Replicación semiconservativa;Dogma Central de la Biología Molecular;Ciclo celular;Traducción inversa;B
+309;¿Cuál es el azúcar pentosa presente en el ARN?;Desoxirribosa;Ribosa;Glucosa;Fructosa;B
+310;¿Qué ocurre durante la telofase de la mitosis?;Los cromosomas se condensan;Se forman dos nuevas envolturas nucleares;Las cromátidas se separan;Los cromosomas se alinean;B
+311;¿Cuántas moléculas de ATP produce la glucólisis por cada molécula de glucosa?;2 netas;4 brutas;6 netas;8 brutas;A
+312;¿Qué nombre reciben las estructuras que se forman durante la apoptosis?;Cuerpos necróticos;Cuerpos apoptóticos;Vesículas lisosomales;Fragmentos nucleares;B
+313;¿Qué enzima une los fragmentos de Okazaki durante la replicación del ADN?;DNA polimerasa;DNA ligasa;RNA polimerasa;Helicasa;B
+314;¿En qué fase del ciclo celular se producen organelos y moléculas necesarias para la división?;Fase G1;Fase S;Fase G2;Profase;C
+315;¿Cuál es la principal ventaja evolutiva de la reproducción sexual con meiosis?;Producción rápida de descendencia;Generación de variabilidad genética;No requiere pareja;Mayor número de descendientes;B
+316;¿Qué proceso permite que las células musculares continúen produciendo ATP sin oxígeno?;Respiración aeróbica;Fermentación láctica;Ciclo de Krebs;Fosforilación oxidativa;B
+317;¿Cuál es el nombre de la fase donde los cromosomas están más condensados y visibles?;Interfase;Metafase;Telofase;Fase S;B
+318;¿Qué molécula sirve de molde para sintetizar ARN durante la transcripción?;ARN mensajero;ADN;Proteínas;ARN ribosomal;B
+319;¿Cuál es la función principal de los cloroplastos?;Producir ATP mediante respiración;Realizar fotosíntesis;Sintetizar proteínas;Degradar sustancias tóxicas;B
+320;¿Qué determina la especificidad de cada ARNt para transportar un aminoácido particular?;El codón que posee;El anticodón que posee;Su tamaño;Su forma globular;B
+321;¿Qué nombre recibe la unidad orgánica básica de la herencia que contiene información para fabricar ARN?;Cromosoma;Gen;Alelo;Locus;B
+322;¿Cómo se denomina el sitio específico que ocupa un gen en un cromosoma?;Alelo;Centrómero;Locus;Quiasma;C
+323;¿Qué término describe la constitución genética o conjunto de alelos de un organismo?;Fenotipo;Genotipo;Cariotipo;Genoma;B
+324;¿Cuál es el resultado del fenotipo de un organismo?;Solo del genotipo;Solo del ambiente;De las interacciones entre genotipo y ambiente;Solo de la herencia materna;C
+325;¿Cómo se representa un alelo dominante en genética?;Con letra minúscula;Con letra mayúscula;Con número;Con símbolo griego;B
+326;¿Qué caracteriza a un organismo homocigoto?;Tiene dos alelos diferentes para un gen;Tiene dos alelos iguales para un gen;Tiene tres alelos para un gen;No tiene alelos;B
+327;¿Qué otro nombre recibe un organismo heterocigoto?;Puro;Híbrido;Dominante;Recesivo;B
+328;¿Con qué organismo realizó Gregor Mendel sus experimentos de herencia?;Moscas de la fruta;Ratones;Arveja común Pisum sativum;Guisantes dulces;C
+329;¿Cuántas características estudió Mendel en sus experimentos con arvejas?;Cinco;Siete;Diez;Tres;B
+330;¿Qué nombre recibe la primera generación resultante del cruce de dos variedades parentales?;Generación P;Generación F1;Generación F2;Generación F3;B
+331;¿Qué establece la ley de la segregación de Mendel?;Los alelos se duplican en los gametos;Los alelos se segregan cuando se forman los gametos en la meiosis;Los alelos no se separan nunca;Los alelos se fusionan permanentemente;B
+332;¿Qué relación fenotípica aproximada se obtiene en F2 al entrecruzar plantas heterocigotas de F1?;01:01;02:01;03:01;04:01;C
+333;¿Qué establece la ley de distribución independiente de Mendel?;Los genes se heredan juntos siempre;Los pares de factores se heredan independientemente unos de otros;Solo se heredan caracteres dominantes;Los caracteres recesivos nunca aparecen;B
+334;¿Qué ocurre en la dominancia incompleta?;El alelo dominante se expresa completamente;Los híbridos F1 tienen fenotipo intermedio entre los padres;Ambos caracteres desaparecen;Solo aparecen fenotipos recesivos;B
+335;¿Qué caracteriza a la codominancia?;Un alelo domina completamente;Los dos alelos se expresan simultáneamente de manera distinguible;Solo se expresa el alelo recesivo;Los alelos se mezclan;B
+336;¿Qué cromosomas determinan el sexo en mamíferos hembras?;XY;XX;YY;XO;B
+337;¿Qué cromosomas determinan el sexo en mamíferos machos?;XX;XY;YY;XO;B
+338;¿Qué tipo de cromosomas son aquellos que no son sexuales?;Heterocromosomas;Gonosomas;Autosomas;Alosomas;C
+339;¿Qué determina el sexo del descendiente en mamíferos?;El óvulo siempre;El espermatozoide que aporta X o Y;Factores ambientales;La edad de los progenitores;B
+340;¿Cuántos fenotipos posibles existen para el grupo sanguíneo según el sistema ABO?;Dos;Tres;Cuatro;Seis;C
+341;¿Qué alelos son codominantes en el sistema de grupos sanguíneos ABO?;IA e i;IB e i;IA e IB;Ninguno;C
+342;¿Qué genotipo produce el tipo de sangre O?;IA IA;IB IB;ii;IA IB;C
+343;¿Qué tipo de sangre tiene una persona con genotipo IA IB?;Tipo A;Tipo B;Tipo AB;Tipo O;C
+344;¿Dónde se encuentran la mayoría de los rasgos ligados al sexo en humanos?;Cromosoma Y;Cromosoma X;Autosomas;Mitocondrias;B
+345;¿Qué condición debe tener una mujer para expresar un rasgo recesivo ligado al sexo?;Ser heterocigota;Ser homocigota recesiva;Tener un solo alelo recesivo;No puede expresarlo;B
+346;¿Por qué no existen hombres portadores de rasgos recesivos ligados al sexo?;Tienen dos cromosomas X;Tienen solo un cromosoma X;Tienen dos cromosomas Y;Los rasgos no se heredan;B
+347;¿Qué son las mutaciones en términos genéticos?;Cambios en el fenotipo solamente;Cambios en el genotipo;Cambios en el ambiente;Cambios en la reproducción;B
+348;¿Qué tipo de mutaciones pueden transmitirse a la descendencia?;Mutaciones en células somáticas;Mutaciones en líneas celulares que producen gametos;Mutaciones en células nerviosas;Todas las mutaciones;B
+349;¿Qué es una mutación por sustitución?;Se añade una base nueva;Se pierde una base;Se reemplaza una base por otra;Se duplica una base;C
+350;¿Qué es una mutación por deleción puntual?;Se añade una base;Se reemplaza una base;Se pierde una base;Se duplica una base;C
+351;¿Qué es una mutación cromosómica por inversión?;Un gen se mueve a otro cromosoma;Un gen cambia de lugar dentro del mismo brazo del cromosoma;Se pierde un gen;Se añade un gen;B
+352;¿Qué es una monosomía?;Aumento del número de cromosomas;Disminución del número de cromosomas;Duplicación de cromosomas;No hay cambio en el número;B
+353;¿Qué es una trisomía?;Presencia de dos cromosomas;Presencia de tres cromosomas en lugar de dos;Ausencia de un cromosoma;Duplicación de todos los cromosomas;B
+354;¿Qué cromosoma está ausente o incompleto en el síndrome de Turner?;Cromosoma Y;Cromosoma X;Cromosoma 21;Cromosoma 18;B
+355;¿Qué par cromosómico está afectado en el síndrome de Down?;Par 13;Par 18;Par 21;Par 23;C
+356;¿Qué caracteriza al síndrome de Klinefelter en términos cromosómicos?;XXX;XXY;XYY;XO;B
+357;¿Cuál es el cariotipo de una mujer con síndrome de Turner?;45 X;46 XX;47 XXX;47 XXY;A
+358;¿Qué nombre recibe el conjunto completo de información genética en una célula incluyendo genes y secuencias de ADN?;Genotipo;Genoma;Cariotipo;Fenotipo;B
+359;¿Qué células se fusionan durante la fecundación para formar el cigoto?;Dos células somáticas;Un espermatozoide y un óvulo;Dos óvulos;Dos espermatozoides;B
+360;¿Qué describe la herencia genética?;La transmisión de caracteres adquiridos;La transmisión de caracteres hereditarios de una generación a la siguiente;Solo la transmisión de mutaciones;La transmisión de proteínas;B
+361;¿Qué estudia la genética como rama de la biología?;Solo las mutaciones;Solo la herencia de enfermedades;La herencia y variabilidad de características en seres vivos;Solo el ADN;C
+362;¿Qué son los alelos?;Cromosomas homólogos;Genes que ocupan el mismo locus en cromosomas homólogos;Tipos de células;Organelos celulares;B
+363;¿Cuándo se manifiesta un alelo recesivo en el fenotipo?;Siempre;Cuando está junto a un alelo dominante;Solo cuando ambos alelos del par son recesivos;Nunca;C
+364;¿Qué representa el genotipo Aa?;Homocigoto dominante;Homocigoto recesivo;Heterocigoto;Codominante;C
+365;¿Qué tipo de herencia muestra el color de flores donde F1 produce flores rosadas del cruce de rojas con blancas?;Dominancia completa;Dominancia incompleta;Codominancia;Herencia ligada al sexo;B
+366;¿Qué porcentaje de probabilidad tiene un hijo varón de heredar un rasgo recesivo ligado al X de madre portadora?;25%;50%;75%;100%;B
+367;¿Qué tipo de sangre puede donar a todos los demás tipos según el sistema ABO?;Tipo A;Tipo B;Tipo AB;Tipo O;D
+368;¿Qué tipo de mutación cromosómica ocurre cuando un gen se mueve de un cromosoma a otro?;Inversión;Duplicación;Translocación;Deleción;C
+369;¿Cuál es una característica del síndrome de Down?;Monosomía del cromosoma X;Trisomía del par 21;Cariotipo XYY;Deleción del cromosoma Y;B
+370;¿Qué procesos fundamentales mantienen el flujo de información genética?;Solo replicación;Replicación transcripción y traducción;Solo transcripción;Solo traducción;B

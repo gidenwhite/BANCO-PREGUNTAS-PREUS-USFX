@@ -1,0 +1,498 @@
+﻿id;question;option_a;option_b;option_c;option_d;answer_letter
+1;¿Cuál es la principal diferencia entre álgebra y aritmética?;El álgebra usa solo números;El álgebra introduce variables para representar números desconocidos;La aritmética es más abstracta;No hay diferencia;B
+2;En un término algebraico, ¿qué representa el coeficiente?;El exponente de la variable;La parte literal;El número que multiplica a la variable;La suma de los exponentes;C
+3;Dos términos son semejantes cuando tienen:;El mismo coeficiente;La misma parte literal con iguales exponentes;Diferentes exponentes;Solo la misma variable;B
+4;¿Cuál es el resultado de sumar los monomios 5x²y, -3x²y y 7x²y?;9x²y;15x²y;-5x²y;x²y;A
+5;Al multiplicar (3x²y³)(-4xy²), el resultado es:;-12x³y⁵;-12x²y⁵;12x³y⁵;-7x³y⁵;A
+6;La ley de exponentes para la multiplicación establece que aⁿ × aᵐ es igual a:;aⁿ⁻ᵐ;aⁿᵐ;aⁿ⁺ᵐ;aⁿ/aᵐ;C
+7;Al dividir 18x⁵y³ entre -3x²y, el resultado es:;-6x³y²;6x³y²;-6x⁷y⁴;-6x³y³;A
+8;Si un signo de agrupación precedido por el signo negativo se suprime, los términos internos:;Mantienen su signo;Cambian de signo;Se duplican;Se anulan;B
+9;¿Cuál es el resultado de (2x + 3)(x - 4)?;2x² - 5x - 12;2x² + 5x - 12;2x² - 8x - 12;2x² - 5x + 12;A
+10;En la multiplicación de polinomios, ¿qué operación se realiza primero?;Suma de coeficientes;Multiplicación de cada término del primer factor por todos los del segundo;División de términos;Resta de exponentes;B
+11;La ley de signos establece que (+) × (-) es igual a:;Positivo;Negativo;Cero;Depende del número;B
+12;Al elevar (x³)² el resultado es:;x⁵;x⁶;x⁹;x¹;B
+13;En la división aⁿ ÷ aᵐ, el exponente del resultado es:;n + m;n × m;n - m;n/m;C
+14;¿Cuál es el cociente de dividir x⁴ - 3x³ + 5x² entre x²?;x² - 3x + 5;x² + 3x - 5;x³ - 3x² + 5x;x² - 3x² + 5;A
+15;Si D = Qd + R, donde D es dividendo, Q cociente, d divisor y R residuo, ¿qué representa esta expresión?;La ley de división;El teorema del resto;La identidad fundamental de la división;La ley de exponentes;C
+16;Al multiplicar (-2x³y)(5xy²)(-x²y), el resultado es:;-10x⁶y⁴;10x⁶y⁴;10x⁵y³;-10x⁵y⁴;B
+17;¿Cuántos términos tiene el polinomio 3x³ - 5x² + 2x - 7?;Dos términos;Tres términos;Cuatro términos;Cinco términos;C
+18;La expresión 5x²y - 3x²y + 8x²y se reduce a:;10x²y;16x²y;0;x²y;A
+19;Al restar (4x² - 3x + 5) de (7x² + 2x - 1), el resultado es:;3x² + 5x - 6;11x² - x + 4;3x² - 5x + 6;3x² + 5x + 6;A
+20;En la expresión -[3x - (2x + 5)], después de eliminar signos de agrupación el resultado es:;#¿NOMBRE?;#¿NOMBRE?;x + 5;5x - 5;B
+21;¿Cuál es el perímetro de un triángulo con lados 3x + 2, 5x - 1 y 2x + 4?;10x + 5;10x - 5;8x + 5;10x + 3;A
+22;Al multiplicar (x + 3)(x - 3), se obtiene:;x² - 9;x² + 9;x² - 6x - 9;x² + 6x - 9;A
+23;La división de 24x⁵y³z² entre 6x²yz da como resultado:;4x³y²z;18x³y²z;4x⁷y⁴z³;4x³y³z;A
+24;Si se multiplica 3x(2x² - 5x + 4), el resultado es:;6x³ - 15x² + 12x;6x³ + 15x² + 12x;6x² - 15x + 12;6x³ - 15x + 12x;A
+25;¿Cuál es el resultado de (-5)(-3)?;-15;15;-8;8;B
+26;En la expresión {2x - [3x - (x + 4)]}, al simplificar se obtiene:;4;-4;0;2x - 4;C
+27;Al dividir un polinomio entre un monomio, se debe:;Dividir cada término del polinomio entre el monomio;Multiplicar todos los términos;Sumar los exponentes;Restar los coeficientes;A
+28;La expresión (a²)³ × a⁴ es igual a:;a⁹;a¹⁰;a²⁴;a⁶;B
+29;¿Cuántos términos semejantes hay en: 3x², 5xy, -2x², 4xy, 7x²?;Dos grupos de términos semejantes;Tres grupos;Ninguno;Todos son semejantes;A
+30;Al sumar 2a + 3b - c con -5a + 2b + 4c, el resultado es:;-3a + 5b + 3c;7a + 5b + 3c;-3a + b + 3c;-3a + 5b - 5c;A
+31;La multiplicación (2x - 3)(x² + 2x - 1) da como resultado:;2x³ + x² - 8x + 3;2x³ - x² - 8x + 3;2x³ + 4x² - 2x - 3x² - 6x + 3;2x³ + x² - 8x - 3;A
+32;Si (x - 2) es divisor de (x² - 7x + 10), ¿cuál es el cociente?;x - 5;x + 5;x - 3;x + 3;A
+33;El área de un rectángulo con base (2x + 3) y altura (x - 1) es:;2x² + x - 3;2x² - x - 3;2x² + 5x - 3;2x² - 2x + 3x - 3;A
+34;Al dividir 15a⁴b³c² entre -5a²bc, el resultado es:;-3a²b²c;3a²b²c;-3a⁶b⁴c³;-3a²b³c;A
+35;¿Cuál es el resultado de multiplicar (x + 4)(x + 5)?;x² + 9x + 20;x² + 20x + 9;x² + x + 20;x² - 9x + 20;A
+36;La expresión -3x²(4x - 5 + 2x²) simplificada es:;-12x³ + 15x² - 6x⁴;-6x⁴ - 12x³ + 15x²;-12x³ - 15x² - 6x⁴;-6x⁴ + 12x³ + 15x²;B
+37;En la resta de polinomios, el minuendo (5x² - 3x + 2) menos el sustraendo (2x² + x - 4) es:;3x² - 4x + 6;3x² + 4x - 2;7x² - 2x - 2;3x² - 2x + 6;A
+38;¿Cuál es el coeficiente en el término -7x³y²?;-7;3;2;-7x³;A
+39;Al simplificar 5x - [2x - (3x + 4)], el resultado es:;6x - 4;4x + 4;6x + 4;4x - 4;C
+40;La división (x³ - 8) ÷ (x - 2) tiene como cociente:;x² + 2x + 4;x² - 2x + 4;x² + 2x - 4;x² - 2x - 4;A
+41;Si P(x) = 3x - 5 y Q(x) = 2x + 1, entonces P(x) + Q(x) es:;5x - 4;x - 4;5x + 4;5x - 6;A
+42;El producto (3a²b)(-2ab³)(4a) es igual a:;-24a⁴b⁴;24a⁴b⁴;-24a³b⁴;-24a⁴b³;A
+43;Al dividir (6x³ - 9x² + 12x) entre 3x, el resultado es:;2x² - 3x + 4;2x² + 3x + 4;2x³ - 3x² + 4x;6x² - 9x + 12;A
+44;La expresión (x² + 2x - 3) - (x² - x + 5) simplificada es:;3x - 8;x - 8;3x + 2;3x - 2;A
+45;¿Cuántos términos no semejantes hay en: 2x, 3y, 5z, -4x, 7y?;Tres grupos;Cinco términos;Dos grupos;Ninguno;A
+46;Al multiplicar (x - 2)(x + 2)(x² + 4), el resultado es:;x⁴ - 16;x⁴ + 16;x⁴ - 4;x⁴ - 8;A
+47;Si el perímetro de un cuadrado es 4(2x - 3), ¿cuál es la longitud de un lado?;8x - 12;2x - 3;x - 3;4x - 6;B
+48;La división de (x⁴ - 16) entre (x² - 4) da como cociente:;x² + 4;x² - 4;x + 2;x - 2;A
+49;Al simplificar 2x - {3x - [4x - (5x - 6)]}, el resultado es:;4x - 6;-4x + 6;4x + 6;-4x - 6;B
+50;El producto (2x + 1)(3x² - x + 4) es igual a:;6x³ + x² + 7x + 4;6x³ - 2x² + 8x + 3x² - x + 4;6x³ + x² + 7x - 4;6x³ - x² + 7x + 4;A
+51;¿Cuál es el resultado de (a+b)²?;a² + b²;a² + 2ab + b²;a² - 2ab + b²;2a² + 2b²;B
+52;Al desarrollar (x-y)², ¿qué término representa el doble producto?;x²;-2xy;y²;xy;B
+53;¿Cuántos términos tiene el desarrollo de (a+b)ⁿ?;n;n-1;n+1;2n;C
+54;El producto (a+b)(a-b) es igual a:;a² + b²;a² - b²;2a² - 2b²;a - b;B
+55;¿Cuál es el coeficiente del segundo término en el desarrollo de (a+b)⁵?;1;5;10;15;B
+56;Al desarrollar (2x+3)², el término independiente es:;4;6;9;12;C
+57;¿Cuál es el resultado de (x+5)(x-3)?;x² + 2x - 15;x² - 2x + 15;x² + 2x + 15;x² - 8x - 15;A
+58;El desarrollo de (a-b)³ comienza con:;a³ + 3a²b;a³ - 3a²b;-a³ + 3a²b;a³ - b³;B
+59;¿Cuánto vale 5!?;60;100;120;150;C
+60;Si (x+a)(x+b) = x² + 7x + 12, entonces a·b es:;7;12;19;-12;B
+61;El producto (2a+3b)(2a-3b) resulta en:;4a² - 9b²;4a² + 9b²;2a² - 3b²;4a - 9b;A
+62;¿Cuál es el término central en el desarrollo de (x+y)⁴?;4x²y²;6x²y²;8x²y²;10x²y²;B
+63;Al desarrollar (3x-2)³, el coeficiente de x² es:;-18;-54;54;18;B
+64;¿Cuánto es 0! por definición?;0;1;10;indefinido;B
+65;El resultado de (x²+y²)(x²-y²) es:;x⁴ - y⁴;x⁴ + y⁴;x² - y²;2x⁴ - 2y⁴;A
+66;En el triángulo de Pascal, ¿qué fila corresponde a (a+b)³?;1 2 1;1 3 3 1;1 4 6 4 1;1 5 10 10 5 1;B
+67;¿Cuál es el último término en el desarrollo de (2a-b)⁴?;16a⁴;#¿NOMBRE?;b⁴;-16b⁴;C
+68;Si se desarrolla (x+2)(x-5), el coeficiente de x es:;-3;3;-10;7;A
+69;¿Cuántos términos tiene el cuadrado de un trinomio?;3;4;6;9;C
+70;El desarrollo de (a+b+c)² incluye:;solo cuadrados;cuadrados y dobles productos;solo productos triples;cuadrados y productos simples;B
+71;¿Cuál es el resultado de (m-n)(m+n)(m²+n²)?;m⁴ - n⁴;m⁴ + n⁴;m² - n²;2m⁴ - 2n⁴;A
+72;Al desarrollar (x³-y)², el término xy² es:;-2x³y;no existe;-x³y²;-2x³y;B
+73;¿Cuánto vale 7!/5!?;42;35;21;14;A
+74;En (a+b)⁷, ¿cuál es el coeficiente del cuarto término?;21;35;7;15;B
+75;El producto (3x+4)(3x-4) es igual a:;9x² - 16;9x² + 16;6x² - 16;3x² - 4;A
+76;¿Cuál es el exponente de b en el tercer término de (a+b)⁵?;2;3;4;5;A
+77;Al desarrollar (2a+3b)³, el término constante es:;8a³;27b³;6ab;54a²b;B
+78;Si (x+a)(x+b) = x² - 5x + 6, entonces a+b es:;-5;5;6;11;A
+79;¿Cuántos términos tiene (a+b)⁶ desarrollado?;5;6;7;8;C
+80;El desarrollo de (x-1)³ es:;x³ - 3x² + 3x - 1;x³ + 3x² - 3x - 1;x³ - 1;x³ - 3x² - 3x - 1;A
+81;¿Cuál es el resultado de (a²+b)(a²-b)?;a⁴ - b²;a⁴ + b²;a⁴ - b;a² - b²;A
+82;En el binomio de Newton, si n=4, ¿cuántos coeficientes diferentes hay?;3;4;5;6;C
+83;¿Cuál es el término que contiene a³b² en (a+b)⁵?;10a³b²;5a³b²;20a³b²;15a³b²;A
+84;Al desarrollar (x+y)² + (x-y)², el resultado es:;4xy;2x² + 2y²;2x²;4x² + 4y²;B
+85;¿Cuánto es n!/(n-1)!?;1;n;n-1;n!;B
+86;El producto (a+b-c)(a+b+c) se puede expresar como:;(a+b)² - c²;a² + b² - c²;(a+b)² + c²;a² - b² + c²;A
+87;¿Cuál es el coeficiente de a²b³ en (a+b)⁵?;5;10;15;20;B
+88;Al desarrollar (2x-3y)², el coeficiente de xy es:;-6;6;-12;12;C
+89;Si (x+3)(x+k) = x² + 7x + 12, entonces k vale:;3;4;7;12;B
+90;¿Cuántos términos tiene el desarrollo completo de (a-b)⁸?;7;8;9;10;C
+91;El resultado de (x+2)³ - (x-2)³ es:;24x + 16;24x² + 16;8x³;24x;A
+92;¿Cuál es el término medio en (a+b)⁶?;15a³b³;20a³b³;10a³b³;6a³b³;B
+93;Al desarrollar (x²+1)(x²-1)(x⁴+1), el resultado es:;x⁸ - 1;x⁸ + 1;x⁴ - 1;x⁶ - 1;A
+94;¿Cuánto es 10!/8!?;20;72;90;80;C
+95;En (2a-b)³, el coeficiente del término a²b es:;-6;-12;6;12;B
+96;El producto (x+y+z)(x+y-z) es igual a:;(x+y)² - z²;x² + y² - z²;(x-y)² + z²;x² + y² + z²;A
+97;¿Cuál es el exponente total de cada término en (a+b)⁷?;6;7;8;variable;B
+98;Al desarrollar (3x+2y)², el término 12xy representa:;el cuadrado del primero;el doble producto;el cuadrado del segundo;el triple producto;B
+99;Si (x-4)(x+k) = x² - x - 12, entonces k vale:;-3;3;-4;4;B
+100;¿Cuál es la suma de coeficientes en (a+b)⁴?;4;8;16;32;C
+101;¿Qué condiciones debe cumplir un polinomio para ser considerado entero y racional?;Tener letras en el denominador;No tener letras en el denominador ni raíces inexactas;Solo tener raíces exactas;Tener grado mayor a 3;B
+102;En el Teorema del Residuo, ¿qué indica que una división sea exacta?;Que el residuo sea 1;Que el residuo sea diferente de cero;Que el residuo sea cero;Que el divisor sea cero;C
+103;Para hallar el residuo usando el Teorema del Residuo, el valor de la variable se obtiene de:;Igualar el divisor a cero;Igualar el dividendo a cero;Derivar el divisor;Multiplicar divisor por dividendo;A
+104;En la Regla de Ruffini, ¿cuántas unidades menos tiene el grado del cociente respecto al dividendo?;Dos unidades;Una unidad;Tres unidades;El mismo grado;B
+105;¿Cuál es el residuo de dividir m³-2m²-18m-1 entre m+2?;0;3;-3;5;B
+106;En la división sintética, ¿dónde se escribe el valor de la variable?;Arriba a la derecha;A la izquierda de las líneas;Debajo de la línea horizontal;En el centro;B
+107;¿Cuándo es (aⁿ-bⁿ)/(a-b) un cociente notable?;Solo cuando n es par;Solo cuando n es impar;Cuando n es par o impar;Nunca es cociente notable;C
+108;¿Cuándo es (aⁿ+bⁿ)/(a+b) un cociente notable?;Cuando n es par;Cuando n es impar;Cuando n es cualquier número;Solo cuando n=2;B
+109;¿Cuándo es (aⁿ+bⁿ)/(a-b) un cociente notable?;Cuando n es impar;Cuando n es par;Nunca es cociente notable;Solo cuando n=3;B
+110;En un cociente notable, el número de términos del desarrollo es igual a:;El exponente menos uno;El exponente más uno;El exponente;El doble del exponente;C
+111;Si el signo del divisor en un cociente notable es positivo, los signos del desarrollo son:;Todos positivos;Todos negativos;Alternados +,-,+,-;Alternados -,+,-,+;C
+112;Si el signo del divisor en un cociente notable es negativo, los signos del desarrollo son:;Alternados +,-,+;Todos negativos;Todos positivos;Alternados -,+,-;C
+113;¿Cuál es el resultado de (x²-4)/(x-2)?;x-2;x+2;2x;x²+2;B
+114;¿Cuál es el cociente de (a³-b³)/(a-b)?;a²-ab+b²;a²+ab+b²;a²-b²;a³+b³;B
+115;En la división (a³+b³)/(a+b), el resultado es:;a²+ab+b²;a²-ab+b²;a²+b²;a³-b³;B
+116;¿Cuál es el valor de 5!?;60;100;120;150;C
+117;¿Cuál es el valor de 0! por convención?;0;1;Indefinido;10;B
+118;Al dividir x⁷-1 entre x-1, ¿cuántos términos tiene el cociente?;5;6;7;8;C
+119;En (aⁿ-bⁿ)/(a+b) con n impar, la división es:;Exacta;Inexacta;Imposible;Depende de a y b;B
+120;Para que x²-x+K entre x+2 sea exacta, ¿cuál debe ser el valor de K?;-6;6;-10;10;B
+121;¿Cuál es el residuo de dividir a⁴-3a²+1 entre a-1?;-1;0;1;2;A
+122;En la Regla de Ruffini, la última cantidad obtenida representa:;El primer coeficiente;El cociente completo;El residuo;El divisor;C
+123;¿Cuál es el cociente de (27m³-125n³)/(3m-5n)?;9m²+15mn+25n²;9m²-15mn+25n²;3m²+5mn+n²;27m²-125n²;A
+124;Al dividir (x⁴-16)/(x-2), el grado del cociente es:;2;3;4;5;B
+125;¿Cuándo NO es cociente notable (aⁿ+bⁿ)/(a-b)?;Cuando n es impar;Cuando n es par;Cuando n=2;Nunca;A
+126;El residuo de x³-3x²+2x-1 entre x-2 es:;-1;0;1;3;C
+127;¿Qué forma debe tener el divisor para aplicar el Teorema del Residuo?;ax±b;ax²+b;ax+bx+c;Cualquier forma;A
+128;En (a⁵-b⁵)/(a-b), el tercer término del cociente es:;a³b²;a²b³;a³b;ab³;A
+129;Para aplicar la Regla de Ruffini, el polinomio dividendo debe estar:;En cualquier orden;Ordenado y completo;Solo ordenado;Sin términos faltantes;B
+130;¿Cuál es el cociente de (x²-9)/(x+3)?;x-3;x+3;3-x;3x;A
+131;El factorial de 1! es igual a:;0;1;2;Indefinido;B
+132;En (x⁶-y⁶)/(x-y), ¿cuántos términos tiene el cociente?;4;5;6;7;C
+133;Si al dividir P(x) entre x-a el residuo es 0, entonces:;a es raíz de P(x);a no es raíz;P(x) es constante;El grado aumenta;A
+134;¿Cuál es el cociente de (8a³+b³)/(2a+b)?;4a²-2ab+b²;4a²+2ab+b²;2a²-ab+b²;8a²+b²;A
+135;En división sintética, ¿cómo se completan los términos faltantes?;Con uno;Con cero;Con el coeficiente anterior;No se completan;B
+136;El residuo de x⁴-3x+5 entre x-2 es:;10;11;13;15;B
+137;¿Cuál es el resultado de (m²-144b⁴)/(m-12b²)?;m+12b²;m-12b²;2m+b²;m²+144b⁴;A
+138;En (aⁿ+bⁿ)/(a+b) con n par, la división es:;Exacta;Inexacta;Depende de a;Depende de b;B
+139;Para que 7x²-5x+K entre x-5 sea exacta, K debe ser:;-150;150;-175;175;A
+140;¿Cuál es el segundo término del cociente (a⁵-b⁵)/(a-b)?;a⁴b;a³b²;#¿NOMBRE?;a⁵b;A
+141;El residuo de 2a⁴-3a+1 entre a+2 es:;31;41;51;61;A
+142;En la forma general de cociente notable, las potencias deben ser:;Diferentes;Iguales;Una el doble de otra;Consecutivas;B
+143;¿Cuál es el cociente de (x³-8)/(x-2)?;x²+2x+4;x²-2x+4;x²+4x+8;x²-4;A
+144;En (x¹⁰-y⁵)/(x²-y), ¿cuántos términos tiene el cociente?;3;4;5;6;C
+145;El residuo de x³-2x²+3x-1 entre x+1 es:;-7;-5;5;7;A
+146;¿Cuál es el cociente de (1-125a³)/(1-5a)?;1+5a+25a²;1-5a+25a²;1+5a-25a²;25a²-1;A
+147;Para n=7 en (aⁿ+bⁿ)/(a+b), la división es:;Exacta;Inexacta;Imposible;Indeterminada;A
+148;El residuo de m³-2m²-m+1 entre m-3 es:;1;7;13;19;C
+149;¿Cuál es el cuarto término de (x⁵-y⁵)/(x-y)?;x²y³;xy⁴;x³y²;xy³;A
+150;En división sintética con divisor 2x-1, el valor de x es:;-0,5;1-feb;-2;2;B
+151;¿Qué es la descomposición factorial de una expresión algebraica?;Simplificar la expresión;Factorizarla en términos de sus factores irreducibles;Expandir la expresión;Resolver la ecuación;B
+152;En el factor común, ¿qué se busca identificar?;Un factor presente en todos los términos;El término de mayor grado;La suma de coeficientes;El producto de variables;A
+153;¿Cuál es la regla fija para diferencia de cuadrados perfectos?;a²-b²=(a-b)²;a²-b²=(a+b)(a-b);a²-b²=(a+b)²;a²-b²=a-b;B
+154;Para que un trinomio sea cuadrado perfecto, ¿qué condición debe cumplir el término central?;Ser el doble del producto de las raíces;Ser la suma de las raíces;Ser el cuadrado de las raíces;Ser el triple del producto;A
+155;¿Cuándo se aplica el método de aspa simple?;Solo en binomios;En trinomios de la forma x²+bx+c;Solo en diferencia de cuadrados;En cualquier polinomio;B
+156;¿Cuál es la factorización de a³+b³?;(a+b)(a²-ab+b²);(a+b)(a²+ab+b²);(a-b)(a²+ab+b²);(a+b)³;A
+157;¿Cuál es la factorización de a³-b³?;(a-b)(a²-ab+b²);(a-b)(a²+ab+b²);(a+b)(a²-ab+b²);(a-b)³;B
+158;En factor común por agrupación, ¿cuántos términos se agrupan típicamente?;Siempre dos;En igual número;Siempre tres;Todos juntos;B
+159;¿Qué caracteriza a un cuatrinomio cubo perfecto?;Tres términos ordenados;Cuatro términos con cubos perfectos en extremos;Solo binomios;Dos términos iguales;B
+160;¿Cuál es la factorización de x²-y²?;(x-y)²;(x+y)²;(x+y)(x-y);x-y;C
+161;Para factorizar suma o diferencia de potencias iguales e impares, el exponente debe ser:;Par;Impar;Cualquiera;Primo;B
+162;¿Qué método se usa para factorizar polinomios de grado mayor a 2 con una variable?;Aspa simple;Método de evaluación con Ruffini;Diferencia de cuadrados;Factor común;B
+163;¿Cuál es la factorización correcta de 4x²-9?;(2x-3)(2x-3);(2x+3)(2x+3);(2x+3)(2x-3);(4x+9)(x-1);C
+164;En el método de evaluación, ¿qué se buscan primero?;Los divisores del coeficiente principal;Los divisores del término independiente;Las raíces complejas;Los números primos;B
+165;¿Cuál es la factorización de x²+6x+9?;(x+3)(x+3);(x-3)(x-3);(x+9)(x+1);(x+6)(x+3);A
+166;¿Qué signo tiene el término central en (a-b)²?;Positivo;Negativo;Ambos;Ninguno;B
+167;Para factorizar ax²+bx+c por aspa simple, ¿qué se descompone primero?;El término central;Los términos extremos;Todo el trinomio;Solo el coeficiente;B
+168;¿Cuál es la factorización de 27m³-8?;(3m-2)(9m²+6m+4);(3m-2)(9m²-6m+4);(3m+2)(9m²-6m+4);(3m-2)³;A
+169;En combinación de casos, ¿hasta cuándo se factoriza?;Un paso;Dos pasos;Hasta su mínima expresión;Hasta tener binomios;C
+170;¿Qué caracteriza al factor común polinomio?;Un número común;Una expresión con signos de agrupación común;Una variable común;Un exponente común;B
+171;¿Cuál es la factorización de x²-10x+25?;(x-5)²;(x+5)²;(x-10)(x-15);(x-5)(x+5);A
+172;Para que a³+b³ sea factorizable, ¿qué condición se requiere?;Que sea par;Que el exponente sea impar;Que sea negativo;Ninguna condición especial;B
+173;¿Cuál es el primer paso en la Regla de Ruffini para factorización?;Dividir todo;Disponer coeficientes ordenados;Factorizar directamente;Buscar raíces complejas;B
+174;¿Cuál es la factorización de x³-1?;(x-1)(x²+x+1);(x+1)(x²-x+1);(x-1)³;(x-1)(x+1);A
+175;En x²+bx+c, si b=7 y c=12, ¿cuáles son los factores?;(x+3)(x+4);(x+2)(x+5);(x+6)(x+1);(x+7)(x+12);A
+176;¿Qué indica que una factorización está completa?;Tiene dos factores;Todos los factores son irreducibles;Tiene factor común;Es un binomio;B
+177;¿Cuál es la factorización de 9x²-16y²?;(3x-4y)²;(3x+4y)(3x-4y);(9x-16y)(x+y);(3x+4y)²;B
+178;Para trinomio cuadrado perfecto, los términos extremos deben ser:;Negativos;Positivos;Cuadrados perfectos;Impares;C
+179;¿Cuál es la factorización de x²-7x+12?;(x-3)(x-4);(x+3)(x+4);(x-6)(x-2);(x-12)(x-1);A
+180;En el método de agrupación, ¿cuántos grupos se forman típicamente?;Uno;Dos;Tres;Cuatro;B
+181;¿Cuál es la factorización de 8a³+27b³?;(2a+3b)(4a²-6ab+9b²);(2a-3b)(4a²+6ab+9b²);(2a+3b)(4a²+6ab+9b²);(8a+27b)³;A
+182;¿Qué caracteriza a binomios conjugados?;Mismos términos, signos iguales;Mismos términos, signos opuestos;Términos diferentes;Exponentes diferentes;B
+183;¿Cuál es la factorización de x⁴-16?;(x²+4)(x²-4);(x²+4)(x+2)(x-2);(x+2)(x-2)(x²+4);Ambas b y c;D
+184;Para x²+5x-6, ¿cuál es la factorización correcta?;(x+6)(x-1);(x-6)(x+1);(x+3)(x-2);(x-3)(x+2);A
+185;¿Cuál es la regla para a²+2ab+b²?;(a-b)²;(a+b)²;(a+b)(a-b);a²-b²;B
+186;En 12x²-7x-12, ¿qué método se usa?;Factor común;Aspa simple;Diferencia de cuadrados;Suma de cubos;B
+187;¿Cuál es la factorización de x³+8?;(x+2)(x²-2x+4);(x-2)(x²+2x+4);(x+2)(x²+2x+4);(x+8)³;A
+188;¿Qué representa el residuo cero en la Regla de Ruffini?;División inexacta;El valor es raíz del polinomio;Error en cálculo;No hay factorización;B
+189;¿Cuál es la factorización de 25x²-10x+1?;(5x-1)²;(5x+1)²;(5x-1)(5x+1);(25x-1)²;A
+190;Para aⁿ-bⁿ con n impar, la factorización incluye:;(a-b) como factor;(a+b) como factor;No se puede factorizar;Solo números;A
+191;¿Cuál es la factorización de x²-9?;(x-3)²;(x+3)²;(x+3)(x-3);No se factoriza;C
+192;En 6x²+13x-5, el primer paso del aspa es:;Factorizar 6x² y -5;Sumar términos;Dividir todo;Restar coeficientes;A
+193;¿Cuál es la factorización de x³-27?;(x-3)(x²+3x+9);(x+3)(x²-3x+9);(x-3)³;(x-27);A
+194;¿Qué es un factor irreducible?;No puede factorizarse más;Es primo;Es par;Es negativo;A
+195;¿Cuál es la factorización de x⁴-y⁴?;(x²+y²)(x²-y²);(x+y)(x-y)(x²+y²);(x²+y²)(x+y)(x-y);Ambas b y c;D
+196;Para x²-2x-15, ¿cuáles son los factores?;(x-5)(x+3);(x+5)(x-3);(x-15)(x+1);(x-3)(x+5);A
+197;¿Cuál es la factorización de 64-x³?;(4-x)(16+4x+x²);(4+x)(16-4x+x²);(4-x)(16-4x+x²);(64-x)²;A
+198;En factor común, si todos los términos tienen x², ¿qué se extrae?;x;x²;x³;2x;B
+199;¿Cuál es la factorización de x²+8x+16?;(x+4)²;(x-4)²;(x+8)(x+2);(x+4)(x-4);A
+200;Para 3x²-11x-4, ¿cuál es la factorización correcta?;(3x+1)(x-4);(3x-1)(x+4);(3x-4)(x+1);(3x+4)(x-1);A
+201;¿Qué es el máximo común divisor (M.C.D.) de expresiones algebraicas?;La expresión de menor coeficiente y grado;La expresión de mayor coeficiente y grado contenida exactamente;La suma de todas las expresiones;El producto de los términos;B
+202;Para hallar el M.C.D. de monomios en la parte literal, ¿qué se busca?;Letras comunes con mayor exponente;Letras comunes con menor exponente;Todas las letras diferentes;Letras no comunes;B
+203;¿Qué es el mínimo común múltiplo (m.c.m.) de expresiones algebraicas?;La expresión de mayor grado divisible por todas;La expresión de menor coeficiente y grado divisible exactamente por cada una;La suma de las expresiones;El M.C.D. multiplicado por 2;B
+204;Para hallar el m.c.m. de monomios en la parte literal, ¿qué se toma?;Letras comunes con menor exponente;Solo letras diferentes;Todas las letras con mayor exponente;Letras comunes solamente;C
+205;¿Cuál es el primer paso para hallar el M.C.D. de polinomios?;Sumar todos los términos;Expresar en productos mediante factorización;Dividir por el término mayor;Multiplicar todos los polinomios;B
+206;En el M.C.D. de polinomios, ¿qué factores se toman?;Todos los factores con mayor exponente;Solo factores comunes con menor exponente;Todos los factores diferentes;Factores no comunes;B
+207;En el m.c.m. de polinomios, ¿qué factores se consideran?;Solo factores comunes;Solo factores no comunes;Factores comunes y no comunes con mayor exponente;Factores comunes con menor exponente;C
+208;¿Cuál es el M.C.D. de 84x⁵y²z⁶ y 126x³y⁴w⁵?;42x³y²;21x³y²;42x⁵y⁴;126x³y²;A
+209;¿Cuál es el M.C.D. de expresiones sin términos comunes como ab², mn², amx?;ab;1;mn;amx;B
+210;Para hallar el m.c.m. de la parte numérica, ¿qué método se usa?;Suma de coeficientes;Descomposición en factores primos;División directa;Resta de términos;B
+211;¿Cuál es el m.c.m. de 42a²bc, 21a²b²m y 15a⁵x?;210a⁵b²cmx;42a²bc;21a⁵bmx;105a²bcm;A
+212;En el M.C.D. de 160a⁷b³c², 192b⁶c⁴d y 48ab⁴c⁴, ¿cuál es el coeficiente numérico?;8;16;32;48;B
+213;¿Qué se debe hacer primero al calcular M.C.D. de polinomios como x³-3x²-4?;Ordenar el polinomio;Factorizar completamente;Sumar los términos;Derivar la expresión;B
+214;¿Cuál es el M.C.D. de x²-4 y x²-3x+2?;x-2;x+2;x-1;(x-2)(x+2);A
+215;¿Cuál es el m.c.m. de (x-1)² y (x-1)³?;(x-1)²;(x-1)³;(x-1)⁵;x-1;B
+216;Para m²-n² y m+n, ¿cuál es el M.C.D.?;m-n;m+n;m²-n²;1;B
+217;¿Cuál es el m.c.m. de x²-9 y x-3?;x-3;x+3;x²-9;(x+3)(x-3);C
+218;En el M.C.D. de m³+n³ y m+n, el factor común es:;m-n;m+n;m²-mn+n²;m³+n³;B
+219;¿Cuál es el m.c.m. de 15mn², 10m², 20mn y 25n⁴?;300m²n⁴;150m²n²;75mn²;300mn⁴;A
+220;Para hallar M.C.D. de (x-1)² y (x-1)(x+2), ¿cuál es el resultado?;x-1;(x-1)²;x+2;(x-1)(x+2);A
+221;¿Cuál es el m.c.m. de x²-4 y x²-4x+4?;(x-2)²(x+2);x²-4;(x-2)²;x-2;A
+222;En expresiones con factores comunes elevados a diferentes potencias, el M.C.D. toma:;La potencia mayor;La potencia menor;La suma de potencias;El producto de potencias;B
+223;¿Cuál es el M.C.D. de 6x+6 y 4x-4?;2;6;2(x+1);2(x-1);A
+224;Para el m.c.m., si un factor aparece en solo una expresión, ¿se incluye?;No se incluye;Se incluye con su exponente;Se incluye con exponente 1;Depende del caso;B
+225;¿Cuál es el m.c.m. de x³-8 y x-2?;x-2;x²+2x+4;x³-8;(x-2)(x²+2x+4);D
+226;En M.C.D. de polinomios factorizados, ¿qué factores se multiplican?;Todos los factores;Solo factores comunes con menor exponente;Solo factores diferentes;Factores no comunes;B
+227;¿Cuál es el M.C.D. de a³-b³ y a²-b²?;a-b;a+b;a²-b²;a³-b³;A
+228;Para m.c.m. de 12x-36 y 8x-8, primero se debe:;Sumar las expresiones;Factorizar ambas expresiones;Dividir por x;Elevar al cuadrado;B
+229;¿Cuál es el m.c.m. de (x+2)² y (x+2)(x-3)?;(x+2);(x+2)²(x-3);(x+2)(x-3);(x+2)²;B
+230;En el M.C.D. de 50xy³ y 125x³y, ¿cuál es la parte literal?;xy;x³y³;xy³;x³y;A
+231;¿Cuál es el m.c.m. de a²+2a+1 y a²-1?;(a+1)(a-1);(a+1)²(a-1);a²-1;(a+1)²;B
+232;Para M.C.D. de expresiones con coeficientes 84, 126 y 42, el M.C.D. numérico es:;42;84;21;126;A
+233;¿Cuál es el M.C.D. de x²-5x+6 y x²-4?;x-2;x-3;(x-2)(x-3);1;A
+234;En m.c.m. de monomios, ¿se toman letras que no están en todas las expresiones?;No se toman;Se toman con exponente mayor que tengan;Solo si aparecen dos veces;Se ignoran;B
+235;¿Cuál es el m.c.m. de 3x+3 y 6x-6?;3;6(x+1)(x-1);3(x+1);6x;B
+236;Para M.C.D. de a³-a²-6a y a²-4, ¿cuál es el factor común?;a;a-2;a+2;a(a-2);B
+237;¿Cuál es el m.c.m. de x²+x y x²-1?;x(x+1)(x-1);x²-1;x(x+1);x²+x;A
+238;En M.C.D. de 20x²y³ y 30x³y², ¿cuál es el coeficiente?;10;20;5;30;A
+239;¿Cuál es el M.C.D. de 2x²-8 y x²-4x+4?;2;2(x-2);x-2;2(x+2);C
+240;Para m.c.m. de x³+27 y x+3, el resultado es:;x+3;x³+27;(x+3)(x²-3x+9);x²-3x+9;B
+241;¿Cuál es el M.C.D. de 15a²b³c y 10ab⁴c²?;5abc;5ab³c;15abc;10abc;A
+242;En m.c.m. de polinomios, si un factor está al cuadrado en uno y al cubo en otro, se toma:;Al cuadrado;Al cubo;A la quinta potencia;No se toma;B
+243;¿Cuál es el m.c.m. de 4x²-4 y 6x-6?;12(x-1)(x+1);4(x-1);6(x-1);12(x-1);A
+244;Para M.C.D. de x³-x y x²-1, ¿cuál es el resultado?;x-1;x+1;x(x-1);(x-1)(x+1);D
+245;¿Cuál es el m.c.m. de x²+3x+2 y x²+4x+3?;(x+1)(x+2)(x+3);x+1;(x+2)(x+3);x²+3x+2;A
+246;En M.C.D. de expresiones algebraicas, ¿qué significa que esté contenida exactamente?;Que sea divisor;Que sea múltiplo;Que sea factor común;Que sea suma;A
+247;¿Cuál es el M.C.D. de 18x²y³z y 24x³y²z²?;6x²y²z;6xyz;18x²y²z;12x²y²z;A
+248;Para m.c.m. de a²-b² y a+b, el resultado es:;a+b;a-b;a²-b²;(a+b)(a-b);C
+249;¿Cuál es el M.C.D. de x⁴-16 y x²-4?;x-2;x+2;x²-4;(x-2)(x+2);C
+250;En m.c.m. de 12m²n y 18mn³, ¿cuál es el resultado?;36m²n³;6mn;36mn;12m²n³;A
+251;¿Qué es una fracción algebraica?;Una expresión con solo números;Una expresión de la forma a/b donde a y b son expresiones algebraicas y b≠0;Una ecuación con variables;Un polinomio dividido por un número;B
+252;¿Cuántos signos deben considerarse en una fracción algebraica?;Dos signos;Tres signos: fracción, numerador y denominador;Cuatro signos;Un solo signo;B
+253;¿Qué ocurre si se cambia el signo del numerador y denominador simultáneamente?;La fracción cambia de valor;La fracción se hace negativa;La fracción no se altera;La fracción se indefine;C
+254;¿Cuántos cambios de signos pueden hacerse sin alterar una fracción?;Un cambio;Dos cambios;Tres cambios;Cuatro cambos;C
+255;Para cambiar el signo de un polinomio en el numerador o denominador, ¿qué se debe hacer?;Cambiar solo el primer término;Cambiar el signo a cada término del polinomio;Multiplicar por -1 solo el último término;Dividir entre -1;B
+256;¿Cuántos factores se pueden cambiar de signo sin alterar el signo de la fracción?;Un número impar;Un número par;Cualquier cantidad;Solo un factor;B
+257;¿Qué significa reducir una fracción algebraica?;Eliminar términos;Cambiar su forma sin cambiar su valor;Factorizar el denominador;Sumar numerador y denominador;B
+258;Una fracción es irreducible cuando sus términos son:;Iguales;Primos entre sí;Múltiplos;Factorizables;B
+259;Para sumar fracciones algebraicas con diferente denominador, primero se debe:;Sumar numeradores directamente;Encontrar el m.c.m. de los denominadores;Multiplicar denominadores;Factorizar numeradores;B
+260;¿Qué se hace después de reducir fracciones al mínimo común denominador?;Se dividen los numeradores;Se multiplican las fracciones;Se suman los numeradores sobre el denominador común;Se restan los denominadores;C
+261;Para multiplicar fracciones algebraicas, ¿cuál es el primer paso?;Sumar numeradores;Descomponer en factores y simplificar;Encontrar m.c.m.;Dividir denominadores;B
+262;La regla para dividir fracciones algebraicas es:;Sumar el divisor;Multiplicar el dividendo por el divisor invertido;Restar numeradores;Factorizar ambas fracciones;B
+263;¿Qué es una fracción compleja?;Una fracción simple;Una fracción donde numerador o denominador contienen fracciones;Una fracción con exponentes altos;Una fracción sin denominador;B
+264;¿Cuál es el valor de 0/a donde a≠0?;Indefinido;Infinito;0;1;C
+265;¿Cuál es la interpretación de a/0?;0;1;Infinito;Indefinido;C
+266;¿Qué valor tiene a/∞?;Infinito;1;0;a;C
+267;¿Qué representa la forma 0/0?;Cero;Uno;Infinito;Valor indeterminado;D
+268;Al simplificar 24x³y⁵/36x²y³, el resultado es:;2xy²/3;2x²y²/3;xy/2;2xy/3;A
+269;Para la fracción (a-b)/(b-a), ¿cuál es su forma equivalente?;1;-1;(b-a)/(a-b);a/b;B
+270;Si se cambia el signo a un número impar de factores, ¿qué pasa con el signo de la fracción?;No cambia;Cambia;Se indefine;Se hace cero;B
+271;Al simplificar x²-4/(x-2), el resultado es:;x-2;x+2;x²+2;2x;B
+272;Para sumar 1/x + 1/y, el m.c.m. de los denominadores es:;x+y;xy;x-y;x/y;B
+273;¿Cuál es el resultado de (a/b)÷(c/d)?;(ad)/(bc);(ac)/(bd);(bd)/(ac);(bc)/(ad);A
+274;Al multiplicar (x²-9)/(x+3) por 1/(x-3), el resultado es:;x-3;x+3;1;(x+3)/(x-3);B
+275;Para factorizar y simplificar (x²-1)/(x-1), el resultado es:;x-1;x+1;x²+1;1;B
+276;¿Cuál es el m.c.m. de (x+2) y (x-2)?;x;(x+2)(x-2);x²-4;2x;B
+277;Al simplificar (a²-b²)/(a+b), el resultado es:;a-b;a+b;a²-b;ab;A
+278;Para dividir fracciones, el divisor debe ser:;Sumado;Restado;Invertido y multiplicado;Factorizado;C
+279;¿Qué se debe hacer primero al simplificar fracciones complejas?;Sumar términos;Simplificar numerador y denominador por separado;Multiplicar;Factorizar todo;B
+280;Al cambiar el signo de la fracción y del numerador, ¿qué pasa?;La fracción se altera;La fracción no se altera;Se hace cero;Se indefine;B
+281;Para (x²-x-6)/(x-3), al factorizar el numerador se obtiene:;(x-3)(x+2);(x+3)(x-2);(x-3)(x-2);(x+3)(x+2);A
+282;¿Cuál es el resultado de 0/15?;15;Infinito;0;Indeterminado;C
+283;Si a/b = c/d, entonces ad es igual a:;bc;b+c;bd;ac;A
+284;Para restar fracciones algebraicas, después del m.c.m. se debe:;Sumar numeradores;Restar numeradores y partir por denominador común;Multiplicar numeradores;Dividir denominadores;B
+285;Al simplificar 75x⁸y⁵/100x⁵y⁷, el resultado es:;3x³/(4y²);3x³/(4y);3x/(4y²);x³/(4y²);A
+286;¿Qué valor tiene 250/0?;0;250;Infinito;Indeterminado;C
+287;Para multiplicar (a+b)/c por (c-d)/e, primero se debe:;Encontrar m.c.m.;Multiplicar numeradores entre sí y denominadores entre sí;Sumar las fracciones;Factorizar c;B
+288;En la fracción (x-y)/(y-x), el denominador equivale a:;x-y;#¿NOMBRE?;x+y;xy;B
+289;Al simplificar (m³-n³)/(m-n), considerando que a³-b³=(a-b)(a²+ab+b²), resulta:;m²+mn+n²;m²-mn+n²;m+n;m-n;A
+290;Para (x²+5x+6)/(x+2), al factorizar el numerador:;(x+2)(x+3);(x+2)(x-3);(x-2)(x+3);(x-2)(x-3);A
+291;¿Cuál es el resultado de 24/∞?;24;Infinito;0;Indeterminado;C
+292;Al simplificar (4x²-9)/(2x+3), el resultado es:;2x-3;2x+3;4x-3;x-3;A
+293;Para sumar a/(x-y) + b/(y-x), se debe considerar que:;Los denominadores son iguales;(y-x)=-(x-y);x-y=y-x;No se pueden sumar;B
+294;Al multiplicar y simplificar (x²-4)/x · x/(x+2), el resultado es:;x-2;x+2;x;x²-2;A
+295;¿Cuál es la interpretación correcta de 0·∞?;0;Infinito;1;Indeterminado;D
+296;Para simplificar fracciones, se debe encontrar el M.C.D. de:;Solo numeradores;Solo denominadores;Numerador y denominador;Términos semejantes;C
+297;Al dividir (a²-1)/(a+1) entre (a-1)/(a+2), el resultado es:;(a+2);(a-2);(a+1)/(a-2);a+2;A
+298;¿Cuándo una fracción está en su mínima expresión?;Cuando tiene factores comunes;Cuando numerador y denominador son primos entre sí;Cuando el denominador es 1;Cuando es positiva;B
+299;Para la operación (2/x) + (3/x), el resultado es:;5/x;5/x²;5/(2x);2+3/x;A
+300;Al simplificar (x³-8)/(x-2), usando a³-b³=(a-b)(a²+ab+b²), resulta:;x²+2x+4;x²-2x+4;x²+4;x²-4;A
+301;¿Qué es una ecuación?;Una igualdad absoluta;Una igualdad condicional con incógnitas que se verifica para ciertos valores;Una expresión algebraica sin solución;Una identidad matemática;B
+302;¿Qué es una identidad matemática?;Una ecuación con una sola solución;Una igualdad que se verifica para cualquier valor de las letras;Una ecuación de segundo grado;Una expresión con incógnitas;B
+303;¿Cómo se llama al valor que satisface una ecuación?;Variable;Constante;Raíz o solución;Coeficiente;C
+304;¿Qué es una ecuación numérica?;Una ecuación con solo números;Una ecuación que solo tiene incógnitas como letras;Una ecuación sin solución;Una ecuación de grado superior;B
+305;¿Qué caracteriza a una ecuación literal?;Solo tiene números;Contiene otras letras además de las incógnitas que representan constantes;No tiene solución;Tiene infinitas soluciones;B
+306;¿Cuándo una ecuación es considerada entera?;Cuando tiene denominadores;Cuando ninguno de sus términos tiene denominador;Cuando es de primer grado;Cuando tiene raíces enteras;B
+307;Según el teorema fundamental del álgebra, ¿cuántas raíces tiene una ecuación de grado n?;n-1 raíces;n+1 raíces;Exactamente n raíces;2n raíces;C
+308;¿Cuántas raíces tiene una ecuación de segundo grado según el teorema fundamental?;1 raíz;2 raíces;3 raíces;4 raíces;B
+309;¿Qué dice el primer axioma fundamental de las ecuaciones?;Si se multiplica ambos miembros por un número la igualdad subsiste;Si se suma una misma cantidad a ambos miembros la igualdad subsiste;Si se divide ambos miembros la igualdad subsiste;Si se eleva a una potencia la igualdad subsiste;B
+310;En la transposición de términos, ¿cómo se pasa un término de un miembro a otro?;Multiplicando por -1;Cambiándole de signo;Elevando al cuadrado;Dividiendo entre 2;B
+311;¿Cuál es la forma general de una ecuación lineal de primer grado?;ax² + b = 0;ax + b = 0 con a ≠ 0;ax³ + b = 0;a + bx = 0;B
+312;¿Cuál es la solución de la ecuación ax + b = 0?;x = a/b;x = b/a;x = -b/a;x = -a/b;C
+313;Al resolver 3x = x - 15, ¿cuál es el primer paso correcto?;3x - x = -15;3x + x = 15;x - 3x = 15;3x = 15 + x;A
+314;¿Qué se debe hacer primero al resolver ecuaciones con productos indicados?;Despejar la incógnita;Realizar los productos;Eliminar denominadores;Transponer términos;B
+315;¿Cómo se eliminan los denominadores en una ecuación fraccionaria?;Sumando todos los denominadores;Restando los denominadores;Multiplicando cada término por el MCM de los denominadores;Dividiendo entre el denominador mayor;C
+316;¿Cuál es el MCM de 2, 4 y 3?;6;12;24;8;B
+317;Si la suma de dos números es 40 y el mayor excede al menor en 10, ¿cuál es el menor?;15;20;25;30;A
+318;En una ecuación literal, ¿qué representan las letras adicionales además de las incógnitas?;Variables dependientes;Constantes o cantidades conocidas;Números imaginarios;Coeficientes desconocidos;B
+319;¿Cuál es el procedimiento correcto para resolver 3x/2 + x/4 = 3?;Sumar directamente los términos;Multiplicar por el MCM que es 4;Despejar x inmediatamente;Dividir ambos lados entre 3;B
+320;Si dos números consecutivos suman 39, ¿cuál es el número menor?;12;13;14;19;B
+321;¿Qué significa que una ecuación sea fraccionaria?;Que su solución es una fracción;Que al menos un término tiene denominador;Que todos sus términos son fracciones;Que no tiene solución entera;B
+322;Al resolver (x+1)² = x² + 1, ¿qué tipo de expresión es esta?;Una ecuación;Una identidad;Una inecuación;Una función;A
+323;¿Cuál es el resultado de verificar x = 3 en la ecuación 3x = 8x - 15?;No se verifica;Se verifica correctamente;Da resultado negativo;Da resultado cero;B
+324;En la ecuación ax + b = cx + d, ¿cómo se despeja x?;x = (d-b)/(a-c);x = (b-d)/(a-c);x = (a-c)/(d-b);x = (c-a)/(b-d);A
+325;¿Qué es el primer miembro de una ecuación?;La parte derecha del signo igual;La parte izquierda del signo igual;El resultado;La solución;B
+326;Si la edad de Pedro es el triple de la de Juan y suman 40 años, ¿cuántos años tiene Juan?;10;15;20;30;A
+327;Al resolver 5x - 3 = 2x + 9, ¿cuál es el valor de x?;2;3;4;6;C
+328;¿Cuándo se utiliza la factorización en ecuaciones fraccionarias?;Siempre;Cuando los denominadores son compuestos;Cuando hay productos;Nunca;B
+329;En la ecuación (x-3)(x+4) = 0, ¿cuáles son las soluciones?;x = 3 y x = 4;x = -3 y x = 4;x = 3 y x = -4;x = -3 y x = -4;C
+330;¿Qué se debe hacer si una ecuación tiene signos de agrupación como paréntesis y corchetes?;Ignorarlos;Eliminarlos de adentro hacia afuera;Eliminarlos de afuera hacia adentro;Sumarlos;B
+331;Al resolver x/3 - x/5 = 2, ¿cuál es el MCM de los denominadores?;8;15;30;5;B
+332;Si un número más su doble suman 210, ¿cuál es el número?;60;70;80;105;B
+333;¿Cuál es el quinto axioma fundamental de las ecuaciones?;Si se suman ambos miembros;Si se elevan a una misma potencia o se extrae una misma raíz la igualdad subsiste;Si se multiplican ambos miembros;Si se transponen términos;B
+334;En la ecuación 2(x-1) = 3(x+2), ¿cuál es el primer paso?;Despejar x;Desarrollar los productos;Sumar 1 y 2;Dividir entre 2;B
+335;¿Qué representa el grado de una ecuación?;El número de términos;El mayor exponente de la incógnita;El número de soluciones;El coeficiente mayor;B
+336;Si la tercera parte de un número es 15, ¿cuál es el número?;5;30;45;60;C
+337;Al resolver (x+2)² = x² + 4x + 4, ¿qué resulta?;Una ecuación con solución única;Una identidad que se verifica para todo x;Una ecuación sin solución;Una ecuación de segundo grado;B
+338;¿Cuál es la solución de 2x - 6 = x + 3?;x = 3;x = 6;x = 9;x = -3;C
+339;En una ecuación con denominador compuesto, ¿qué debe hacerse primero?;Despejar x;Factorizar los denominadores;Eliminar paréntesis;Transponer términos;B
+340;Si x/2 + 1 = x/3 + 2, ¿cuál es el valor de x?;2;4;6;8;C
+341;¿Qué significa que dos términos sean semejantes?;Tienen el mismo coeficiente;Tienen la misma variable con el mismo exponente;Tienen el mismo signo;Suman cero;B
+342;Al resolver 4x - 8 = 2x + 4, ¿cuál es x?;2;4;6;8;C
+343;¿Cuál es la característica de una ecuación de primer grado?;Tiene dos incógnitas;El mayor exponente de la incógnita es 1;Tiene infinitas soluciones;No tiene solución;B
+344;Si 3(x-2) = 2(x+1), ¿cuál es el valor de x?;4;6;8;10;C
+345;En la ecuación mx = n, ¿cuál es x si m ≠ 0?;x = m/n;x = n/m;x = mn;x = m+n;B
+346;¿Qué sucede si al resolver una ecuación se llega a 0 = 0?;No tiene solución;Es una identidad con infinitas soluciones;Tiene solución única x = 0;Es una contradicción;B
+347;Al resolver 5x - 10 = 3x + 6, ¿cuál es x?;2;4;6;8;D
+348;¿Cuál es la solución de x - 5 = 2x - 13?;4;6;8;10;C
+349;En la ecuación (x+a)(x-b) = x² + cx + d, ¿qué valor tiene c?;a+b;a-b;ab;-ab;B
+350;Si x/4 - 2 = x/6 + 1, ¿cuál es el valor de x?;12;18;24;36;D
+351;¿Qué es un sistema de ecuaciones simultáneas de primer grado?;Un conjunto de ecuaciones que se resuelven por separado;Un conjunto de dos o más ecuaciones de primer grado que se verifican simultáneamente;Una ecuación con una sola incógnita;Un sistema de ecuaciones de segundo grado;B
+352;¿Cuándo un sistema es compatible determinado?;Cuando no tiene solución;Cuando tiene infinitas soluciones;Cuando tiene un número finito de soluciones;Cuando tiene dos soluciones;C
+353;¿Qué caracteriza a un sistema compatible indeterminado?;No tiene solución;Tiene un número infinito de soluciones;Tiene exactamente una solución;Tiene dos soluciones;B
+354;¿Cuándo un sistema es incompatible o inconsistente?;Cuando tiene infinitas soluciones;Cuando tiene una solución;Cuando no tiene solución;Cuando tiene dos soluciones;C
+355;En el método gráfico, ¿cómo se encuentra la solución del sistema?;Sumando las ecuaciones;Por el punto de intersección de las rectas;Multiplicando las ecuaciones;Restando las ecuaciones;B
+356;En el método de sustitución, ¿cuál es el primer paso?;Sumar las ecuaciones;Despejar una incógnita en una ecuación;Multiplicar ambas ecuaciones;Graficar las ecuaciones;B
+357;En el método de igualación, ¿qué se debe hacer primero?;Restar las ecuaciones;Despejar la misma incógnita en ambas ecuaciones;Multiplicar las ecuaciones;Dividir las ecuaciones;B
+358;En el método de reducción, ¿qué objetivo se busca?;Sumar todas las variables;Eliminar una incógnita;Multiplicar las ecuaciones;Despejar todas las variables;B
+359;¿Cómo se calcula un determinante 2x2?;Sumando los elementos;Restando los productos cruzados;Multiplicando todos los elementos;Dividiendo los elementos;B
+360;En la regla de Cramer, ¿qué representa Δx?;El determinante principal;El determinante reemplazando la columna de x por términos independientes;La suma de coeficientes;El producto de variables;B
+361;Para resolver un sistema por Cramer, si Δ=0, el sistema es:;Compatible determinado;Incompatible o compatible indeterminado;Siempre tiene solución única;Tiene dos soluciones;B
+362;¿Cuántos determinantes se deben calcular para resolver un sistema 2x2 por Cramer?;2 determinantes;3 determinantes;4 determinantes;5 determinantes;B
+363;En un sistema con tres incógnitas, ¿cuántas ecuaciones se necesitan mínimamente?;Una ecuación;Dos ecuaciones;Tres ecuaciones;Cuatro ecuaciones;C
+364;Al aplicar el método de sustitución en sistemas 3x3, después de despejar una variable, ¿cuántas ecuaciones con dos incógnitas se obtienen?;Una ecuación;Dos ecuaciones;Tres ecuaciones;Cuatro ecuaciones;B
+365;En el método de reducción para sistemas 3x3, ¿cuántas veces se debe eliminar una incógnita?;Una vez;Dos veces;Tres veces;Cuatro veces;B
+366;Para el determinante |2 -5  3 0|, su valor es:;-15;15;10;-10;B
+367;Si x+y=12 y x-y=2, ¿cuál es el valor de x?;5;7;10;14;B
+368;Si 3x-y=1 y 2x+y=9, ¿cuál es el valor de y?;3;4;5;6;C
+369;En el sistema 5x-7y=-1 y 3x+4y=24, ¿cuál es el valor de x?;-4;4;3;-3;B
+370;Para resolver sistemas con denominadores, ¿qué se debe hacer primero?;Sumar fracciones directamente;Multiplicar por el m.c.m. de denominadores;Despejar variables;Graficar ecuaciones;B
+371;Si dos números suman 39 y uno es el triple del otro más uno, ¿cuál es el mayor?;12;27;29;30;C
+372;En un rectángulo con perímetro 30 cm donde el ancho es la mitad del largo, ¿cuál es el largo?;5 cm;10 cm;15 cm;20 cm;B
+373;¿Cuántos determinantes se calculan para resolver un sistema 3x3 por Cramer?;2;3;4;5;C
+374;Al resolver 2x+y=11 y x+y=18, ¿cuál es el valor de x?;-7;7;3;-3;A
+375;Si el cociente de dos números es 4 y la suma de la mitad del primero más la quinta del segundo es 11, ¿cuál es el primer número?;16;20;24;30;B
+376;En el método de igualación, después de igualar las expresiones, ¿qué tipo de ecuación se obtiene?;Una ecuación con dos incógnitas;Una ecuación con una incógnita;Una ecuación de segundo grado;Un sistema nuevo;B
+377;Para el sistema ax+by=a+b y x-y=a-b, ¿cuál es el valor de x?;a;b;a+b;a-b;A
+378;Si 2x+y=0 y bx-y=0, ¿cuál es el valor de x?;b;1;-1;0;B
+379;Al resolver x-2y=0 y 2y-z=0 y x+y+z=8, ¿cuál es el valor de z?;1;2;3;4;A
+380;En 5 entradas de adulto y 3 de niño cuestan 31 bs, y 8 de adulto y 5 de niño cuestan 50 bs, ¿cuánto cuesta la entrada de adulto?;3 bs;4 bs;5 bs;6 bs;C
+381;Para el sistema x+y-z=3 y x-y+z=1 y x+y+z=7, ¿cuál es el valor de y?;2;3;4;5;A
+382;Al multiplicar la ecuación 3x-4y=6 por 2, se obtiene:;6x-8y=12;6x-8y=6;3x-8y=12;6x-4y=12;A
+383;Si la suma de tres números es 300 y el mayor excede al medio en 45 y al menor en 75, ¿cuál es el número mayor?;95;100;140;150;C
+384;En el método de reducción, si se multiplica una ecuación por -1, ¿qué efecto tiene?;Cambian todos los signos;Solo cambia el primer término;No cambia nada;Se duplican los valores;A
+385;Al resolver 4t-z=9 y 3t-z=16, ¿cuál es el valor de t?;-5;-7;5;7;B
+386;Si x/2+y=7 y 6x+2y/3=14, ¿cuál es el valor de x?;3;6;9;12;A
+387;En un sistema donde x-y=6 y (x+y)/2=4, ¿cuáles son los números?;7 y 1;10 y 4;5 y -1;6 y 0;A
+388;Para resolver (x-3)(y-4)-(2x-7)=0 y (5x-1)-(2x-1)=0, ¿cuál es el primer paso?;Sumar las ecuaciones;Eliminar los signos de agrupación;Despejar x;Graficar;B
+389;Al resolver x+y=1 y x-y=1, ¿cuál es el valor de y?;0;1;-1;2;A
+390;Si 10x-y=10 y x+2y=20, ¿cuál es el valor de y?;5;10;15;20;B
+391;En el sistema 5x+9y=7 y 3x+25y=7, ¿cuál es el método más conveniente?;Sustitución;Reducción;Igualación;Cramer;B
+392;Al resolver 2x-3y=2 y x+y=2, aplicando sustitución desde la segunda ecuación, x es igual a:;2-y;2+y;y-2;3y-2;A
+393;Si ax+y=a y x-y=a, ¿cuál es el valor de y?;0;a;#¿NOMBRE?;2a;A
+394;En el sistema x-y=7 y x+y=1, ¿cuál es el valor de x?;3;4;-3;-4;B
+395;Para resolver 12(x+2y)-8(2x+y)=2(5x-6y) y 20(x-4y)=10, ¿qué se debe hacer primero?;Aplicar Cramer;Simplificar eliminando paréntesis;Despejar x;Graficar;B
+396;Al resolver 11x+2y=4 y x+34y=34, ¿cuál es el valor de x?;2;3;5;6;A
+397;Si la profesora da 16 problemas y por cada resuelto da 12 puntos y por cada no resuelto quita 5 puntos, obteniendo 73 puntos, ¿cuántos resolvió?;9;10;11;13;D
+398;¿Qué es la potenciación?;Una operación de división;Una operación que multiplica la base por sí misma tantas veces como indica el exponente;Una suma de números iguales;Una resta de factores;B
+399;¿Cuál es el resultado de una potencia de exponente par con base negativa?;Siempre negativo;Siempre positivo;Puede ser positivo o negativo;Siempre cero;B
+400;¿Cuál es el signo de una potencia de exponente impar con base negativa?;Siempre positivo;Tiene el mismo signo de la base;Siempre cero;Cambia alternadamente;B
+401;¿Cuánto vale cualquier número elevado a la potencia 1?;Cero;Uno;El mismo número;El doble del número;C
+402;Al multiplicar potencias de la misma base, ¿qué se hace con los exponentes?;Se multiplican;Se dividen;Se suman;Se restan;C
+403;Al dividir potencias de la misma base, ¿qué operación se realiza con los exponentes?;Se suman;Se multiplican;Se restan (numerador menos denominador);Se dividen;C
+404;¿Cuánto vale cualquier número diferente de cero elevado a la potencia 0?;Cero;Uno;El mismo número;Infinito;B
+405;¿Qué ocurre con el exponente al invertir la base de una potencia?;Permanece igual;Cambia de signo;Se duplica;Se hace cero;B
+406;Para elevar una potencia a otra potencia, ¿qué se hace con los exponentes?;Se suman;Se restan;Se multiplican;Se dividen;C
+407;¿Cuál es el resultado de (a·b)ⁿ?;aⁿ + bⁿ;aⁿ · bⁿ;aⁿ - bⁿ;aⁿ / bⁿ;B
+408;¿Cómo se expresa una potencia de exponente fraccionario m/n?;Como una multiplicación;Como una raíz n-ésima de aᵐ;Como una suma;Como una división simple;B
+409;Si aˣ = aʸ y a≠0 y a≠1, entonces:;x≠y;x=y;x>y;x<y;B
+410;Si mˣ = nˣ y x≠0, entonces:;m≠n;m>n;m=n;m<n;C
+411;¿Cuál es el valor de 2³?;6;8;9;12;B
+412;¿Cuánto es (-2)⁴?;-16;16;-8;8;B
+413;Al calcular x² · x³, el resultado es:;x⁵;x⁶;x;x⁸;A
+414;Al dividir a⁷ / a³, el resultado es:;a⁴;a¹⁰;a²¹;a;A
+415;¿Cuánto vale 5⁰?;5;0;1;-1;C
+416;¿Cómo se expresa a⁻³ con exponente positivo?;-a³;1/a³;a³;-1/a³;B
+417;Al simplificar (x²)³, el resultado es:;x⁵;x⁶;x⁸;x⁹;B
+418;¿Cuánto es 3² · 3³?;3⁵;3⁶;9⁵;9⁶;A
+419;Si 2ˣ = 8, ¿cuál es el valor de x?;2;3;4;5;B
+420;Al calcular (2³)², el resultado es:;2⁵;2⁶;4⁵;4⁶;B
+421;¿Cuánto vale (a/b)ⁿ?;aⁿ + bⁿ;aⁿ - bⁿ;aⁿ/bⁿ;aⁿ · bⁿ;C
+422;Si 5ˣ = 125, ¿cuál es el valor de x?;2;3;4;5;B
+423;¿Cómo se simplifica x⁵/x²?;x³;x⁷;x¹⁰;x;A
+424;¿Cuánto es 2⁻²?;-4;4;1-abr;-0,25;C
+425;Al resolver (3²)³, el resultado es:;3⁵;3⁶;9⁶;27²;B
+426;¿Cuál es el valor de 4³?;12;64;16;81;B
+427;Si xᵐ · xⁿ = x⁷ y m=3, ¿cuánto vale n?;3;4;7;10;B
+428;¿Cómo se expresa (1/2)⁻³?;-8;8;1-ago;-0,125;B
+429;Al simplificar (xy)³, el resultado es:;x³ + y³;x³y³;3xy;x³ - y³;B
+430;¿Cuánto vale (-3)³?;-27;27;-9;9;A
+431;Si 3ˣ⁺¹ = 27, ¿cuál es el valor de x?;1;2;3;4;B
+432;¿Cómo se simplifica (a³)⁰?;0;1;a³;a;B
+433;¿Cuánto es 10³?;30;100;1000;10000;C
+434;Al calcular 2³ · 2⁴ / 2⁵, el resultado es:;2²;2³;2⁷;2¹²;A
+435;¿Cuál es el valor de (2²)³ · 2?;2⁶;2⁷;2⁸;2⁹;B
+436;Si (1/3)ˣ = 9, ¿cuál es el valor de x?;2;-2;3;-3;B
+437;¿Cómo se expresa a^(2/3) en forma de raíz?;∛(a²);∛a + 2;²√(a³);a²/3;A
+438;¿Cuánto vale 16^(1/2)?;2;4;8;16;B
+439;Al simplificar x⁻² · x⁵, el resultado es:;x³;x⁷;x⁻⁷;x⁻³;A
+440;¿Cuál es el resultado de (a²b³)²?;a⁴b⁶;a⁴b⁵;a²b⁶;a³b⁵;A
+441;Si 2ˣ = 2ˣ⁺³, ¿qué tipo de sistema es?;Tiene solución x=3;No tiene solución en x finito;x=0;x=-3;B
+442;¿Cuánto es 27^(1/3)?;3;9;27;81;A
+443;Al resolver (2⁻¹)⁻², el resultado es:;1-abr;4;-4;2;B
+444;¿Cuál es el valor de 8^(2/3)?;2;4;8;16;B
+445;Si aˣ = 1 y a≠0, ¿cuánto vale x?;1;-1;0;Puede ser cualquier valor;C
+446;¿Cómo se simplifica (x³/y²)²?;x⁶/y⁴;x⁵/y⁴;x⁶/y²;x⁹/y⁴;A
+447;¿Cuánto vale 9^(1/2) + 16^(1/2)?;5;7;25;12;B
+448;¿Qué es la potenciación?;Una operación de división;Una operación que multiplica la base por sí misma tantas veces como indica el exponente;Una suma de números iguales;Una resta de factores;B
+449;¿Cuál es el resultado de una potencia de exponente par con base negativa?;Siempre negativo;Siempre positivo;Puede ser positivo o negativo;Siempre cero;B
+450;¿Cuál es el signo de una potencia de exponente impar con base negativa?;Siempre positivo;Tiene el mismo signo de la base;Siempre cero;Cambia alternadamente;B
+451;¿Cuánto vale cualquier número elevado a la potencia 1?;Cero;Uno;El mismo número;El doble del número;C
+452;Al multiplicar potencias de la misma base, ¿qué se hace con los exponentes?;Se multiplican;Se dividen;Se suman;Se restan;C
+453;Al dividir potencias de la misma base, ¿qué operación se realiza con los exponentes?;Se suman;Se multiplican;Se restan (numerador menos denominador);Se dividen;C
+454;¿Cuánto vale cualquier número diferente de cero elevado a la potencia 0?;Cero;Uno;El mismo número;Infinito;B
+455;¿Qué ocurre con el exponente al invertir la base de una potencia?;Permanece igual;Cambia de signo;Se duplica;Se hace cero;B
+456;Para elevar una potencia a otra potencia, ¿qué se hace con los exponentes?;Se suman;Se restan;Se multiplican;Se dividen;C
+457;¿Cuál es el resultado de (a·b)ⁿ?;aⁿ + bⁿ;aⁿ · bⁿ;aⁿ - bⁿ;aⁿ / bⁿ;B
+458;¿Cómo se expresa una potencia de exponente fraccionario m/n?;Como una multiplicación;Como una raíz n-ésima de aᵐ;Como una suma;Como una división simple;B
+459;Si aˣ = aʸ y a≠0 y a≠1, entonces:;x≠y;x=y;x>y;x<y;B
+460;Si mˣ = nˣ y x≠0, entonces:;m≠n;m>n;m=n;m<n;C
+461;¿Cuál es el valor de 2³?;6;8;9;12;B
+462;¿Cuánto es (-2)⁴?;-16;16;-8;8;B
+463;Al calcular x² · x³, el resultado es:;x⁵;x⁶;x;x⁸;A
+464;Al dividir a⁷ / a³, el resultado es:;a⁴;a¹⁰;a²¹;a;A
+465;¿Cuánto vale 5⁰?;5;0;1;-1;C
+466;¿Cómo se expresa a⁻³ con exponente positivo?;-a³;1/a³;a³;-1/a³;B
+467;Al simplificar (x²)³, el resultado es:;x⁵;x⁶;x⁸;x⁹;B
+468;¿Cuánto es 3² · 3³?;3⁵;3⁶;9⁵;9⁶;A
+469;Si 2ˣ = 8, ¿cuál es el valor de x?;2;3;4;5;B
+470;Al calcular (2³)², el resultado es:;2⁵;2⁶;4⁵;4⁶;B
+471;¿Cuánto vale (a/b)ⁿ?;aⁿ + bⁿ;aⁿ - bⁿ;aⁿ/bⁿ;aⁿ · bⁿ;C
+472;Si 5ˣ = 125, ¿cuál es el valor de x?;2;3;4;5;B
+473;¿Cómo se simplifica x⁵/x²?;x³;x⁷;x¹⁰;x;A
+474;¿Cuánto es 2⁻²?;-4;4;1-abr;-0,25;C
+475;Al resolver (3²)³, el resultado es:;3⁵;3⁶;9⁶;27²;B
+476;¿Cuál es el valor de 4³?;12;64;16;81;B
+477;Si xᵐ · xⁿ = x⁷ y m=3, ¿cuánto vale n?;3;4;7;10;B
+478;¿Cómo se expresa (1/2)⁻³?;-8;8;1-ago;-0,125;B
+479;Al simplificar (xy)³, el resultado es:;x³ + y³;x³y³;3xy;x³ - y³;B
+480;¿Cuánto vale (-3)³?;-27;27;-9;9;A
+481;Si 3ˣ⁺¹ = 27, ¿cuál es el valor de x?;1;2;3;4;B
+482;¿Cómo se simplifica (a³)⁰?;0;1;a³;a;B
+483;¿Cuánto es 10³?;30;100;1000;10000;C
+484;Al calcular 2³ · 2⁴ / 2⁵, el resultado es:;2²;2³;2⁷;2¹²;A
+485;¿Cuál es el valor de (2²)³ · 2?;2⁶;2⁷;2⁸;2⁹;B
+486;Si (1/3)ˣ = 9, ¿cuál es el valor de x?;2;-2;3;-3;B
+487;¿Cómo se expresa a^(2/3) en forma de raíz?;∛(a²);∛a + 2;²√(a³);a²/3;A
+488;¿Cuánto vale 16^(1/2)?;2;4;8;16;B
+489;Al simplificar x⁻² · x⁵, el resultado es:;x³;x⁷;x⁻⁷;x⁻³;A
+490;¿Cuál es el resultado de (a²b³)²?;a⁴b⁶;a⁴b⁵;a²b⁶;a³b⁵;A
+491;Si 2ˣ = 2ˣ⁺³, ¿qué tipo de sistema es?;Tiene solución x=3;No tiene solución en x finito;x=0;x=-3;B
+492;¿Cuánto es 27^(1/3)?;3;9;27;81;A
+493;Al resolver (2⁻¹)⁻², el resultado es:;1-abr;4;-4;2;B
+494;¿Cuál es el valor de 8^(2/3)?;2;4;8;16;B
+495;Si aˣ = 1 y a≠0, ¿cuánto vale x?;1;-1;0;Puede ser cualquier valor;C
+496;¿Cómo se simplifica (x³/y²)²?;x⁶/y⁴;x⁵/y⁴;x⁶/y²;x⁹/y⁴;A
+497;¿Cuánto vale 9^(1/2) + 16^(1/2)?;5;7;25;12;B

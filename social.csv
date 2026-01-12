@@ -1,0 +1,431 @@
+﻿id;question;option_a;option_b;option_c;option_d;answer_letter
+1;¿Entre qué coordenadas de longitud occidental se sitúa Bolivia astronómicamente?;55º26' y 67º38';57º26' y 69º38';59º26' y 71º38';61º26' y 73º38';B
+2;¿Cuál es el punto extremo de Bolivia ubicado al oeste?;Buen Fin;Cerro Guayaques;Cerro Mauripalca;Manoa o boca del Abuná;C
+3;¿Qué nombre recibe la confluencia de las fronteras de Bolivia, Perú y Brasil?;BOBRAPA;BOLPEBRA;BOLPECHIL;BOLPEARG;B
+4;¿Cuál fue la superficie territorial inicial de Bolivia en kilómetros cuadrados?;1.363.769 km²;2.363.769 km²;3.363.769 km²;4.363.769 km²;B
+5;¿En qué posición se encuentra Bolivia por su extensión territorial en América?;6ta ubicación;7ma ubicación;8va ubicación;9na ubicación;C
+6;¿En qué año Bolivia perdió el territorio del Acre frente a Brasil?;1867 y 1903;1879 y 1904;1889;1928;A
+7;¿Qué principio jurídico estableció que las naciones definirían sus territorios según jurisdicciones de 1810?;Pacta Sunt Servanda;Uti Possidetis Jure;Terra Nullius;Rebus Sic Stantibus;B
+8;¿Cuántos departamentos conformaban Bolivia al momento de su fundación en 1825?;3;5;7;9;B
+9;¿En qué año se creó el departamento de Pando?;1826;1867;1938;1942;C
+10;Según la CPE, ¿cuántas provincias tiene actualmente Bolivia?;98;112;125;336;B
+11;¿Cuál es la superficie del departamento de Santa Cruz?;213.564 km²;370.621 km²;133.985 km²;118.218 km²;B
+12;¿Cuántos idiomas oficiales reconoce el Estado Plurinacional de Bolivia incluyendo el castellano?;33;34;36;37;D
+13;¿Cuántos símbolos patrios establece el Art. 6, II de la CPE?;5;6;7;8;C
+14;Según el Censo 2024, ¿cuál es la población total de Bolivia?;10.365.333 habitantes;11.365.333 habitantes;12.365.333 habitantes;13.365.333 habitantes;B
+15;¿Cuál es la densidad demográfica de Bolivia según datos oficiales?;8,5 hab. por km²;9,5 hab. por km²;10,5 hab. por km²;11,5 hab. por km²;C
+16;¿Qué porcentaje del territorio nacional abarca el bloque andino o tierras altas?;28%;38%;48%;58%;B
+17;¿Entre qué rangos de altitud oscila el gradiente altitudinal de Bolivia?;100 y 5.542 m s.n.m.;130 y 6.542 m s.n.m.;150 y 7.542 m s.n.m.;180 y 8.542 m s.n.m.;B
+18;¿Qué porcentaje del territorio boliviano abarcan los llanos o tierras bajas?;52%;62%;72%;82%;B
+19;¿A qué altura se encuentra ubicado el Lago Titicaca?;2.810 m s.n.m.;3.810 m s.n.m.;4.810 m s.n.m.;5.810 m s.n.m.;B
+20;¿Cuál es la altura del nevado Sajama, punto más alto de Bolivia?;6.322 m s.n.m.;6.421 m s.n.m.;6.542 m s.n.m.;6.650 m s.n.m.;C
+21;¿En cuántas secciones se divide la Cordillera Occidental?;2;3;4;5;B
+22;¿Qué volcán marca el inicio de la tercera sección meridional de la Cordillera Occidental?;Sajama;Ollague;Parinacota;Licancabur;B
+23;¿Cuál es el nevado más alto de la Cordillera Oriental o Real?;Illimani con 6.402 m;Illampu con 6.421 m;Huayna Potosí con 6.088 m;Chachacomani con 6.150 m;B
+24;¿En cuántas secciones o cordilleras se divide la Cordillera Norte o Real?;3;4;5;6;C
+25;¿Qué cordillera de la sección norte también es conocida como Quimsa Cruz?;Cordillera de Apolobamba;Cordillera de Muñecas;Cordillera de Tres Cruces;Cordillera de La Paz;C
+26;¿Cuál es la cumbre más alta de la Cordillera de Cochabamba?;Hapalluni;Tunari;Mururata;Illimani;B
+27;¿En cuántas secciones se divide la Cordillera Central o meridional?;2;3;4;5;B
+28;¿Qué cordillera se caracteriza por sus numerosos ramales que abarcan gran parte de Potosí?;Cordillera de Azanaques;Cordillera de los Frailes;Cordillera de Chichas;Cordillera de Lípez;B
+29;¿Qué superficie ocupa el altiplano boliviano?;158.662 km²;168.662 km²;178.662 km²;188.662 km²;C
+30;¿A qué altitud se encuentra la ciudad de El Alto?;3.072 m s.n.m.;3.572 m s.n.m.;4.072 m s.n.m.;4.572 m s.n.m.;C
+31;¿Cuál es la altura del Salar de Uyuni?;2.650 m s.n.m.;3.650 m s.n.m.;4.650 m s.n.m.;5.650 m s.n.m.;B
+32;¿Qué porcentaje del territorio nacional comprende aproximadamente la zona subandina?;3%;8%;13%;18%;C
+33;¿Entre qué rangos de altura se sitúan los valles medios de Bolivia?;1.000 y 1.800 m s.n.m.;1.500 y 2.300 m s.n.m.;2.000 y 2.800 m s.n.m.;2.500 y 3.300 m s.n.m.;C
+34;¿Entre qué altitudes se ubican los yungas medios?;500 a 1.500 m s.n.m.;1.000 a 2.000 m s.n.m.;1.500 a 2.500 m s.n.m.;2.000 a 3.000 m s.n.m.;C
+35;¿Qué altura promedio presenta la faja subandina?;Entre 300 a 2.000 m s.n.m.;Entre 500 a 3.000 m s.n.m.;Entre 700 a 4.000 m s.n.m.;Entre 900 a 5.000 m s.n.m.;B
+36;¿Cuál es la altitud promedio de la zona de los llanos?;100 m s.n.m.;300 m s.n.m.;500 m s.n.m.;700 m s.n.m.;C
+37;¿Qué porcentaje del Gran Chaco sudamericano corresponde a Bolivia?;1%;12%;25%;62%;B
+38;¿Qué otro nombre recibe el escudo brasileño o precámbrico?;Cratón amazónico;Cratón de Guaporé;Cratón andino;Cratón del Plata;B
+39;¿Cuál es la altura del cerro Chochís, punto máximo de la serranía de Chiquitos?;930 m s.n.m.;1.030 m s.n.m.;1.230 m s.n.m.;1.430 m s.n.m.;C
+40;¿Qué porcentaje del territorio boliviano abarca la Cuenca del Amazonas?;56%;66%;76%;86%;B
+41;¿Cuál es el río más largo de Bolivia con 2000 km de extensión?;Río Beni;Río Pilcomayo;Río Mamoré;Río Grande;C
+42;¿Qué porcentaje del territorio boliviano cubre la Cuenca del Plata?;11%;16%;21%;26%;C
+43;¿Dónde nace el río Pilcomayo?;En el departamento de Oruro;En el departamento de Potosí;En el departamento de Chuquisaca;En el departamento de Tarija;A
+44;¿Qué porcentaje del territorio nacional representa la Cuenca Lacustre o altiplánica?;8,20%;10,20%;13,20%;16,20%;C
+45;¿Cuál es la superficie total del Lago Titicaca?;6.300 km²;7.300 km²;8.300 km²;9.300 km²;C
+46;¿Qué porcentaje del Lago Titicaca pertenece a Bolivia?;Aproximadamente 40%;Aproximadamente 44%;Aproximadamente 48%;Aproximadamente 52%;B
+47;¿A qué altura se encuentra el lago Poopó?;2.686 m s.n.m.;3.686 m s.n.m.;4.686 m s.n.m.;5.686 m s.n.m.;B
+48;¿Cuál es la extensión aproximada del Salar de Uyuni?;8.000 km²;10.000 km²;12.000 km²;14.000 km²;C
+49;¿Qué temperatura baja aproximadamente cada 100 metros adicionales de altitud desde el nivel del mar?;0,35°C;0,45°C;0,55°C;0,65°C;C
+50;Según el INE, ¿cuál fue el crecimiento económico de Bolivia en 2024?;0,23%;0,53%;0,73%;0,93%;C
+51;¿Qué posición ocupa Bolivia entre los productores de gas natural en América del continente?;Entre los cuatro;Entre los seis;Entre los ocho;Entre los diez;B
+52;¿Qué porcentaje aproximadamente de los ingresos fiscales bolivianos dependen de hidrocarburos?;Aproximadamente 20%;Aproximadamente 25%;Aproximadamente 33%;Aproximadamente 40%;C
+53;¿Qué porcentaje de zinc produce la minera San Cristóbal del total nacional?;28%;38%;48%;58%;B
+54;¿En qué año se creó el departamento de Chuquisaca?;1825;1826;1839;1867;B
+55;¿Cuándo fue rebautizada La Plata con el nombre de Sucre?;25 de mayo de 1809;6 de agosto de 1825;12 de julio de 1839;23 de enero de 1826;C
+56;¿Qué porcentaje del territorio boliviano representa la superficie de Chuquisaca?;3%;5%;7%;9%;B
+57;Según el Censo 2024, ¿cuál es la población del departamento de Chuquisaca?;506.027 habitantes;606.027 habitantes;706.027 habitantes;806.027 habitantes;B
+58;¿Cuál es la altitud media de la ciudad de Sucre?;2.354 m s.n.m.;2.454 m s.n.m.;2.554 m s.n.m.;2.654 m s.n.m.;C
+59;¿Cuántas provincias conforman el departamento de Chuquisaca?;8;10;12;14;B
+60;¿Cuál es el límite natural entre Chuquisaca y Potosí?;Río Grande;Río Pilcomayo;Río Parapetí;Río Bermejo;B
+61;¿Qué puente fue construido sobre el río que divide Chuquisaca y Potosí durante la presidencia de Aniceto Arce?;Puente Bolívar;Puente Antonio José de Sucre;Puente La Paz;Puente Simón Bolívar;B
+62;¿Cuál es el límite natural entre Chuquisaca y Cochabamba?;Río Pilcomayo;Río Grande o Guapay;Río Parapetí;Río Bermejo;B
+63;¿Qué provincia de Chuquisaca tiene límite internacional con Paraguay?;Hernando Siles;Belisario Boeto;Luis Calvo;Nor Cinti;C
+64;¿Cuál es la capital de la provincia Belisario Boeto?;Monteagudo;Villa Azurduy;Villa Serrano;Padilla;C
+65;¿Cuántos municipios tiene la provincia Hernando Siles?;1;2;3;4;B
+66;¿Cuál es la longitud del río Pilcomayo?;1.390 km;1.490 km;1.590 km;1.690 km;C
+67;¿A qué altura nace el río Parapetí?;1.000 m s.n.m.;1.500 m s.n.m.;2.000 m s.n.m.;2.500 m s.n.m.;B
+68;¿Qué porcentaje representa la producción agrícola de tubérculos en Chuquisaca?;39%;49%;59%;69%;B
+69;¿Qué porcentaje del PIB departamental de Chuquisaca representaron los hidrocarburos en 2022?;7,20%;9,20%;11,20%;13,20%;C
+70;¿Cuántas empresas activas tiene registradas Chuquisaca según SEPREC en 2024?;12.994;13.994;14.994;15.994;C
+71;¿Qué disciplina se ocupa del estudio de las sociedades humanas del pasado mediante el análisis de restos materiales?;Paleoantropología;Arqueología;Antropología cultural;Etnografía;B
+72;¿En qué período de la Prehistoria se inicia la agricultura y la ganadería?;Paleolítico;Mesolítico;Neolítico;Edad de los Metales;C
+73;¿Cuál fue el principal logro cultural que marca el final de la Prehistoria?;La rueda;La vela;La escritura;El fuego;C
+74;¿En qué año se sitúa convencionalmente el inicio de la Edad Antigua?;3500 a.C.;5000 a.C.;2000 a.C.;1000 a.C.;B
+75;¿Qué código legal de la antigüedad data del año 1750 a.C.?;Código de Justiniano;Código de Hammurabi;Ley de las XII Tablas;Código de Manú;B
+76;¿Cuál era el sistema de trabajo predominante en la Edad Antigua?;Servidumbre;Esclavitud;Trabajo asalariado;Cooperativismo;B
+77;¿Qué evento marca el final de la Edad Antigua según la división temporal más aceptada?;Caída del Imperio Romano de Occidente;Nacimiento de Cristo;Invención de la imprenta;Descubrimiento de América;A
+78;¿Qué sistema económico caracterizó a la Edad Media?;Capitalismo;Mercantilismo;Feudalismo agrario;Socialismo;C
+79;¿Cómo se denominaba la relación entre señores feudales y campesinos en la Edad Media?;Contrato social;Vasallaje;Clientelismo;Patronazgo;B
+80;¿Qué institución tuvo predominio ideológico durante la Edad Media?;La universidad;La monarquía;La iglesia católica romana;Los gremios;C
+81;¿Qué evento marca el inicio de la Edad Moderna según la división más extendida?;Caída de Constantinopla;Invención de la imprenta;Llegada de Colón a América;Reforma Protestante;C
+82;¿Qué doctrina económica se instala entre los siglos XV y XVII durante la Edad Moderna?;Fisiocracia;Mercantilismo;Liberalismo;Keynesianismo;B
+83;¿Qué tipo de monarquías se fortalecieron durante la Edad Moderna?;Monarquías constitucionales;Monarquías absolutistas;Monarquías parlamentarias;Monarquías electivas;B
+84;¿Qué movimiento religioso lideró Martín Lutero en el siglo XVI?;Contrarreforma;Reforma Protestante;Concilio de Trento;Ilustración;B
+85;¿Desde qué año se considera que comenzó la Revolución Industrial en Inglaterra?;1789;1776;1760;1800;C
+86;¿Qué evento marca el inicio de la Edad Contemporánea?;Revolución Industrial;Revolución Francesa;Independencia de Estados Unidos;Primera Guerra Mundial;B
+87;"¿Qué período abarca la ""Guerra Fría""?";1914-1918;1939-1945;1945-1989;1989-actualidad;C
+88;"¿Quién escribió ""La República"" describiendo su visión de una sociedad ideal?";Aristóteles;Sócrates;Platón;Cicerón;C
+89;¿Qué concepto aristotélico se refiere al objetivo político de alcanzar la felicidad de los ciudadanos?;Areté;Eudaimonía;Sofrosine;Aletheia;B
+90;"¿Quién fue el autor de ""De Republica"" en el pensamiento político romano?";Julio César;Marco Tulio Cicerón;Séneca;Catón;B
+91;¿Qué tipo de gobierno propuso Cicerón que combina monarquía, aristocracia y democracia?;Gobierno mixto;Gobierno federal;Gobierno unitario;Gobierno teocrático;A
+92;"¿Quién escribió ""La ciudad de Dios""?";Santo Tomás de Aquino;San Agustín;San Anselmo;San Buenaventura;B
+93;¿Qué corriente de pensamiento medieval se desarrolló desde el siglo XII armonizando fe y razón?;Patrística;Escolástica;Nominalismo;Realismo;B
+94;"¿Quién escribió la ""Suma Teológica""?";San Agustín;Pedro Abelardo;Santo Tomás de Aquino;Guillermo de Ockham;C
+95;"¿En qué año se publicó el libro ""Utopía"" de Tomás Moro?";1532;1516;1500;1492;B
+96;"¿Quién escribió ""La nueva Atlantida"" en 1626?";Thomas Hobbes;Francis Bacon;John Locke;René Descartes;B
+97;"¿Quién es el autor de ""El Príncipe""?";Maquiavelo;Bodin;Lutero;Calvino;A
+98;¿Qué concepto introduce Jean Bodin como poder absoluto y perpetuo de una república?;Autoridad;Soberanía;Hegemonía;Legitimidad;B
+99;¿Qué doctrina propone Martín Lutero sobre la separación del poder temporal y la vida cristiana?;Doctrina de los tres reinos;Doctrina de los dos reinos;Doctrina de la predestinación;Doctrina de la justificación;B
+100;¿Quién es considerado el padre del conservadurismo liberal británico?;Edmund Burke;David Hume;Adam Smith;John Stuart Mill;A
+101;¿En qué obra Edmund Burke adelantó la tragedia de la Revolución Francesa?;Reflexiones sobre la Revolución Francesa;El contrato social;Leviatán;Del espíritu de las leyes;A
+102;"¿Qué filósofo escribió ""Leviatán"" en 1651?";John Locke;Thomas Hobbes;Jean-Jacques Rousseau;Montesquieu;B
+103;¿Qué frase latina resume la visión de Hobbes sobre el estado natural del hombre?;Cogito ergo sum;Homo Homini Lupus;Vox populi vox dei;Carpe diem;B
+104;"¿Quién es conocido como el ""padre del liberalismo clásico""?";Thomas Hobbes;John Locke;Voltaire;Rousseau;B
+105;"¿En qué año se publicó ""Dos tratados sobre el gobierno civil"" de Locke?";1651;1690;1748;1762;B
+106;¿Cuántos poderes del Estado distingue Montesquieu en su teoría?;Dos;Tres;Cuatro;Cinco;B
+107;"¿En qué año se publicó ""Del Espíritu de las Leyes"" de Montesquieu?";1690;1748;1762;1776;B
+108;¿Qué filósofo francés promovió la tolerancia religiosa y fue crítico de la Iglesia?;Rousseau;Diderot;Voltaire;Montesquieu;C
+109;"¿Quién introdujo el concepto del ""buen salvaje""?";Voltaire;Diderot;Rousseau;Montesquieu;C
+110;"¿En qué año se publicó ""El Contrato Social"" de Rousseau?";1748;1751;1762;1776;C
+111;¿Qué concepto central propone Rousseau como la voluntad colectiva que busca el bien común?;Voluntad particular;Voluntad general;Voluntad divina;Voluntad nacional;B
+112;¿Qué movimiento cultural surgió a finales del siglo XVIII exaltando sentimientos e imaginación?;Clasicismo;Romanticismo;Barroco;Modernismo;B
+113;¿Quién fue el filósofo más notable del idealismo alemán?;Kant;Fichte;Schelling;Hegel;D
+114;¿Qué proceso dialéctico propone Hegel para el desarrollo del conocimiento?;Análisis-síntesis;Tesis-antítesis-síntesis;Inducción-deducción;Causa-efecto;B
+115;"¿Quién escribió ""Principios de la Filosofía del Derecho""?";Kant;Fichte;Hegel;Schelling;C
+116;¿En qué año se produjo la Revolución Francesa que marca el inicio del liberalismo político?;1776;1789;1848;1917;B
+117;¿Cuál es uno de los principios fundamentales del liberalismo político?;Intervención estatal;Estado de derecho;Monarquía absoluta;Planificación central;B
+118;"¿Quién escribió ""La riqueza de las naciones""?";David Ricardo;Adam Smith;Karl Marx;John Stuart Mill;B
+119;"¿Quién escribió ""Sobre la libertad"" defendiendo la autonomía individual?";Adam Smith;John Locke;John Stuart Mill;Herbert Spencer;C
+120;"¿Qué economista austriaco defendió el liberalismo clásico en ""La acción humana""?";Carl Menger;Friedrich Hayek;Ludwig von Mises;Joseph Schumpeter;C
+121;¿En qué año se publicó el ensayo de Burke sobre la Revolución Francesa?;1789;1790;1791;1792;B
+122;¿Qué caracteriza principalmente al conservadurismo como ideología?;Cambio radical;Gradualismo en la acción política;Revolución permanente;Anarquía;B
+123;¿Qué corriente política defiende la propiedad colectiva de los medios de producción?;Liberalismo;Conservadurismo;Socialismo;Nacionalismo;C
+124;¿Quién es considerado precursor de la sociología y desarrolló la fisiología social?;Auguste Comte;Émile Durkheim;Saint-Simon;Max Weber;C
+125;"¿Qué socialista utópico fundó la colonia ""Nueva Armonía"" en América del Norte?";Saint-Simon;Charles Fourier;Robert Owen;Proudhon;C
+126;¿Cómo se llamaban las comunidades cooperativas propuestas por Fourier?;Falansterios;Kibutz;Comunas;Cooperativas;A
+127;¿Qué pensador es considerado padre del cooperativismo y del laborismo inglés?;Saint-Simon;Robert Owen;Charles Fourier;Proudhon;B
+128;¿Quién es considerado el padre del socialismo científico?;Saint-Simon;Proudhon;Karl Marx;Bakunin;C
+129;"¿En qué año se publicó ""El Manifiesto del Partido Comunista""?";1844;1848;1867;1885;B
+130;¿Qué obra cumbre de Marx se publicó en 1867?;El Manifiesto Comunista;La ideología alemana;El Capital;La sagrada familia;C
+131;"¿Quién completó la publicación de los tomos II y III de ""El Capital"" tras la muerte de Marx?";Lenin;Engels;Kautsky;Bernstein;B
+132;"¿En qué año se publicó ""Origen de la familia, la propiedad privada y el Estado"" de Engels?";1867;1884;1888;1894;B
+133;¿Qué concepto marxista se refiere a la diferencia entre el valor creado por el trabajo y el salario recibido?;Capital variable;Plusvalía;Ganancia;Renta;B
+134;¿Qué modo de producción antecede al capitalismo según el materialismo histórico?;Esclavista;Comunismo primitivo;Feudal;Socialista;C
+135;¿Qué ideología enfatiza el sentido de pertenencia y lealtad a una nación?;Liberalismo;Socialismo;Nacionalismo;Anarquismo;C
+136;¿En qué siglo surgió principalmente el nacionalismo moderno?;Siglo XVI;Siglo XVII;Siglo XVIII;Siglo XX;C
+137;¿Qué país logró su unificación nacional en 1861?;Alemania;Italia;Polonia;Grecia;B
+138;¿Qué país logró su unificación nacional en 1871 bajo Bismarck?;Italia;Austria;Alemania;Suiza;C
+139;¿Qué escuela de pensamiento está asociada a la Teoría Crítica?;Escuela de Chicago;Escuela de Viena;Escuela de Frankfurt;Escuela Austriaca;C
+140;¿Quién fue el primer refundador de la Escuela de Frankfurt después de la Segunda Guerra Mundial?;Max Horkheimer;Theodor Adorno;Herbert Marcuse;Jürgen Habermas;B
+141;¿Qué filósofo pertenece a la segunda generación de la Escuela de Frankfurt?;Walter Benjamin;Theodor Adorno;Jürgen Habermas;Max Horkheimer;C
+142;¿Qué organización internacional reúne a la mayoría de países del mundo para resolver problemas colectivos?;OTAN;OEA;ONU;UNESCO;C
+143;"¿Quién introdujo el concepto de ""sociedad red"" en el estudio de la globalización?";Anthony Giddens;Manuel Castells;Zygmunt Bauman;David Held;B
+144;"¿Quién es el autor de ""La Tierra es plana"" sobre la globalización?";Anthony Giddens;Thomas Friedman;Manuel Castells;David Held;B
+145;¿Qué concepto de Bauman describe la vida social inestable en la globalización?;Sociedad líquida;Modernidad líquida;Posmodernidad;Hipermodernidad;B
+146;¿En qué año surgió el mercantilismo en Europa?;1450;1550;1650;1750;B
+147;¿Hasta qué año se practicó el mercantilismo según valores éticos y religiosos?;1700;1750;1800;1850;B
+148;¿Qué metales preciosos buscaba acumular el mercantilismo?;Cobre y bronce;Oro y plata;Hierro y acero;Platino y paladio;B
+149;¿Qué tipo de balanza comercial buscaba el mercantilismo?;Déficit comercial;Superávit comercial;Equilibrio comercial;Balanza negativa;B
+150;¿Quién fue el exponente francés más importante del mercantilismo?;Thomas Mun;Jean-Baptiste Colbert;Antonio Serra;Edward Misselden;B
+151;"¿Qué significa la palabra ""fisiocracia"" de origen griego?";Gobierno del pueblo;Gobierno de la naturaleza;Gobierno de los sabios;Gobierno de la ley;B
+152;¿Quién fue el principal exponente de la fisiocracia?;Pierre Samuel du Pont;François Quesnay;Adam Smith;David Ricardo;B
+153;¿Qué actividad económica consideraban los fisiócratas como única generadora de riqueza?;Comercio;Industria;Agricultura;Minería;C
+154;"¿Qué principio fisiócrata significa ""dejar hacer, dejar pasar""?";Libre mercado;Laissez-faire;Proteccionismo;Intervencionismo;B
+155;"¿En qué año se publicó ""La riqueza de las naciones"" de Adam Smith?";1748;1776;1789;1800;B
+156;¿Qué concepto de Smith se refiere a la autorregulación del mercado?;Ley de oferta y demanda;Mano invisible;Ventaja comparativa;División del trabajo;B
+157;¿Qué concepto smithiano aumenta la productividad mediante tareas específicas?;Especialización;División del trabajo;Economías de escala;Ventaja absoluta;B
+158;¿Qué determina el valor de un bien según la teoría del valor-trabajo de Smith?;La utilidad;La cantidad de trabajo necesaria;La escasez;La demanda;B
+159;¿Qué economista clásico escribió sobre los principios de economía política?;Adam Smith;David Ricardo;Thomas Malthus;Jean Baptiste Say;B
+160;¿Qué obra de Marx contiene su crítica de la economía política capitalista?;El Manifiesto Comunista;El Capital;La ideología alemana;La sagrada familia;B
+161;¿Qué teoría marxista sostiene que el valor se determina por el trabajo socialmente necesario?;Teoría del valor-trabajo;Teoría de la plusvalía;Teoría del capital;Teoría de la acumulación;A
+162;¿Qué concepto marxista describe la diferencia entre burguesía y proletariado?;Modos de producción;Relaciones de producción;Fuerzas productivas;Superestructura;B
+163;¿Qué tipo de crisis predice el marxismo para el capitalismo?;Crisis monetarias;Crisis cíclicas;Crisis políticas;Crisis morales;B
+164;¿Quién fundó la escuela económica austriaca?;Ludwig von Mises;Friedrich Hayek;Carl Menger;Eugen Böhm-Bawerk;C
+165;"¿En qué año se publicó ""Principios de Economía"" de Carl Menger?";1840;1860;1871;1890;C
+166;¿Qué método utiliza la escuela austriaca para estudiar la acción humana?;Método estadístico;Método praxeológico;Método experimental;Método histórico;B
+167;¿Qué premio Nobel ganó Friedrich Hayek en 1974?;Premio Nobel de la Paz;Premio Nobel de Literatura;Premio Nobel de Economía;Premio Nobel de Física;C
+168;"¿En qué año se publicó la ""Teoría general del empleo, el interés y el dinero"" de Keynes?";1929;1936;1945;1950;B
+169;¿Qué evento económico motivó el desarrollo del keynesianismo?;Primera Guerra Mundial;Gran Depresión;Segunda Guerra Mundial;Crisis del petróleo;B
+170;¿Qué concepto keynesiano es la suma del consumo, inversión, gasto público y exportaciones netas?;Oferta agregada;Demanda agregada;Producto interno bruto;Ingreso nacional;B
+171;¿Qué efecto keynesiano sugiere que el gasto público genera un impacto mayor en la economía?;Efecto acelerador;Efecto multiplicador;Efecto crowding-out;Efecto expulsión;B
+172;¿Qué crisis desplazó temporalmente las ideas keynesianas en 1973?;Crisis financiera;Crisis del petróleo;Crisis de deuda;Crisis hipotecaria;B
+173;¿Qué economista liberal desplazó al keynesianismo tras la crisis de 1973?;Paul Samuelson;Milton Friedman;John Kenneth Galbraith;Joseph Stiglitz;B
+174;¿En qué décadas surgió la Teoría del Desarrollo?;1920 y 1930;1940 y 1950;1960 y 1970;1980 y 1990;B
+175;¿Desde qué institución surgió el modelo de sustitución de importaciones?;FMI;Banco Mundial;CEPAL;OMC;C
+176;¿Qué estrategia desarrollista busca reducir la dependencia de productos extranjeros?;Liberalización;Sustitución de importaciones;Apertura comercial;Desregulación;B
+177;"¿Quién acuñó el término ""neoliberalismo"" en 1938?";Milton Friedman;Friedrich Hayek;Alexander Rüstow;Ludwig von Mises;C
+178;"¿A qué universidad está asociada la corriente de los ""Chicago Boys""?";Universidad de Harvard;Universidad de Chicago;Universidad de Yale;Universidad de Stanford;B
+179;¿Quién ganó el Premio Nobel de Economía en 1976 como líder de la Escuela de Chicago?;George Stigler;Gary Becker;Milton Friedman;Ronald Coase;C
+180;¿Qué propone principalmente el neoliberalismo respecto al papel del Estado?;Expansión estatal;Limitación de funciones;Nacionalización;Planificación central;B
+181;¿Qué defiende prioritariamente el neoliberalismo en la economía?;Propiedad colectiva;Propiedad privada;Propiedad cooperativa;Propiedad estatal;B
+182;¿Qué busca el neoliberalismo en relación a los impuestos?;Aumento progresivo;Reducción;Eliminación total;Impuestos únicos;B
+183;¿Qué proceso propone el neoliberalismo para transferir empresas estatales al sector privado?;Nacionalización;Privatización;Estatización;Socialización;B
+184;¿Qué debe eliminar el neoliberalismo para favorecer la libre competencia?;Aranceles;Subsidios;Regulaciones;Todas las anteriores;D
+185;¿Qué pensador griego propuso que los filósofos-reyes debían gobernar?;Aristóteles;Sócrates;Platón;Tales;C
+186;¿Qué forma de gobierno mezcla monarquía, aristocracia y democracia según Aristóteles?;Politeia;República;Democracia mixta;Gobierno constitucional;A
+187;¿Qué obra de Cicerón expone sus ideas sobre el Estado ideal?;De Oratore;De Republica;De Legibus;Catilinarias;B
+188;¿Qué movimiento intelectual del siglo XVIII promovió el uso de la razón?;Renacimiento;Romanticismo;Ilustración;Barroco;C
+189;¿Qué obra monumental compiló el conocimiento ilustrado entre 1751 y 1772?;Diccionario filosófico;La Enciclopedia;Summa Theologica;Léxico universal;B
+190;¿Qué frase sintetiza el espíritu del despotismo ilustrado?;Libertad, igualdad, fraternidad;Todo para el pueblo, pero sin el pueblo;El Estado soy yo;Divide y vencerás;B
+191;"¿Qué significa el término ""gregario"" en el contexto del comportamiento humano?";Individualismo;Conjunción y asociación de personas;Aislamiento social;Competencia entre individuos;B
+192;¿Qué característica define principalmente a la horda como organización social primitiva?;Estructura jerárquica rígida;Promiscuidad sin distinción de parentesco;Matrimonio monogámico;Sedentarismo agrícola;B
+193;"¿De qué palabra turca proviene el término ""horda""?";Ordu (campamento);Horta (pueblo);Orda (familia);Hurda (grupo);A
+194;¿Qué elemento marca la transición de la horda a la familia como organización social?;El descubrimiento del fuego;El tabú religioso contra matrimonios consanguíneos;La invención de la agricultura;La creación de herramientas;B
+195;¿Qué tipo de familia permite matrimonios con miembros del mismo grupo social?;Familia exogámica;Familia sindiásmica;Familia endogámica;Familia monogámica;C
+196;¿Cómo se llama la forma de matrimonio donde una mujer tiene múltiples esposos?;Poligamia;Poliandria;Monogamia;Endogamia;B
+197;¿Qué término se utilizaba en la antigua Roma para designar a un grupo de personas del mismo origen?;Clan;Fratria;Gens;Tribu;C
+198;¿Qué palabra de origen gaélico designa a un grupo unido por vínculos de parentesco?;Gens;Clan;Fratria;Horda;B
+199;¿Qué forma social representa la reunión de varios clanes o gens unidos por matrimonio?;Tribu;Fratria;Nación;Confederación;B
+200;¿Qué característica distingue a la tribu de otras formas sociales?;Ausencia de liderazgo;Dominio territorial compartido;Nomadismo constante;Falta de organización política;B
+201;¿Qué concepto describe a los primeros líderes tribales elegidos entre sus iguales?;Rex inter pares;Primus inter pares;Dux populi;Magister civitatis;B
+202;¿Qué elementos fundamentales integran el concepto de nación?;Solo el territorio;Solo la lengua;Lazos culturales, históricos y lingüísticos comunes;Solo la historia compartida;C
+203;"¿Qué significa ""integración"" en su acepción sociológica elemental?";Separación de grupos;Constituir un todo;Fragmentación social;Competencia entre culturas;B
+204;¿Qué concepto define un área geográfica que comparte características comunes?;Regionalismo;Región;Integración;Globalización;B
+205;¿Qué es el regionalismo en el contexto de la integración?;Aislamiento territorial;Enfoque que busca promover intereses de una región específica;Rechazo a la cooperación;Uniformidad cultural;B
+206;¿Qué actor es el elemento protagónico central del regionalismo?;Las ONGs;El Estado;Las empresas multinacionales;Los ciudadanos individualmente;B
+207;¿Qué tipo de integración se da cuando dos países se unen físicamente afectando todas sus áreas?;Integración comercial;Integración política;Integración económica;Integración cultural;B
+208;¿Qué tipo de integración establece zonas de libre comercio entre Estados?;Integración política;Integración científica;Integración comercial;Integración cultural;C
+209;¿Qué proceso implica la reducción de barreras comerciales y coordinación fiscal entre países?;Integración comercial;Integración cultural;Integración económica;Integración social;C
+210;¿Qué tipo de integración promueve el intercambio de conocimientos científicos para beneficio mutuo?;Integración económica;Integración política;Integración cultural;Integración científica y tecnológica;D
+211;¿Qué modelo precolombino representa un ejemplo de expansión y unificación en América?;El Imperio Azteca;El Tawantinsuyo;El Imperio Maya;La Confederación Iroquesa;B
+212;¿Quién organizó el Congreso de Panamá en 1826?;José de San Martín;Simón Bolívar;Andrés de Santa Cruz;Antonio José de Sucre;B
+213;¿Cómo se llamó también al Congreso de Panamá de 1826?;Congreso Bolivariano;Congreso de la Integración;Congreso Anfictiónico de Panamá;Congreso Americanista;C
+214;¿Qué confederación unió a Venezuela, Colombia, Ecuador y Panamá entre 1819 y 1831?;La Confederación Andina;La Gran Colombia;La Unión Sudamericana;La Confederación Bolivariana;B
+215;¿Quién fue el creador de la Confederación Perú-Boliviana?;Simón Bolívar;José de San Martín;Andrés de Santa Cruz;Agustín Gamarra;C
+216;¿En qué años estuvo vigente la Confederación Perú-Boliviana?;1830-1833;1836-1839;1840-1843;1845-1848;B
+217;¿Qué batalla marcó el fin de la Confederación Perú-Boliviana?;Batalla de Ayacucho;Batalla de Junín;Batalla de Yungay;Batalla de Ingavi;C
+218;¿Qué organismo de la ONU elaboró estudios y propuestas de desarrollo económico para América Latina?;CEPAL;UNESCO;OEA;FAO;A
+219;¿Qué modelo económico propuso inicialmente la CEPAL para Latinoamérica?;Liberalización económica;Industrialización por sustitución de importaciones;Exportación de materias primas;Economía de servicios;B
+220;"¿En qué década surgió la crisis de la deuda externa conocida como la ""década perdida""?";Década de 1970;Década de 1980;Década de 1990;Década de 2000;B
+221;¿Qué tratado dio origen a la ALALC en 1960?;Tratado de Asunción;Tratado de Montevideo;Tratado de Cartagena;Tratado de Panamá;B
+222;¿En qué año se fundó la Corporación Andina de Fomento?;1965;1967;1969;1971;B
+223;¿Cuándo se creó la Comunidad Andina mediante el Acuerdo de Cartagena?;26 de mayo de 1967;26 de mayo de 1969;26 de mayo de 1971;26 de mayo de 1973;B
+224;¿Qué país se retiró del Pacto Andino en 1976?;Venezuela;Chile;Ecuador;Perú;B
+225;¿En qué año Venezuela se retiró de la CAN?;2004;2006;2008;2010;B
+226;¿Cuál es el ente financiero de la CAN?;FONPLATA;CAF;BID;FMI;B
+227;¿Dónde tiene su sede principal la CAF?;Bogotá;Lima;Caracas;La Paz;C
+228;¿Cuándo se suscribió el Tratado de la Cuenca del Plata?;21 de abril de 1967;23 de abril de 1969;25 de abril de 1971;27 de abril de 1973;B
+229;¿Cuántos países firmaron inicialmente el Tratado de la Cuenca del Plata?;Tres;Cuatro;Cinco;Seis;C
+230;¿Cuál es el banco de desarrollo del Pacto de la Cuenca del Plata?;CAF;FONPLATA;BID;Banco Mundial;B
+231;¿Cuándo se firmó el Convenio Andrés Bello?;31 de enero de 1968;31 de enero de 1970;31 de enero de 1972;31 de enero de 1974;B
+232;¿Qué áreas abarca el Convenio Andrés Bello?;Solo educación;Solo cultura;Educación, ciencia, tecnología y cultura;Solo investigación científica;C
+233;¿Cuántos países integran el SELA?;24;26;28;30;C
+234;¿Dónde tiene su sede el SELA?;Bogotá;Lima;Caracas;México DF;C
+235;¿Cuándo se creó el Sistema Económico Latinoamericano y del Caribe?;17 de octubre de 1973;17 de octubre de 1975;17 de octubre de 1977;17 de octubre de 1979;B
+236;¿Dónde se encuentra la sede del Convenio Simón Rodríguez?;Caracas;Bogotá;Quito;Lima;C
+237;¿Cuándo se firmó el Convenio Simón Rodríguez?;22 de octubre de 1971;22 de octubre de 1973;22 de octubre de 1975;22 de octubre de 1977;B
+238;¿Qué temas aborda principalmente el Convenio Simón Rodríguez?;Comercio internacional;Trabajo, seguridad social y mejoras laborales;Educación superior;Política exterior;B
+239;¿Cuándo se creó el Grupo de Río?;1984;1986;1988;1990;B
+240;¿Cuándo se suscribió el Tratado de Asunción que creó el MERCOSUR?;26 de marzo de 1989;26 de marzo de 1991;26 de marzo de 1993;26 de marzo de 1995;B
+241;¿Qué países fundaron originalmente el MERCOSUR?;Argentina, Brasil, Uruguay y Chile;Argentina, Brasil, Paraguay y Uruguay;Argentina, Brasil, Bolivia y Paraguay;Brasil, Uruguay, Paraguay y Chile;B
+242;"¿Por qué Bolivia es considerada ""país bisagra"" en el MERCOSUR?";Por su economía;Por su localización geográfica;Por su población;Por su historia;B
+243;¿Cuándo Bolivia se convirtió en Estado miembro del MERCOSUR?;Enero de 2024;Julio de 2024;Diciembre de 2024;Marzo de 2024;B
+244;¿Cuántos países integran actualmente la ALADI?;Diez;Once;Doce;Trece;D
+245;¿Qué organización reemplazó la ALALC?;CAN;ALADI;MERCOSUR;UNASUR;B
+246;¿En qué año se creó UNASUR?;2006;2008;2010;2012;B
+247;¿Cuántos países integraron inicialmente UNASUR?;Diez;Once;Doce;Trece;C
+248;¿En qué año varios países suspendieron su participación en UNASUR?;2016;2018;2020;2022;B
+249;¿Cuándo se creó PROSUR?;2017;2019;2021;2023;B
+250;¿Cuántos países han firmado la carta constitutiva de PROSUR?;Siete;Ocho;Nueve;Diez;C
+251;"¿Qué doctrina estadounidense planteó ""América para los americanos""?";Doctrina Truman;Doctrina Monroe;Doctrina Roosevelt;Doctrina Wilson;B
+252;¿En qué año se planteó la Doctrina Monroe?;1821;1823;1825;1827;B
+253;¿Qué corriente promueve la unidad de países con herencia hispánica en América?;Panamericanismo;Latinoamericanismo;Hispanoamericanismo;Iberoamericanismo;C
+254;¿Qué concepto abarca a países americanos de herencia española y portuguesa?;Hispanoamericanismo;Panamericanismo;Iberoamericanismo;Latinoamericanismo;C
+255;¿Qué movimiento político fundó Víctor Raúl Haya de la Torre en 1924?;APRA;MNR;PRI;PSOE;A
+256;¿Qué estudia la geopolítica?;Solo la geografía;Solo la política;Las relaciones entre territorio y poder político;Solo las fronteras;C
+257;"¿Quién acuñó el término ""geopolítica"" en 1916?";Friedrich Ratzel;Rudolf Kjellén;Karl Haushofer;Alfred Mahan;B
+258;¿Qué geógrafo alemán es considerado pionero de la geopolítica?;Rudolf Kjellén;Friedrich Ratzel;Karl Haushofer;Halford Mackinder;B
+259;¿Qué concepto desarrolló Ratzel para describir el territorio necesario para un Estado?;Heartland;Lebensraum;Rimland;Pivot geográfico;B
+260;¿Qué teoría postuló Alfred Mahan en 1890?;Teoría del poder terrestre;Teoría del poder marítimo;Teoría del heartland;Teoría del espacio vital;B
+261;¿Qué famosa frase se atribuye a Mahan?;Quien domina Europa domina el mundo;Quien domina el mar domina el comercio;Quien domina la tierra domina el mar;Quien domina América domina Europa;B
+262;"¿Quién creó la teoría del ""Heartland""?";Alfred Mahan;Friedrich Ratzel;Halford Mackinder;Karl Haushofer;C
+263;"¿Qué región geográfica comprende el ""Heartland"" de Mackinder?";América del Norte;Eurasia y Rusia occidental;África subsahariana;Sudamérica;B
+264;¿Qué propuso Mackinder después de la Primera Guerra Mundial?;Estados federales;Estados tapón;Estados confederados;Estados unitarios;B
+265;¿Qué caracteriza al panorama geopolítico actual?;Unipolaridad;Bipolaridad;Multipolaridad;Anarquía internacional;C
+266;¿Qué disciplina estudia y analiza los fenómenos políticos?;Sociología política;Ciencia Política;Antropología política;Filosofía política;B
+267;¿Cuántos elementos fundamentales debe poseer un Estado?;Dos;Tres;Cuatro;Cinco;B
+268;¿Cuáles son los elementos constitutivos del Estado?;Territorio, población y economía;Territorio, población y gobierno;Población, gobierno y cultura;Territorio, gobierno y ejército;B
+269;¿Qué es el territorio desde el punto de vista jurídico?;Una porción de tierra;El ámbito donde se aplica el poder del Estado;La propiedad del gobierno;Un recurso natural;B
+270;¿Quién integra la población de un Estado según la CPE?;Solo los ciudadanos;Solo los nacionales;Todas las personas en su territorio;Solo los residentes permanentes;C
+271;¿Qué es el gobierno en la estructura del Estado?;Un grupo de personas elegidas;La capacidad de regular y controlar mediante ordenamiento jurídico;Una institución administrativa;Un sistema de partidos políticos;B
+272;¿Qué característica define al pueblo en relación al Estado?;Está subordinado al Estado;Posee derechos políticos y está por encima del Estado;Es neutral frente al Estado;Depende del gobierno;B
+273;¿Qué define principalmente a una nación?;El territorio solamente;La economía compartida;La identidad cultural, social, histórica y política;Solo el idioma común;C
+274;¿Qué es la soberanía interna de un Estado?;Poder frente a otros Estados;Poder supremo en su territorio;Poder del pueblo;Poder del gobierno;B
+275;¿Qué es la democracia?;Gobierno de los militares;Sistema donde el poder reside en el pueblo;Gobierno de los ancianos;Sistema de partidos únicos;B
+276;¿Cuántos poderes distingue Montesquieu en su teoría clásica?;Dos;Tres;Cuatro;Cinco;B
+277;¿Cuál NO es un poder clásico del Estado según Montesquieu?;Legislativo;Ejecutivo;Judicial;Electoral;D
+278;"¿Qué filósofo describió el ""Estado de naturaleza"" como guerra de todos contra todos?";John Locke;Jean-Jacques Rousseau;Thomas Hobbes;Montesquieu;C
+279;¿Qué tipo de Estado tiene un gobierno único y central que rige todo el territorio?;Estado federal;Estado unitario;Estado confederado;Estado autonómico;B
+280;¿Qué caracteriza a un Estado federal?;Centralización total;Alto grado de descentralización política;Gobierno único;Ausencia de autonomías;B
+281;¿Qué país es ejemplo de Estado confederado?;Estados Unidos;Alemania;Suiza;Bolivia;C
+282;¿En qué tipo de república el presidente es jefe de Estado y de gobierno?;República parlamentaria;República presidencialista;República mixta;República monárquica;B
+283;¿En qué sistema de gobierno un solo partido tiene el monopolio del poder?;Democracia multipartidista;República unipartidista;Monarquía constitucional;Estado federal;B
+284;¿Qué tipo de monarquía tiene al rey como autoridad absoluta sin limitaciones legales?;Monarquía constitucional;Monarquía parlamentaria;Monarquía absoluta;Monarquía electiva;C
+285;¿Qué caracteriza a un Estado democrático?;Partido único;Sufragio universal y respeto a derechos humanos;Poder hereditario;Ausencia de leyes;B
+286;¿Qué es una dictadura?;Sistema democrático participativo;Control absoluto sin participación ciudadana efectiva;Monarquía limitada;República federal;B
+287;¿Qué es la Constitución Política del Estado?;Un tratado internacional;Texto jurídico-político que sienta bases institucionales;Un acuerdo comercial;Una declaración de principios;B
+288;¿Cómo se denomina también a la Constitución?;Ley ordinaria;Carta Magna;Código civil;Tratado fundamental;B
+289;¿Qué característica indica que todas las leyes deben conformarse a la Constitución?;Flexibilidad;Supremacía;Temporalidad;Subsidiariedad;B
+290;¿Dónde aparecieron por primera vez las constituciones escritas?;Europa continental;Colonias inglesas de América del Norte;América Latina;Asia;B
+291;¿Cuándo se promulgó la Declaración de los Derechos del Hombre y del Ciudadano en Francia?;1787;1789;1791;1793;B
+292;¿Quién redactó la primera Constitución de Bolivia en 1826?;Antonio José de Sucre;Simón Bolívar;Andrés de Santa Cruz;José Ballivián;B
+293;¿Cuántos departamentos tenía Bolivia en la Constitución de 1826?;Cuatro;Cinco;Seis;Siete;B
+294;¿Qué presidente aprobó la CPE de 1831 que incorporó las provincias Litoral y Tarija?;José Ballivián;Andrés de Santa Cruz;Manuel Isidoro Belzu;Agustín Morales;B
+295;¿En qué CPE se abolió definitivamente la esclavitud en Bolivia?;1868;1871;1878;1880;B
+296;¿Qué CPE incorporó las medidas de la Revolución de 1952?;1947;1961;1967;1994;B
+297;¿Qué medidas de la Revolución de 1952 se incorporaron a la CPE de 1961?;Voto censitario y latifundio;Nacionalización de minas, sufragio universal y reforma agraria;Privatizaciones;Libre mercado;B
+298;¿En qué año se crearon el Tribunal Constitucional y el Defensor del Pueblo en Bolivia?;1967;1994;2004;2009;B
+299;¿Cuándo se instaló la Asamblea Constituyente que redactó la actual CPE?;6 de agosto de 2004;6 de agosto de 2006;6 de agosto de 2008;6 de agosto de 2010;B
+300;¿Cuándo se realizó el referéndum para aprobar la actual CPE?;25 de enero de 2008;25 de enero de 2009;7 de febrero de 2008;7 de febrero de 2009;B
+301;¿Qué porcentaje de votos obtuvo el SÍ en el referéndum constitucional de 2009?;58,40%;61,40%;64,40%;67,40%;B
+302;¿Cuándo se promulgó la actual Constitución Política del Estado?;7 de febrero de 2008;7 de febrero de 2009;6 de agosto de 2009;22 de enero de 2010;B
+303;¿Cuántas naciones originarias reconoce la CPE actual?;24;30;36;42;C
+304;¿Cuándo se celebra el Día del Estado Plurinacional desde 2010?;6 de agosto;7 de febrero;22 de enero;25 de enero;C
+305;¿Cuántos artículos tiene la actual CPE de Bolivia?;350;385;411;450;C
+306;¿En cuántas partes está dividida la actual CPE?;Tres;Cuatro;Cinco;Seis;C
+307;¿Cuántos senadores integran la Cámara Alta de Bolivia?;30;36;40;45;B
+308;¿Cuántos diputados conforman la Cámara Baja de Bolivia?;120;130;140;150;B
+309;¿Cuántas circunscripciones especiales indígena originario campesinas existen?;Cinco;Seis;Siete;Ocho;C
+310;¿Dónde reside el Órgano Judicial según la CPE vigente?;La Paz;Sucre;Cochabamba;Santa Cruz;B
+311;¿Quién planteó en 1937 la teoría del origen asiático de la población americana?;Paul Rivet;Alex Hrdlicka;Florentino Ameghino;Dick Edgar Ibarra Grasso;B
+312;¿Cómo se llamaba el puente de tierra que unía Siberia y Alaska?;Pacífica;Beringia;Atlántida;Tauca;B
+313;¿Qué nombre recibe el consenso científico basado en hallazgos en Nuevo México?;Consenso Monte Verde;Consenso Clovis;Consenso Beringia;Consenso Paleo;B
+314;¿Cuándo terminó el último período glacial según los investigadores?;Hace 25000 años;Hace 19000 años;Hace 15000 años;Hace 12000 años;B
+315;¿Qué teoría sostiene que los primeros pobladores llegaron hace unos 12000 a 14000 años?;Teoría pre-Clovis;Teoría del poblamiento temprano;Teoría del poblamiento tardío;Teoría autoctonista;C
+316;¿En qué año y lugar se hallaron herramientas con antigüedad de 12800 a.C.?;1975 en Monte Verde, Chile;1954 en Viscachani, Bolivia;1937 en Clovis, Nuevo México;1943 en Panamá;A
+317;¿Quién propuso la teoría autoctonista del poblamiento americano?;Paul Rivet;Alex Hrdlicka;Florentino Ameghino;Dick Edgar Ibarra Grasso;C
+318;¿En qué era sostenía Ameghino que databan los restos encontrados en América?;Era Cuaternaria;Era Terciaria;Era Secundaria;Era Primaria;B
+319;¿Quién propuso la teoría oceánica o multirracial en 1943?;Florentino Ameghino;Alex Hrdlicka;Paul Rivet;Carlos Ponce Sanginés;C
+320;¿Qué grupo fue la última ola migratoria según la teoría oceánica?;Mongoloides;Australianos;Melanesios;Esquimales;D
+321;¿Qué característica craneal compartían melanesios y la mayoría de indígenas americanos?;Braquicefalia;Dolicocefalia;Mesocefalia;Platicefalia;B
+322;¿Qué período de la prehistoria americana abarca del 15000 al 8000 a.C.?;Arcaico;Paleoindio;Formativo;Clásico;B
+323;¿Qué animales cazaban principalmente los grupos paleoindios?;Bisontes y ciervos;Mamuts y bisontes;Llamas y alpacas;Guanacos y vicuñas;B
+324;¿Qué herramienta era emblemática del período Paleoindio?;Chaquitaclla;Puntas de lanza y flecha;Cerámica pintada;Quipus;B
+325;¿En qué período se convivió con la megafauna del Pleistoceno?;Paleoindio tardío;Arcaico;Formativo temprano;Clásico;B
+326;¿Cuándo comenzó a aparecer la cerámica en el período Arcaico?;Al inicio del período;A mediados del período;Hacia el final del período;No apareció en ese período;C
+327;¿En qué año se domesticó el maíz en Mesoamérica?;5000 a.C.;3500 a.C.;2500 a.C.;2000 a.C.;B
+328;¿Cuándo se domesticaron la papa y la quinua en Sudamérica?;7000 a.C.;5000 a.C.;3500 a.C.;2000 a.C.;B
+329;¿Qué animales se domesticaron en la región andina?;Caballo y burro;Llama y alpaca;Guanaco y vicuña;Bisonte y ciervo;B
+330;¿Cuándo se construyeron los primeros centros ceremoniales en América?;5000 a.C.;3500 a.C.;2500 a.C.;2000 a.C.;C
+331;¿Qué otro nombre recibe el período Formativo en Mesoamérica?;Arcaico;Preclásico;Temprano;Inicial;B
+332;¿En qué período se consolidó la agricultura como base de subsistencia?;Paleoindio;Arcaico;Formativo;Clásico;C
+333;¿Qué estructura social emergió durante el Formativo?;Igualitaria;Jerárquica con clases diferenciadas;Tribal simple;Nómada;B
+334;¿Qué período abarca del 500 a.C. al 1500 d.C.?;Arcaico;Formativo;Clásico;Posclásico;C
+335;¿Qué técnicas agrícolas se perfeccionaron durante el Clásico?;Roza y quema;Irrigación y terracería;Hidroponía;Agricultura de secano;B
+336;¿Qué período corresponde a la última etapa de la historia precolombina?;Clásico;Formativo tardío;Posclásico;Arcaico;C
+337;¿Cuántos habitantes llegó a tener Tenochtitlán en el Posclásico?;100000;200000;300000;400000;C
+338;¿Cuántos habitantes tuvo la capital Inca Cusco en el Posclásico?;100000;200000;300000;400000;B
+339;¿Quién descubrió Viscachani en 1954?;Carlos Ponce Sanginés;Dick Edgar Ibarra Grasso;Paul Rivet;Alex Hrdlicka;B
+340;¿A cuántos kilómetros de La Paz se encuentra Viscachani?;60 km;80 km;100 km;120 km;B
+341;¿Qué provincia paceña alberga el sitio de Viscachani?;Pacajes;Sica Sica;Ingavi;Aroma;B
+342;¿Qué caracteriza a la industria lítica de Viscachani?;Puntas de proyectil;Producción de lascas, raederas y hachas;Cerámica policroma;Textiles;B
+343;¿Qué sitio arqueológico en Tarija tiene una antigüedad de 9000-10000 a.C.?;Ñuapua;Jaiwaiku;Callapa;Queneta;A
+344;¿Qué antigüedad tiene el sitio Jaiwaiku en Cochabamba?;9000 años;10000 años;12000 años;15000 años;C
+345;¿Qué pueblos descendientes de pescadores del lago Titicaca permanecen hasta hoy?;Aimaras y quechuas;Urus y Chipayas;Collas y pacajes;Lupacas y carangas;B
+346;¿Cómo se llamaba el gran lago que cubría los actuales salares de Uyuni y Coipasa?;Titicaca;Poopó;Tauca;Wiñaymarca;C
+347;¿Qué extensión tenía el lago Tauca?;23000 km²;33000 km²;43000 km²;53000 km²;C
+348;¿Cuándo empezó a decrecer el lago Tauca?;10000 a.C.;8500 a.C.;5000 a.C.;2500 a.C.;B
+349;"¿Dónde se encuentra la cueva de ""manos pintadas"" en negativo?";Oruro;Mojocoya, Chuquisaca;Sur Lípez;Cochabamba;B
+350;¿Quién estudió las pictografías de Qala Qala en 1976?;Carlos Ponce Sanginés;Dick Edgar Ibarra Grasso;Juan Faldón;Paul Rivet;C
+351;¿Cómo se llaman las islas artificiales formadas en la sabana beniana?;Islas del tesoro;Islas del bosque;Islas artificiales;Lomas de ocupación;B
+352;"¿Qué antigüedad tienen los asentamientos de ""La Isla del Tesoro""?";10400 a.C.;8400 a.C.;6400 a.C.;4400 a.C.;B
+353;¿Cuándo comenzaron a construirse lomas artificiales en Moxos?;800 a.C.;400 a.C.;200 a.C.;100 a.C.;B
+354;¿Qué pueblo de origen amazónico arawak fue el más numeroso del Chaco?;Toba;Weenhayek;Chané;Guaraní;C
+355;¿En qué año se desarrolló Wankarani según su inicio?;2000 a.C.;1800 a.C.;1500 a.C.;1200 a.C.;B
+356;¿Hasta qué año se desarrolló Wankarani?;100 a.C.;200 d.C.;300 d.C.;400 d.C.;B
+357;¿En qué departamentos se desarrolló principalmente Wankarani?;Oruro y Potosí;La Paz y Oruro;Cochabamba y Chuquisaca;Potosí y Chuquisaca;B
+358;¿Qué animal domesticaron y especializaron los wankarani?;Alpaca;Guanaco;Llama;Vicuña;C
+359;"¿Qué son las ""huayras"" en la cultura Wankarani?";Herramientas agrícolas;Hornos de barro para fundir metales;Vasijas ceremoniales;Viviendas;B
+360;¿Qué forma tenían las casas de Wankarani?;Rectangular;Cuadrada;Circular;Ovalada;C
+361;¿Cuántos sitios arqueológicos de Wankarani se conocen?;12;15;17;20;C
+362;¿Qué representa la escultura característica de Wankarani?;Figuras humanas;Cabezas de camélidos;Dioses;Guerreros;B
+363;¿En qué península se ubicó Chiripa?;Copacabana;Taraco;Chucuito;Yunguyo;B
+364;¿Cuándo se desarrolló la cultura Chiripa?;2000-500 a.C.;1500 a.C.-100 a.C.;1000 a.C.-500 d.C.;800-200 a.C.;B
+365;¿Qué tipo de embarcaciones elaboraban en Chiripa?;De madera;De totora;De cuero;De piedra;B
+366;¿Qué son los sukakollus?;Caminos elevados;Campos elevados de cultivo;Torres funerarias;Fortalezas;B
+367;¿Qué característica única tenían las habitaciones de Chiripa?;Techos cupulares;Paredes dobles;Pisos de piedra;Ventanas trapezoidales;B
+368;¿Cómo se llamó el estilo escultórico compartido en la zona del Titicaca?;Inti Mama;Yaya Mama;Pacha Mama;Wira Mama;B
+369;¿Qué caracteriza al estilo escultórico Yaya Mama?;Una sola cara;Dos frentes: masculino y femenino;Solo figuras femeninas;Solo figuras masculinas;B
+370;¿Cuándo se dataron los desarrollos del Formativo en valles interandinos?;2000-1000 a.C.;1300 a.C.-400 d.C.;1000-500 a.C.;800 a.C.-200 d.C.;B
+371;¿Cómo se conoce al Formativo de los valles por sus montículos?;Cultura de las Lomas;Cultura de los Túmulos;Cultura de las Colinas;Cultura de los Cerros;B
+372;¿Qué caracteriza a las estatuillas del Formativo en valles?;Ojos almendrados;Ojos de grano de café;Ojos redondos;Sin ojos;B
+373;¿Qué estilo se desarrolló entre Mizque y Aiquile?;Mojocoya;Tupuraya;Yampara;Omereque;B
+374;"¿Qué significaría ""taypikala"" el posible nombre original de Tiwanaku?";Piedra sagrada;Piedra del centro;Ciudad de piedra;Templo de piedra;B
+375;¿A cuántos kilómetros del lago Titicaca se encuentra Tiwanaku?;10 km;15 km;20 km;25 km;C
+376;¿A cuántos kilómetros de La Paz está Tiwanaku?;52 km;62 km;72 km;82 km;C
+377;¿Quién estableció los tres períodos de desarrollo de Tiwanaku?;Dick Edgar Ibarra Grasso;Paul Rivet;Carlos Ponce Sanginés;Wendell Bennett;C
+378;¿Cuáles son los tres períodos de Tiwanaku según Ponce Sanginés?;Temprano, Medio, Tardío;Aldeano, Urbano, Imperial;Inicial, Clásico, Final;Arcaico, Formativo, Expansivo;B
+379;¿Qué cultura competía con Tiwanaku por el dominio del Titicaca?;Chiripa;Wankarani;Pucara;Huari;C
+380;¿Dónde se ubicaba la cultura Pucara?;Orilla sur del lago;Orilla norte del lago;Orilla este del lago;Orilla oeste del lago;B
+381;¿Qué monolito se encuentra en el centro del Templete Semisubterráneo?;Monolito Ponce;Monolito Bennett;Monolito Barbado;Monolito Fraile;C
+382;¿Cuántos metros de altura tiene el Monolito Barbado?;2 metros;3 metros;4 metros;5 metros;B
+383;¿Qué animales aparecen en ambos lados de la cabeza del Monolito Barbado?;Pumas;Cóndores;Zorros;Serpientes;C
+384;¿Hasta qué siglo dura el periodo Urbano de Tiwanaku?;Siglo V;Siglo VI;Siglo VII;Siglo VIII;C
+385;¿Qué idioma se hablaba en Tiwanaku durante el periodo Urbano?;Aimara;Quechua;Pukina;Uru;C
+386;¿Cuántos metros mide el muro largo de Kalasasaya?;110 m;120 m;130 m;140 m;C
+387;¿Cuántos metros mide el muro ancho de Kalasasaya?;100 m;110 m;120 m;130 m;C
+388;¿Qué monolito muestra cangrejos marinos en la cintura?;Monolito Ponce;Monolito Fraile;Monolito Bennett;Monolito Barbado;B
+389;¿Dónde se encuentra actualmente la Puerta del Sol?;Puma Punku;Kalasasaya;Akapana;Putuni;B
+390;"¿Cuántas cabezas radiadas tiene el ""dios de los Báculos""?";9;11;13;15;B
+391;¿Cuántos acompañantes de perfil tiene la figura central de la Puerta del Sol?;20;25;30;35;C
+392;"¿Qué deidad inca sería una versión tardía del ""dios de los Báculos""?";Inti;Pachacamac;Viracocha;Illapa;C
+393;"¿Qué colores tenía el ""Palacio de habitaciones multicolores"" en Putuni?";Rojo y azul;Verde, azul cobalto y rojo brillante;Amarillo y negro;Blanco y dorado;B
+394;¿Cuántos niveles escalonados tiene la pirámide de Akapana?;5;6;7;8;C
+395;¿Qué forma tiene el patio hundido en la cúspide de Akapana?;Circular;Cuadrada;Cruz Andina;Rectangular;C
+396;¿A cuántos kilómetros de Akapana se encuentra Puma Punku?;1 km;2 km;3 km;4 km;B
+397;¿Con qué estaban unidas las piedras pulimentadas en Puma Punku?;Argamasa;Grapas de cobre;Cuerdas;Mortero;B
+398;¿Cuándo comenzó a decrecer el régimen de lluvias que afectó a Tiwanaku?;850 d.C.;950 d.C.;1050 d.C.;1150 d.C.;B
+399;¿Entre qué años ocurrió la intensa sequía que colapsó Tiwanaku?;1150-1210;1200-1260;1250-1310;1300-1350;C
+400;¿En qué siglo surgieron los señoríos aimaras?;Siglo X;Siglo XI;Siglo XII;Siglo XIII;C
+401;¿Qué idioma NO se hablaba en algunos señoríos aimaras?;Aimara;Puquina;Uru;Quechua;D
+402;¿En qué año los señoríos aimaras fueron conquistados por los incas?;1400;1450;1500;1550;B
+403;"¿Qué significa ""Ayam-Aru"" según el historiador Cuneo Vidal?";Pueblo antiguo;Lengua de nuestros muertos;Tierra lejana;Hombres del lago;B
+404;"¿Qué significa ""Aiya-Mara"" según Bautista Saavedra?";Hombres de la montaña;Pueblo de tiempos muy lejanos;Guerreros del altiplano;Pastores antiguos;B
+405;¿Cómo se llamaba la autoridad máxima del ayllu?;Mallku;Jilakata;Curaca o Cacique;Inca;C
+406;¿Cómo se llamaba a la capital de varios ayllus?;Suyo;Ayllu mayor;Marka;Llajta;C
+407;¿Cómo se denominaba la parcialidad de arriba en la organización dual?;Urinsaya;Hanansaya;Umasuyo;Urcusuyo;B
+408;¿Cómo se denominaba la parcialidad de abajo?;Urinsaya;Hanansaya;Umasuyo;Urcusuyo;A
+409;¿Quiénes asesoraban al gobierno de los señoríos collas?;Yatiris y Curacas;Amautas y Auquis;Mallkus y Jilakatas;Caciques y Urus;B
+410;"¿Qué significaba ""urco"" en la organización territorial aimara?";Este;Sur;Norte;Oeste;D
+411;"¿Qué significaba ""uma"" en la organización territorial?";Oeste;Norte;Este;Sur;C
+412;¿Con qué actividad se asociaba el Urcusuyo?;Agricultura;Pesca;Ganadería;Comercio;C
+413;¿Con qué actividad se asociaba el Umasuyo?;Ganadería;Comercio;Agricultura;Pesca;C
+414;¿Cuántas variedades de papa llegaron a conocer los aimaras?;100;150;200;250;C
+415;"¿Qué es el ""charque"" producido por los aimaras?";Papa deshidratada;Carne deshidratada;Maíz fermentado;Quinua procesada;B
+416;"¿Qué era la ""mita"" en la cultura aimara?";Trabajo voluntario privado;Trabajo obligatorio anual comunitario;Ayuda recíproca entre familias;Comercio de productos;B
+417;"¿Qué era el ""ayni""?";Trabajo obligatorio;Trabajo voluntario a cambio de alimentos;Trabajo colectivo de ayuda recíproca;Tributo al curaca;C
+418;"¿Qué eran las ""Pukaras""?";Torres funerarias;Fortalezas militares en colinas;Templos ceremoniales;Viviendas nobles;B
+419;¿Qué forma de base podían tener los Chullpas?;Solo circular;Solo cuadrada;Cuadrada o circular;Solo rectangular;C
+420;¿Quién dirigía a los Lupacas que controlaban Chucuito?;Zapana;Chuchi Capac;Kari;Pachacutec;C
+421;¿Quién dirigía a los Pacajes que controlaban Hatun-Colla?;Kari;Zapana;Chuchi Capac;Wiracocha;B
+422;¿Qué inca ayudó a Kari a vencer a Zapana?;Pachacutec;Wiracocha;Tupac Yupanqui;Huayna Capac;B
+423;¿Qué inca derrotó a Chuchi Capac y anexó el Collasuyo?;Wiracocha;Pachacutec Yupanqui;Tupac Yupanqui;Huayna Capac;B
+424;¿En qué año anexó Pachacutec el territorio colla al Tawantinsuyo?;1438;1450;1471;1493;B
+425;¿De dónde surgieron Manco Cápac y Mama Ocllo según el mito?;Cerro Pacaritambo;Roca Sagrada en isla del lago Titicaca;Cusco;Tiwanaku;B
+426;¿Qué dios sol envió a Manco Cápac y Mama Ocllo?;Viracocha;Pachacamac;Inti;Illapa;C
+427;¿Cuántos hermanos Ayar emergieron según la leyenda?;Tres;Cuatro;Cinco;Seis;B
+428;¿Qué nombre adoptó Ayar Manco al convertirse en el primer inca?;Inca Roca;Manco Cápac;Sinchi Roca;Yahuar Huacac;B
+429;¿Quién dividió el imperio en cuatro regiones?;Manco Cápac;Sinchi Roca;Pachacutec;Tupac Yupanqui;B
+430;¿En qué fecha capturó Pizarro a Atahualpa en Cajamarca?;16 de noviembre de 1531;16 de noviembre de 1532;26 de junio de 1532;26 de junio de 1533;B

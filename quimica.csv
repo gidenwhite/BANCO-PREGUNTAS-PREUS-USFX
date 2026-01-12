@@ -1,0 +1,336 @@
+﻿id;question;option_a;option_b;option_c;option_d;answer_letter
+1;¿Qué es la materia según la definición fundamental?;Todo lo que tiene energía;Todo lo que existe en el universo ocupa espacio y tiene masa;Solo lo que podemos ver;Todo lo que tiene temperatura;B
+2;¿Qué es un cuerpo en química?;Toda la materia del universo;Una porción limitada de materia con forma definida;Solo los sólidos;Cualquier sustancia sin forma;B
+3;¿Qué caracteriza a un elemento químico?;Está constituido por átomos de varios elementos;Está constituido por un solo tipo de átomo;Es siempre un gas;Tiene masa variable;B
+4;¿Qué caracteriza a un compuesto químico?;Está constituido por un solo tipo de átomo;Está constituido por átomos de más de un elemento;No tiene masa definida;Solo existe en estado líquido;B
+5;¿Cuál es la fórmula correcta para calcular el peso?;w = m × V;w = m × g;w = ρ × V;w = γ × m;B
+6;¿Cuál es la fórmula correcta de la densidad?;ρ = m × V;ρ = m / V;ρ = w / V;ρ = V / m;B
+7;¿Cuál es la fórmula correcta del peso específico?;γ = m / V;γ = w × V;γ = w / V;γ = ρ × g;C
+8;¿Cuántos gramos equivalen a 1 kilogramo?;100 g;10 g;1000 g;10000 g;C
+9;¿Cuántos centímetros cúbicos equivalen a 1 litro?;100 cm³;10 cm³;1000 cm³;10000 cm³;C
+10;¿Cuántos kilogramos equivalen a 1 tonelada métrica?;100 kg;500 kg;1000 kg;2000 kg;C
+11;¿Cuántos litros equivalen a 1 metro cúbico?;100 L;500 L;1000 L;10000 L;C
+12;En el estado sólido las fuerzas de atracción intermolecular son;Menores que las de repulsión;Iguales a las de repulsión;Mayores que las de repulsión;No existen fuerzas;C
+13;En el estado líquido las fuerzas de atracción y repulsión son;Atracción mayor que repulsión;Aproximadamente iguales;Repulsión mayor que atracción;No hay fuerzas;B
+14;En el estado gaseoso las fuerzas de repulsión son;Menores que las de atracción;Iguales a las de atracción;Mayores que las de atracción;No existen;C
+15;¿Qué es el estado plasma?;Un gas a baja temperatura;Un estado sólido especial;Átomos ionizados con electrones circulando libremente;Un líquido muy denso;C
+16;¿Cómo se llama el cambio de estado de sólido a líquido?;Vaporización;Fusión;Sublimación;Condensación;B
+17;¿Cómo se llama el cambio de estado de líquido a gas?;Fusión;Solidificación;Vaporización;Licuefacción;C
+18;¿Cómo se llama el cambio de estado de gas a líquido?;Vaporización;Sublimación;Condensación;Fusión;C
+19;¿Cómo se llama el cambio directo de sólido a gas?;Fusión;Vaporización;Sublimación;Condensación;C
+20;¿Cómo se llama el cambio de estado de líquido a sólido?;Fusión;Solidificación;Vaporización;Sublimación;B
+21;¿Qué son las propiedades extensivas?;No dependen de la cantidad de materia;Dependen de la cantidad de materia;Solo existen en gases;Solo miden temperatura;B
+22;¿Cuál de las siguientes es una propiedad extensiva?;Densidad;Punto de ebullición;Masa;Color;C
+23;¿Qué son las propiedades intensivas?;Dependen de la cantidad de materia;No dependen de la cantidad de materia;Solo existen en sólidos;Solo miden volumen;B
+24;¿Cuál de las siguientes es una propiedad intensiva?;Masa;Volumen;Densidad;Peso;C
+25;¿Cuál es una propiedad química de la materia?;Punto de fusión;Color;Combustibilidad;Densidad;C
+26;¿Cuál es una propiedad física de la materia?;Reactividad con ácidos;Combustibilidad;Punto de ebullición;Reactividad con bases;C
+27;¿Qué es la energía potencial?;Energía debido al movimiento;Energía debido a la posición o composición;Energía en tránsito;Energía térmica;B
+28;¿Qué es la energía cinética?;Energía almacenada;Energía debido al movimiento;Energía de posición;Energía química;B
+29;¿Qué es la energía calorífica?;Energía de posición;Energía de movimiento;Energía en tránsito que provoca cambios de temperatura;Energía almacenada;C
+30;¿Qué es la temperatura?;Una forma de energía;La medida de la cantidad de calor de un sistema;La masa del sistema;El volumen del sistema;B
+31;¿Qué condiciones pueden modificar el estado físico de la materia?;Solo la presión;Solo la temperatura;Presión y temperatura;Solo el volumen;C
+32;¿Cuál NO es materia según la definición?;Aire;Sonido;Tierra;Átomo;B
+33;¿De qué resulta el peso de un cuerpo?;De su volumen;De la acción de la gravedad sobre su masa;De su temperatura;De su densidad;B
+34;¿Qué propiedad relaciona volumen y masa?;Peso;Temperatura;Densidad;Energía;C
+35;La temperatura a la cual hierve el agua a nivel del mar se llama;Punto de fusión;Punto de ebullición;Punto de sublimación;Punto crítico;B
+36;¿Qué es la materia según su definición fundamental?;Una forma de energía en reposo;Todo aquello que existe en el universo ocupa un lugar en el espacio y tiene masa;Solo lo que tiene forma definida;La capacidad de realizar trabajo;B
+37;¿Qué caracteriza a un elemento químico?;Está constituido por átomos de más de un tipo;Está constituido por un solo tipo de átomo;Es una mezcla homogénea;No tiene masa definida;B
+38;¿Qué caracteriza a un compuesto químico?;Está constituido por un solo tipo de átomo;Está constituido por átomos de más de un elemento;Es una sustancia simple;No puede descomponerse;B
+39;¿Cuál es la relación correcta entre peso masa y gravedad?;w = m / g;w = m + g;w = m × g;w = g / m;C
+40;¿Qué representa la densidad de una sustancia?;El peso dividido por el volumen;La cantidad de masa en una unidad de volumen;La masa multiplicada por el volumen;La temperatura por unidad de masa;B
+41;¿Cuál es la fórmula correcta de la densidad?;ρ = V / m;ρ = m × V;ρ = m / V;ρ = m + V;C
+42;¿Qué propiedad relaciona el peso de una sustancia con el volumen que ocupa?;Densidad;Peso específico;Masa específica;Volumen específico;B
+43;¿Cuántos gramos equivalen a 1 kilogramo?;10 g;100 g;1000 g;10000 g;C
+44;¿Cuántos centímetros cúbicos equivalen a 1 metro cúbico?;1000 cm³;10000 cm³;100000 cm³;1000000 cm³;D
+45;¿Cuántos mililitros equivalen a 1 litro?;10 mL;100 mL;1000 mL;10000 mL;C
+46;¿Cuál es el valor de la gravedad en m/s²?;9,8;9,81;10;8,9;B
+47;¿Cuántos Newtons equivalen a 1 kilopondio?;1 N;9,8 N;10 N;98 N;B
+48;En el estado sólido qué relación existe entre las fuerzas de atracción y repulsión?;Son iguales;Las de repulsión son mayores;Las de atracción son mayores;No existen fuerzas;C
+49;En el estado líquido qué característica tienen las fuerzas intermoleculares?;Las de atracción son mucho mayores;Son aproximadamente iguales;Las de repulsión son mucho mayores;No hay fuerzas intermoleculares;B
+50;En el estado gaseoso qué relación existe entre las fuerzas?;Las de atracción son mayores;Son iguales;Las de repulsión son mayores que las de atracción;No existen fuerzas;C
+51;¿Qué es el estado plasma?;Un gas a temperatura ambiente;Un líquido ionizado;Un estado parecido a un gas constituido por átomos ionizados donde los electrones circulan libremente;Un sólido cristalino;C
+52;¿Cómo se llama el cambio de estado de sólido a líquido?;Sublimación;Fusión;Evaporación;Condensación;B
+53;¿Cómo se llama el cambio de estado de líquido a gas?;Fusión;Solidificación;Vaporización;Licuación;C
+54;¿Cómo se llama el cambio de estado directo de sólido a gas?;Fusión;Vaporización;Sublimación;Condensación;C
+55;¿Cómo se llama el cambio de estado de gas a líquido?;Vaporización;Condensación;Sublimación;Fusión;B
+56;¿Qué caracteriza a las propiedades extensivas de la materia?;No dependen de la cantidad de materia;Dependen de la cantidad de materia;Son siempre propiedades químicas;No se pueden medir;B
+57;¿Cuál de las siguientes es una propiedad intensiva?;Masa;Volumen;Densidad;Peso;C
+58;¿Qué tipo de propiedad es la masa?;Intensiva;Extensiva;Química;Molecular;B
+59;¿Las propiedades físicas de una sustancia involucran transformaciones químicas?;Sí siempre;No involucran transformaciones químicas;Solo a veces;Depende de la sustancia;B
+60;¿Cuál de las siguientes es una propiedad química?;Densidad;Color;Combustibilidad;Punto de fusión;C
+61;¿Qué es la energía potencial?;Energía debido al movimiento;Energía que tiene un sistema debido a su posición o composición es energía almacenada;Energía en tránsito;Energía eléctrica;B
+62;¿Qué es la energía cinética?;Energía almacenada;Energía de un sistema debido a su movimiento;Energía térmica;Energía química;B
+63;¿Qué es la energía calorífica?;Energía almacenada en enlaces;Una forma de energía en tránsito que provoca cambios en la temperatura;Energía mecánica;Energía nuclear;B
+64;¿Qué es la temperatura?;La cantidad de calor total;La medida de la cantidad de calor de un sistema;El peso del sistema;La densidad térmica;B
+65;¿Qué es el cero absoluto?;La temperatura del hielo;La temperatura mínima que se podría alcanzar hipotéticamente;La temperatura ambiente;La temperatura de ebullición;B
+66;¿A cuántos Kelvin equivalen 0 grados Celsius?;0 K;100 K;273,15 K;373,15 K;C
+67;¿Cuál es la fórmula para convertir Celsius a Kelvin?;K = °C - 273,15;K = °C × 273,15;K = °C + 273,15;K = °C / 273,15;C
+68;¿Cuál es la fórmula para convertir Celsius a Fahrenheit?;°F = °C × 9/5 + 32;°F = °C × 5/9 + 32;°F = °C + 32;°F = °C × 9 - 32;A
+69;Si una piedra de 344 g tiene un volumen de 25 cm³ cuál es su densidad aproximada?;13,76 g/cm³;1,376 g/cm³;137,6 g/cm³;0,1376 g/cm³;A
+70;Si se tienen 45 g de mercurio con densidad de 13,6 g/cm³ qué volumen ocupa aproximadamente?;3,31 cm³;33,1 cm³;0,331 cm³;331 cm³;A
+71;¿Cuántos litros son 250 mL?;2,5 L;25 L;0,25 L;0,025 L;C
+72;¿A cuántos grados Celsius equivalen aproximadamente 77°F?;25°C;250°C;2,5°C;0,25°C;A
+73;¿A cuántos Kelvin equivalen aproximadamente 10°C?;263 K;283 K;373 K;293 K;B
+74;¿Qué unidades corresponden a la densidad?;g/cm;g/cm²;g/cm³;cm/kg;C
+75;¿Cuántos gramos son 3×10⁻⁴ kilogramos?;0,3 g;3 g;30 g;300 g;A
+76;Si un cubo de aluminio de 1 cm de lado tiene una masa de 2,7 g cuál es su densidad?;0,27 g/cm³;2,7 g/cm³;27 g/cm³;270 g/cm³;B
+77;¿Cuál es la masa de 5 mL de benceno con densidad de 0,87 g/mL?;3,45 g;4,35 g;34,5 g;43,5 g;B
+78;¿Qué es un cuerpo en términos de materia?;Toda la materia del universo;Una porción limitada de materia que tiene forma definida;Solo materia en estado sólido;Materia sin forma;B
+79;¿Cuál es la unidad básica de masa en el sistema internacional?;Gramo;Kilogramo;Libra;Tonelada;B
+80;¿Qué es una sustancia pura?;Una mezcla homogénea;Una clase de materia que puede ser elemento o compuesto;Solo elementos químicos;Solo compuestos químicos;B
+81;¿El análisis dimensional utiliza qué estrategia para resolver problemas?;Solo fórmulas matemáticas;Factores de conversión tomando en cuenta las unidades;Solo operaciones básicas;Estimaciones aproximadas;B
+82;¿Cuántas libras equivalen aproximadamente a 1 kilogramo?;1 lb;2,2 lb;4,4 lb;10 lb;B
+83;¿Qué propiedad NO es una propiedad física?;Punto de ebullición;Densidad;Reactividad con ácidos;Color;C
+84;¿El calor siempre se transfiere en qué dirección?;De menor a mayor temperatura;De mayor a menor temperatura;En ambas direcciones simultáneamente;No se transfiere;B
+85;¿Cuántos kilogramos equivalen a 1 unidad técnica de masa (utm)?;1 kg;9,8 kg;98 kg;0,98 kg;B
+86;¿Cuál es la principal diferencia entre un proceso físico y un proceso químico en términos de estructura de la materia?;Los procesos físicos alteran la estructura interna;Los procesos químicos no forman nuevas sustancias;Los procesos físicos no alteran la estructura interna;Ambos alteran la estructura molecular;C
+87;¿Qué característica energética diferencia principalmente a los procesos químicos de los físicos?;Los químicos liberan pequeñas cantidades de energía;Los físicos liberan cantidades considerables de energía;Los químicos involucran cantidades considerables de energía;Ambos liberan la misma cantidad de energía;C
+88;La fusión de la mantequilla es un ejemplo de proceso físico porque:;Se forman nuevas sustancias;Solo cambia el estado de agregación sin alterar su composición;Se produce un reordenamiento atómico;Es un proceso irreversible;B
+89;¿Por qué la fermentación de la leche se considera un proceso químico?;Solo cambia su aspecto físico;Se altera la composición interna por reordenamiento molecular;Es un cambio reversible;No se forman nuevas sustancias;B
+90;En una mezcla homogénea, ¿cómo se denomina al componente que se encuentra en mayor cantidad?;Soluto;Disolvente;Reactivo;Producto;B
+91;¿Qué característica define a los líquidos inmiscibles?;Se mezclan completamente formando una fase;No pueden mezclarse entre sí formando mezclas heterogéneas;Siempre forman mezclas homogéneas;Se separan por destilación únicamente;B
+92;¿Cuál es el fundamento del método de decantación para separar mezclas?;La diferencia de tamaños de partículas;La diferencia de puntos de ebullición;La diferencia de densidades;La presencia de propiedades magnéticas;C
+93;¿Qué método de separación utilizarías para separar arena de diferentes tamaños?;Imantación;Filtración;Tamización;Decantación;C
+94;El método de imantación se basa en:;La diferencia de densidades;La atracción de compuestos ferrosos por un campo magnético;La diferencia de puntos de ebullición;El tamaño de las partículas;B
+95;¿Cuál es el principio físico que permite la separación de mezclas por destilación?;Diferencia de densidades;Diferencia de tamaños;Diferencia de puntos de ebullición;Diferencia de propiedades magnéticas;C
+96;Una aleación como el bronce es un ejemplo de mezcla:;Heterogénea líquido-líquido;Homogénea sólido-sólido;Heterogénea sólido-líquido;Homogénea gas-líquido;B
+97;¿Qué caracteriza a las proporciones de las sustancias en una combinación química?;Son variables;Son fijas y definidas;Dependen de la temperatura;No siguen ninguna ley;B
+98;Las reacciones endotérmicas se caracterizan por:;Liberar calor al ambiente;Absorber calor del ambiente;No involucrar cambios de energía;Ser siempre reversibles;B
+99;Cuando el hierro reacciona con el oxígeno del aire formando óxidos, este proceso es:;Físico y reversible;Químico e irreversible;Físico e irreversible;Químico y reversible;B
+100;¿Qué diferencia fundamental existe entre una mezcla y una combinación?;En la mezcla ocurren reacciones químicas;En la combinación se forman nuevas sustancias con propiedades diferentes;En la mezcla las proporciones son fijas;La combinación es un proceso físico;B
+101;El aire libre de partículas suspendidas es un ejemplo de mezcla:;Heterogénea sólido-gas;Homogénea gas-gas;Heterogénea líquido-gas;Homogénea líquido-líquido;B
+102;¿Por qué la digestión de alimentos es considerada un proceso químico?;Solo hay cambios físicos en el alimento;Se produce un reordenamiento molecular formando nuevas sustancias;Es completamente reversible;No hay cambios en la estructura de la materia;B
+103;En el proceso de filtración, ¿qué característica permite la separación?;La densidad de los componentes;El punto de ebullición;La porosidad del medio filtrante;Las propiedades magnéticas;C
+104;Una emulsión como agua y aceite es un ejemplo de:;Mezcla homogénea;Combinación química;Mezcla heterogénea;Disolución;C
+105;¿Qué método se utiliza para separar una mezcla de limaduras de hierro y azufre en polvo?;Destilación;Filtración;Imantación;Decantación;C
+106;La saponificación de las grasas es un proceso:;Físico reversible;Químico irreversible;Físico irreversible;De separación de mezclas;B
+107;¿Cuál es la característica principal de las mezclas heterogéneas observables?;Presentan una sola fase;Presentan más de una fase visible;Solo contienen líquidos;Son químicamente puras;B
+108;El acero es un ejemplo de mezcla homogénea tipo:;Gas-gas;Líquido-líquido;Sólido-sólido;Líquido-sólido;C
+109;¿Qué sucede con las propiedades químicas de los componentes en una mezcla?;Se pierden completamente;Se conservan;Se modifican parcialmente;Se duplican;B
+110;La corrosión de un metal es un proceso químico porque:;Solo afecta la superficie del metal;Se altera la estructura interna formando nuevas sustancias;Es fácilmente reversible;No involucra cambios energéticos;B
+111;¿Qué método de separación es más apropiado para purificar agua contaminada con partículas sólidas?;Imantación;Destilación;Filtración;Tamización;C
+112;Las suspensiones como el agua turbia son ejemplos de:;Mezclas homogéneas;Disoluciones;Mezclas heterogéneas;Combinaciones químicas;C
+113;¿Por qué la dilatación de los sólidos es un proceso físico?;Forma nuevas sustancias;Solo cambia el volumen sin alterar la composición;Es irreversible;Requiere reacción química;B
+114;En el refinamiento del petróleo, el fraccionamiento se basa en:;Diferencias de densidad;Diferencias de puntos de ebullición;Diferencias de tamaño molecular;Propiedades magnéticas;B
+115;¿Qué tipo de mezcla forma el agua salada?;Heterogénea;Homogénea líquido-sólido;Suspensión;Emulsión;B
+116;La reversibilidad es una característica típica de:;Procesos químicos;Procesos físicos;Combinaciones;Reacciones de combustión;B
+117;¿Cuál es la diferencia entre reactantes y productos en una reacción química?;Los reactantes se forman al final;Los productos son las sustancias iniciales;Los reactantes son las sustancias de origen;No hay diferencia entre ambos;C
+118;El agua con alcohol es un ejemplo de mezcla homogénea tipo:;Sólido-líquido;Líquido-líquido;Gas-líquido;Sólido-sólido;B
+119;¿Por qué la fotosíntesis es un proceso químico?;Solo hay cambios físicos en las plantas;Se forman nuevas sustancias mediante reordenamiento molecular;Es completamente reversible;No requiere energía;B
+120;En una disolución, el soluto es:;La sustancia en mayor cantidad;La sustancia en menor cantidad;El medio de dispersión;El producto final;B
+121;¿Qué característica hace que una mezcla de arena y cemento sea heterogénea?;Sus componentes están unidos químicamente;Se pueden distinguir sus fases a simple vista;Tiene proporciones fijas;Es químicamente pura;B
+122;El tratamiento de aguas residuales mediante decantación aprovecha:;La diferencia de solubilidad;La diferencia de densidades;El punto de ebullición;Las propiedades magnéticas;B
+123;¿Qué tipo de proceso es la putrefacción de las carnes?;Proceso físico;Proceso químico irreversible;Proceso de mezcla;Proceso de separación;B
+124;Las amalgamas son mezclas homogéneas formadas por:;Oxígeno con no metales;Mercurio con metales;Hidrógeno con oxígeno;Agua con sales;B
+125;¿Por qué el retorcimiento de un metal es un proceso físico?;Se forman nuevas sustancias;Solo cambia la forma sin alterar la composición;Es irreversible químicamente;Produce una reacción química;B
+126;Un sistema hielo-agua-vapor representa:;Una mezcla heterogénea;Una sustancia simple en diferentes estados;Una mezcla homogénea;Un compuesto químico;B
+127;¿Cuál es la principal diferencia entre una disolución y una suspensión?;La disolución tiene una fase y la suspensión tiene partículas visibles;Ambas son idénticas;La suspensión siempre es homogénea;La disolución es heterogénea;A
+128;La combustión de la gasolina es un proceso químico porque:;Solo cambia su estado físico;Se produce oxidación formando nuevas sustancias;Es reversible;No libera energía;B
+129;¿Qué método separarías dos líquidos miscibles con diferentes puntos de ebullición?;Filtración;Decantación;Destilación;Tamización;C
+130;La dispersión de un pigmento en una pintura es un proceso:;Químico irreversible;Físico;De combinación;Nuclear;B
+131;¿Por qué las reacciones exotérmicas son importantes en procesos químicos?;Absorben energía del ambiente;Desprenden calor durante la reacción;No involucran cambios de energía;Son siempre reversibles;B
+132;El colado de jugos es un ejemplo práctico de:;Destilación;Imantación;Filtración;Decantación;C
+133;¿Qué caracteriza a los compuestos químicos en comparación con las mezclas?;Proporciones variables de componentes;Unión íntima de elementos en proporciones fijas y definidas;Separación por métodos físicos;Conservan propiedades de sus componentes;B
+134;La molienda de minerales es un proceso físico porque:;Forma nuevas sustancias minerales;Solo reduce el tamaño de partículas sin cambiar su composición;Es un proceso químico;Altera la estructura molecular;B
+135;¿Cuál es la característica que distingue a una reacción química de un cambio físico?;El cambio de color únicamente;La formación de nuevas sustancias con propiedades diferentes;El cambio de temperatura solamente;La variación de volumen;B
+136;¿Cuál es la principal diferencia entre un átomo y una molécula?;El átomo tiene carga y la molécula no;El átomo es la unidad fundamental y la molécula conserva propiedades de la materia;La molécula no puede descomponerse;El átomo siempre está cargado;B
+137;Los iones poliatómicos se caracterizan por:;Estar formados por un solo átomo con carga;Ser grupos de átomos con carga positiva o negativa;No tener carga eléctrica;Ser siempre cationes;B
+138;¿Qué partículas subatómicas confieren carga positiva al núcleo atómico?;Neutrones;Electrones;Protones;Quarks;C
+139;En un átomo neutro, ¿qué relación existe entre protones y electrones?;Los protones son mayores que los electrones;Los electrones son mayores que los protones;Son iguales en número;No existe relación;C
+140;¿Qué son los orbitales atómicos según el modelo mecánico cuántico?;Trayectorias definidas de los electrones;Regiones espaciales con mayor probabilidad de encontrar electrones;Partículas dentro del núcleo;Niveles de energía fijos;B
+141;El número másico de un átomo se calcula mediante:;La suma de protones y electrones;La diferencia entre protones y neutrones;La suma de protones y neutrones;El producto de protones y neutrones;C
+142;¿Qué son los isótopos de un elemento?;Átomos con igual número másico pero diferente número atómico;Átomos con igual número atómico pero diferente número másico;Átomos con diferente número de protones;Moléculas con la misma fórmula;B
+143;Si el oxígeno tiene tres isótopos naturales con 8, 9 y 10 neutrones respectivamente, ¿qué tienen en común?;El número de neutrones;El número másico;El número atómico;La masa atómica;C
+144;El número cuántico principal (n) define:;La forma del orbital;El nivel de energía y tamaño del orbital;La orientación espacial;El espín del electrón;B
+145;¿Cuántos tipos de subniveles de energía existen según el número cuántico secundario?;Dos: s y p;Tres: s, p y d;Cuatro: s, p, d y f;Cinco: s, p, d, f y g;C
+146;El número cuántico magnético (m) describe:;El tamaño del orbital;La forma del orbital;La orientación espacial del orbital;El giro del electrón;C
+147;¿Cuántos electrones como máximo puede albergar un orbital atómico?;1 electrón;2 electrones;4 electrones;8 electrones;B
+148;El subnivel p puede contener como máximo:;2 electrones;4 electrones;6 electrones;10 electrones;C
+149;¿Cuántos orbitales existen en el subnivel d?;1 orbital;3 orbitales;5 orbitales;7 orbitales;C
+150;El principio de exclusión de Pauli establece que:;Dos electrones pueden tener los 4 números cuánticos iguales;No pueden existir dos electrones con los 4 números cuánticos iguales;Todos los electrones tienen el mismo espín;Los orbitales pueden tener 4 electrones;B
+151;Si un átomo de silicio tiene número atómico 14 y número másico 28, ¿cuántos neutrones posee?;14 neutrones;28 neutrones;42 neutrones;7 neutrones;A
+152;La configuración electrónica del neón (Z=10) termina en:;2p⁴;2p⁵;2p⁶;3s²;C
+153;¿Qué indica la notación [Ne] en una configuración electrónica?;El elemento es neón;Los electrones internos equivalentes al neón;El último nivel de energía;La masa atómica del neón;B
+154;En un catión monoatómico con carga +1, ¿qué relación existe entre protones y electrones?;Los protones son menores que los electrones;Los protones son iguales a los electrones;Los protones son mayores que los electrones;No existe relación;C
+155;Cuando un átomo gana electrones para formar un anión, ¿qué sucede?;Los protones aumentan;Los electrones disminuyen;Los electrones aumentan;Los neutrones cambian;C
+156;La masa atómica relativa del oxígeno (15.999 u.m.a.) se obtiene a partir de:;Un solo isótopo;El promedio ponderado de todos sus isótopos naturales;La suma de protones y neutrones;El isótopo más abundante únicamente;B
+157;¿Cuál es el valor máximo de electrones que puede contener el nivel de energía n=3?;8 electrones;10 electrones;18 electrones;32 electrones;C
+158;El diagrama de Moeller se utiliza para:;Calcular la masa atómica;Determinar los isótopos;Establecer el orden de llenado de orbitales;Identificar partículas subatómicas;C
+159;¿Cuántos electrones puede albergar el subnivel f?;6 electrones;10 electrones;14 electrones;18 electrones;C
+160;Dos átomos son isoelectrónicos cuando:;Tienen el mismo número de protones;Tienen el mismo número de neutrones;Tienen la misma configuración electrónica;Tienen el mismo número másico;C
+161;Según la ley periódica, los elementos están ordenados por:;Número másico creciente;Masa atómica creciente;Número atómico creciente;Número de neutrones;C
+162;¿Cuántos periodos tiene la tabla periódica actual?;5 periodos;6 periodos;7 periodos;8 periodos;C
+163;¿Cuántos grupos o familias tiene la tabla periódica moderna?;8 grupos;16 grupos;18 grupos;20 grupos;C
+164;El número de periodo indica:;El número de protones;El número de electrones totales;El último nivel de energía ocupado;El número de neutrones;C
+165;Los elementos del grupo IA se denominan:;Metales alcalinotérreos;Metales alcalinos;Halógenos;Gases nobles;B
+166;¿Cuántos electrones tienen los metales alcalinos en su último nivel de energía?;1 electrón;2 electrones;7 electrones;8 electrones;A
+167;Los halógenos pertenecen al grupo:;IA;IIA;VIIA;VIIIA;C
+168;¿Cuántos electrones tienen los halógenos en su último nivel de energía?;5 electrones;6 electrones;7 electrones;8 electrones;C
+169;Los gases nobles se caracterizan por tener en su último nivel de energía:;2 electrones siempre;6 electrones;8 electrones excepto el helio;10 electrones;C
+170;¿Qué elementos se encuentran en estado líquido a temperatura ambiente?;Mercurio y bromo;Mercurio y cloro;Bromo y yodo;Mercurio y oxígeno;A
+171;Los metaloides o semimetales se ubican en la tabla periódica:;Solo en el lado izquierdo;Solo en el lado derecho;Entre los metales y no metales;Solo en el centro;C
+172;Una propiedad característica de los metales es:;Ser electronegativos;Ser malos conductores;Ceder fácilmente electrones;Ser quebradizos;C
+173;Los elementos de transición se caracterizan por:;Llenar el subnivel s;Llenar el subnivel p;Llenar el subnivel d;Llenar solo el subnivel f;C
+174;¿A qué periodo pertenecen los lantánidos?;Cuarto periodo;Quinto periodo;Sexto periodo;Séptimo periodo;C
+175;¿A qué periodo pertenecen los actínidos?;Quinto periodo;Sexto periodo;Séptimo periodo;Octavo periodo;C
+176;Si un elemento tiene configuración electrónica [Ar]4s², ¿a qué grupo pertenece?;IA;IIA;IIIA;IVA;B
+177;Un elemento con configuración electrónica que termina en 3p⁵ pertenece al:;Grupo VA;Grupo VIA;Grupo VIIA;Grupo VIIIA;C
+178;El carácter metálico en un periodo:;Aumenta de izquierda a derecha;Disminuye de izquierda a derecha;Aumenta de derecha a izquierda;Permanece constante;C
+179;El tamaño atómico en un grupo:;Disminuye de arriba hacia abajo;Aumenta de arriba hacia abajo;Permanece constante;Aumenta de abajo hacia arriba;B
+180;¿Cuál de los siguientes es un metaloide?;Hierro;Oxígeno;Silicio;Calcio;C
+181;Los calcógenos o anfígenos pertenecen al grupo:;IVA;VA;VIA;VIIA;C
+182;¿Cuántos electrones tienen los carbonoides en su último nivel de energía?;2 electrones;4 electrones;6 electrones;8 electrones;B
+183;Un elemento del grupo IB tiene en su último nivel de energía:;1 electrón;2 electrones;10 electrones;11 electrones;A
+184;La configuración electrónica de un catión Fe³⁺ (Z=26) termina en:;3d⁵;3d⁶;4s²3d⁶;4s²3d⁴;A
+185;Un elemento con configuración [Xe]4f⁶6s² pertenece al bloque:;Bloque s;Bloque p;Bloque d;Bloque f;D
+186;¿Cuál es la proporción de átomos de hidrógeno y oxígeno en una molécula de agua?;01:01;02:01;01:02;03:01;B
+187;¿Qué método NO permite separar los elementos de un compuesto químico?;Electrólisis;Filtración;Descomposición térmica;Reacción química;B
+188;¿Cuál es la atomicidad total del ácido sulfúrico (H₂SO₄)?;5 átomos;6 átomos;7 átomos;8 átomos;C
+189;¿Qué indica un subíndice en una fórmula química?;El número de moléculas;El número de átomos de ese elemento;El peso molecular;La carga eléctrica;B
+190;¿Cuál es la fórmula empírica del benceno (C₆H₆)?;C₃H₃;CH;C₂H₂;C₆H₆;B
+191;¿Qué tipo de fórmula indica cómo se distribuyen los átomos en una molécula?;Fórmula empírica;Fórmula molecular;Fórmula estructural;Fórmula iónica;C
+192;¿Cuántos grupos de radical oxidrilo (OH) contiene el hidróxido férrico Fe(OH)₃?;1 grupo;2 grupos;3 grupos;4 grupos;C
+193;¿Cuál es la masa molar del H₂SO₄ considerando H=1, S=32, O=16?;90 g/mol;96 g/mol;98 g/mol;100 g/mol;C
+194;¿Qué caracteriza a un compuesto ternario?;Tiene tres átomos;Tiene tres enlaces;Está formado por tres elementos diferentes;Tiene tres moléculas;C
+195;¿Cuál es el número de oxidación del hidrógeno en el hidruro de calcio (CaH₂)?;1;-1;0;2;B
+196;¿Cuál es el número de oxidación del oxígeno en el peróxido de hidrógeno (H₂O₂)?;-2;-1;0;1;B
+197;¿Qué función química se identifica por el grupo funcional H⁺ o H₃O⁺?;Óxidos;Ácidos;Hidróxidos;Sales;B
+198;¿Cuál es el número de oxidación del oxígeno en condiciones normales cuando está combinado?;-1;-2;2;0;B
+199;En el nitrato de calcio Ca(NO₃)₂, ¿cuántos grupos nitrato contiene?;1 grupo;2 grupos;3 grupos;4 grupos;B
+200;¿Cuál es el número de oxidación del azufre en el trióxido de azufre (SO₃)?;2;4;6;-2;C
+201;¿Qué compuesto es un ejemplo de función química binaria?;H₂SO₄;Fe(OH)₃;NaCl;NaHCO₃;C
+202;¿Cuál es la suma algebraica de números de oxidación en un compuesto eléctricamente neutro?;1;-1;0;Variable;C
+203;¿Cuántos átomos de hidrógeno contiene el ácido fosfórico (H₃PO₄)?;2 átomos;3 átomos;4 átomos;5 átomos;B
+204;¿Qué tipo de compuesto es el bicarbonato de sodio según el número de elementos?;Binario;Ternario;Cuaternario;Quinario;C
+205;¿Cuál es el número de oxidación del cloro en el perclorato de potasio (KClO₄)?;1;3;5;7;D
+206;¿Qué grupo funcional caracteriza a los hidróxidos?;COOH;OH⁻;H⁺;SO₄²⁻;B
+207;¿Cuál es el número de oxidación del carbono en el ácido carbónico (H₂CO₃)?;2;4;-2;3;B
+208;¿Cómo se obtienen los ácidos oxácidos?;Óxido básico + agua;No metal + oxígeno;Óxido ácido + agua;Metal + oxígeno;C
+209;¿Cuál es el número de oxidación del cobre en el sulfuro cúprico (CuS)?;1;2;0;4;B
+210;¿Qué indica el coeficiente en una fórmula química?;El número de átomos de un elemento;Cuántas veces se repite la fórmula completa;El número de oxidación;La masa molecular;B
+211;¿Cuál es el número de oxidación del cromo en el sulfato crómico Cr₂(SO₄)₃?;2;3;6;4;B
+212;¿Cuántos moles de átomos totales hay en 1 mol de H₂SO₄?;4 moles;5 moles;6 moles;7 moles;D
+213;¿Qué información proporciona la interpretación cualitativa de una fórmula química?;La masa molecular;Los elementos que constituyen el compuesto;El número de Avogadro;La densidad;B
+214;¿Cuál es el número de oxidación de los metales alcalinos en sus compuestos?;1;2;3;0;A
+215;¿Cuál es el número de oxidación de los metales alcalinos térreos en sus compuestos?;1;2;3;4;B
+216;¿Qué representa la fórmula molecular de un compuesto?;La relación más simple entre átomos;El número real de átomos de cada elemento;La configuración electrónica;La masa atómica;B
+217;¿Cuál es el número de oxidación del sodio en el ion Na⁺?;0;1;2;-1;B
+218;¿Cuántos átomos de oxígeno hay en 4 at-g de oxígeno en el H₂SO₄?;16 g;32 g;64 g;98 g;C
+219;¿Qué función tienen los paréntesis en una fórmula química?;Indicar el peso molecular;Agrupar átomos que se repiten;Señalar isótopos;Mostrar la electronegatividad;B
+220;¿Cuál es el número de oxidación del flúor en sus compuestos?;1;0;-1;-2;C
+221;En el ion sulfato (SO₄²⁻), ¿cuál es la suma de números de oxidación?;0;-1;-2;2;C
+222;¿Cuál es el número de oxidación del ion calcio (Ca²⁺)?;0;1;2;3;C
+223;¿Qué caracteriza a los hidruros no metálicos respecto al número de oxidación del no metal?;Es positivo;Es neutro;Es negativo;Es cero;C
+224;¿Cuántos elementos diferentes forman el tiosulfato de sodio (Na₂S₂O₃)?;2 elementos;3 elementos;4 elementos;5 elementos;B
+225;¿Cuál es el número de oxidación del hidrógeno en condiciones normales cuando está combinado?;-1;0;1;2;C
+226;¿Qué tipo de compuesto resulta de la combinación de un óxido básico con agua?;Ácido;Sal;Hidróxido;Peróxido;C
+227;En el ion amonio (NH₄⁺), ¿cuál es la suma de números de oxidación?;0;1;-1;2;B
+228;¿Cuántos átomos de azufre hay en 1 at-g de azufre en el H₂SO₄?;1 g;16 g;32 g;64 g;C
+229;¿Qué representa el número de oxidación de un átomo?;Su masa atómica;Su carga eléctrica real o aparente;Su configuración electrónica;Su radio atómico;B
+230;¿Cuál es el número de oxidación del aluminio sin combinar?;1;2;3;0;D
+231;¿Qué tipo de compuesto es el permanganato de potasio (KMnO₄) según número de elementos?;Binario;Ternario;Cuaternario;Quinario;B
+232;¿Cuál es el número de oxidación del ion cloruro (Cl⁻)?;0;1;-1;-2;C
+233;¿Qué indica la atomicidad de una molécula?;Su masa molecular;El número total de átomos;Su densidad;Su punto de fusión;B
+234;¿Cuál es el número de oxidación del ion sulfuro (S²⁻)?;2;-1;-2;0;C
+235;¿Qué proporciona la interpretación cuantitativa de una fórmula química?;Los tipos de enlaces;La cantidad de átomos de cada elemento;El color del compuesto;La temperatura de fusión;B
+236;¿Cuál es el número de oxidación del hidrógeno en los hidruros metálicos?;1;-1;0;2;B
+237;¿Qué tipo de enlace caracteriza a los hidruros metálicos?;Covalente;Iónico;Metálico;Van der Waals;B
+238;¿Con qué grupos de metales se forman generalmente los hidruros metálicos?;Metales de transición;Alcalinos y alcalino-térreos;Lantánidos;Metales nobles;B
+239;¿Cuál es el símbolo que se escribe primero al formular un hidruro metálico?;El hidrógeno;El no metal;El metal;Depende del caso;C
+240;¿Qué terminación se usa en nomenclatura clásica para el menor número de oxidación de un metal con dos estados?;-ico;-oso;-ito;-ato;B
+241;¿Cómo se denomina el compuesto CrH₃ en nomenclatura clásica?;Hidruro cromoso;Hidruro crómico;Hidruro de cromo;Cromuro de hidrógeno;B
+242;¿Qué prefijo se usa en nomenclatura sistemática para indicar tres átomos de hidrógeno?;Mono;Di;Tri;Tetra;C
+243;¿Cuál es el nombre sistemático del AlH₃?;Monohidruro de aluminio;Dihidruro de aluminio;Trihidruro de aluminio;Tetrahidruro de aluminio;C
+244;¿Qué símbolo se escribe primero al formular un hidruro no metálico?;El no metal;El hidrógeno;El oxígeno;Cualquiera de los dos;B
+245;¿Cuál es el número de oxidación del hidrógeno en los hidruros no metálicos?;-1;1;0;-2;B
+246;¿Qué propiedad adquieren muchos hidruros no metálicos en solución acuosa?;Propiedades básicas;Propiedades ácidas;Propiedades neutras;Propiedades oxidantes;B
+247;¿Cómo se denominan los hidruros no metálicos cuando están en solución acuosa?;Ácidos oxácidos;Ácidos hidrácidos;Hidróxidos;Sales hidrácidas;B
+248;¿Qué terminación se usa para nombrar los ácidos hidrácidos?;-ico;-oso;-hídrico;-ato;C
+249;¿Cuál es el nombre tradicional del HCl en solución acuosa?;Cloruro de hidrógeno;Ácido clorhídrico;Hipoclorito de hidrógeno;Clorato de hidrógeno;B
+250;¿Cuál es el nombre del H₂S según la nomenclatura tradicional?;Ácido sulfúrico;Ácido sulfuroso;Ácido sulfhídrico;Sulfato de hidrógeno;C
+251;¿Qué nombre recibe el HF en nomenclatura IUPAC?;Ácido fluorhídrico;Fluorito de hidrógeno;Fluoruro de hidrógeno;Fluorato de hidrógeno;C
+252;¿Cuál es la fórmula del hidruro de bario?;BaH;BaH₂;Ba₂H;BaH₃;B
+253;¿Qué tipo de enlace presentan los hidruros especiales como el NH₃?;Iónico;Covalente polar;Covalente poco polar;Metálico;C
+254;¿Cuál es el nombre tradicional del NH₃?;Nitruro de hidrógeno;Nitrato de hidrógeno;Amoniaco;Trihidruro de nitrógeno;C
+255;¿Qué nombre tradicional tiene el SiH₄?;Silicato;Silano;Silicio;Silicuro;B
+256;¿Cuál es el nombre tradicional del CH₄?;Carburo;Carbono;Metano;Carbonato;C
+257;¿Qué número de oxidación tiene el hidrógeno en los hidruros especiales?;-1;1;0;2;B
+258;¿Cuál es el nombre sistemático del BH₃?;Monohidruro de boro;Dihidruro de boro;Trihidruro de boro;Tetrahidruro de boro;C
+259;¿Qué nombre tiene el PH₃ en nomenclatura tradicional?;Fosforano;Fosfina;Fosfato;Fosfuro;B
+260;¿Cuál es la fórmula del diborano?;BH₃;B₂H₃;BH₆;B₂H₆;D
+261;¿Qué nombre tradicional recibe el AsH₃?;Arsenito;Arsina;Arsenato;Arsenuro;B
+262;¿En la formulación de hidruros metálicos, qué se hace con los números de oxidación?;Se suman;Se multiplican;Se intercambian;Se dividen;C
+263;¿Cuál debe ser la suma de números de oxidación en un hidruro metálico?;1;-1;0;2;C
+264;¿Qué indica el número romano entre paréntesis en la nomenclatura Stock?;La masa atómica;El número de oxidación;El número de átomos;El grupo periódico;B
+265;¿Cuál es el nombre Stock del LiH?;Hidruro de litio (I);Hidruro de litio (II);Litio hidruro (I);Monolitio hidruro;A
+266;¿Qué elemento no metálico forma el compuesto llamado estibina?;Arsénico;Antimonio;Fósforo;Nitrógeno;B
+267;¿Cuál es la fórmula del ácido yodhídrico?;HI;HIO;HIO₃;H₂I;A
+268;¿Qué tipo de compuesto es el H₂Se según la nomenclatura tradicional?;Ácido selenhídrico;Selenito de hidrógeno;Selenato de hidrógeno;Hidruro de selenio;A
+269;¿Cuál es el número de oxidación del azufre en el H₂S?;2;-2;1;-1;B
+270;¿Qué reacción produce el hidruro de sodio (NaH)?;Na + H₂;2Na + H₂;Na₂ + H;Na + 2H₂;B
+271;¿Cuál es la fórmula del bromuro de hidrógeno?;HBr;HBrO;Br₂H;H₂Br;A
+272;¿Qué nombre sistemático tiene el compuesto SbH₃?;Monohidruro de antimonio;Dihidruro de antimonio;Trihidruro de antimonio;Tetrahidruro de antimonio;C
+273;¿Cuál es la fórmula del hidruro cúprico?;CuH;CuH₂;Cu₂H;CuH₃;B
+274;¿Qué nombre tiene el Si₂H₆ en nomenclatura tradicional?;Silano;Disilano;Bisilano;Trisilano;B
+275;¿Cuál es el número de oxidación del cloro en el HCl?;1;-1;0;-2;B
+276;¿Qué tipo de compuestos son los hidruros según el número de elementos?;Ternarios;Binarios;Cuaternarios;Monarios;B
+277;¿Cuál es la fórmula del hidruro de calcio?;CaH;Ca₂H;CaH₂;CaH₃;C
+278;¿Qué prefijo se usa en nomenclatura sistemática para dos átomos?;Mono;Di;Tri;Tetra;B
+279;¿Cuál es el nombre tradicional del H₂Te?;Ácido telúrico;Ácido teluroso;Ácido telurhídrico;Telurito de hidrógeno;C
+280;¿Qué elemento forma el hidruro llamado borano?;Berilio;Bario;Boro;Bromo;C
+281;¿Cuál es la fórmula del hidruro de potasio?;K₂H;KH;KH₂;K₃H;B
+282;¿Qué número de oxidación tiene el nitrógeno en el NH₃?;3;-3;1;-1;B
+283;¿Cuál es la fórmula del hidruro de estroncio?;SrH;Sr₂H;SrH₂;SrH₃;C
+284;¿Qué nomenclatura usa números romanos entre paréntesis para indicar el estado de oxidación?;Clásica;Stock;Sistemática;IUPAC;B
+285;¿Cuál es la fórmula del hidruro de berilio?;Be₂H;BeH;BeH₂;BeH₃;C
+286;¿Cuál es el número de oxidación del oxígeno en los óxidos metálicos?;-1;-2;2;0;B
+287;¿Qué porcentaje en volumen de la atmósfera constituye el oxígeno?;21%;50%;78%;16%;A
+288;¿Qué tipo de compuestos forman muchos óxidos metálicos al reaccionar con agua?;Ácidos;Sales;Bases o hidróxidos;Peróxidos;C
+289;¿Cuál es la reacción que produce óxido de magnesio?;Mg + O₂ → MgO;2Mg + O₂ → 2MgO;Mg + 2O₂ → MgO₂;Mg₂ + O → Mg₂O;B
+290;¿Qué terminación se usa en nomenclatura tradicional para un metal con número de oxidación +2?;-ico;-oso;-ito;-ato;B
+291;¿Cómo se nombra el Na₂O en nomenclatura tradicional?;Óxido sódico;Óxido de sodio;Anhídrido de sodio;Peróxido de sodio;B
+292;¿Cuál es el nombre del NiO en nomenclatura tradicional?;Óxido niquélico;Óxido de níquel;Óxido niqueloso;Dióxido de níquel;C
+293;¿Qué prefijo se usa en nomenclatura tradicional para el número de oxidación +7?;hipo-oso;per-ico;oso;ico;B
+294;¿Cuál es el nombre Stock del Ni₂O₃?;Óxido de níquel (II);Óxido de níquel (III);Óxido niquélico;Trióxido de níquel;B
+295;¿Qué prefijo indica 5 átomos en la nomenclatura IUPAC?;Tetra;Penta;Hexa;Tri;B
+296;¿Cuál es el nombre sistemático del SnO₂?;Monóxido de estaño;Dióxido de estaño;Trióxido de estaño;Óxido estánico;B
+297;¿Qué fórmula general tienen los óxidos salinos o mixtos?;M₂O₃;MO₂;M₃O₄;M₄O₃;C
+298;¿Qué metales forman óxidos salinos?;Alcalinos;Fe, Ni, Co, Pb, Cr y Mn;Metales nobles;Alcalino-térreos;B
+299;¿Cómo se forma un óxido salino?;Sumando dos óxidos del mismo metal con diferentes números de oxidación;Restando dos óxidos;Multiplicando óxidos;Dividiendo óxidos;A
+300;¿Cuál es un nombre tradicional del Fe₃O₄?;Óxido ferroso;Óxido férrico;Óxido ferroso-férrico;Peróxido de hierro;C
+301;¿Cuál es el nombre Stock del Fe₃O₄?;Óxido de hierro (II);Óxido de hierro (III);Óxido de hierro (II) y (III);Tetraóxido de hierro;C
+302;¿Cuál es el nombre sistemático del Fe₃O₄?;Trióxido de hierro;Tetraóxido de trihierro;Óxido de hierro;Trióxido de tetrahierro;B
+303;¿Cuál es el número de oxidación del oxígeno en los peróxidos?;-2;-1;1;0;B
+304;¿Qué ion caracteriza a los peróxidos?;O²⁻;O₂²⁻;O⁺;O₂⁺;B
+305;¿Qué metales forman generalmente peróxidos?;Metales de transición;Alcalinos y alcalino-térreos;Metales nobles;Lantánidos;B
+306;¿Cuál es la fórmula del peróxido de litio?;LiO;Li₂O;LiO₂;Li₂O₂;D
+307;¿Cómo se nombra el Cu₂O₂ en nomenclatura tradicional?;Peróxido cúprico;Peróxido cuproso;Óxido cuproso;Superóxido cuproso;B
+308;¿Cuál es el nombre Stock del CuO₂?;Peróxido de cobre (I);Peróxido de cobre (II);Óxido de cobre (II);Dióxido de cobre;B
+309;¿Qué ion caracteriza a los superóxidos?;O²⁻;O₂²⁻;O₂⁻;O⁻;C
+310;¿Cuál es el estado de oxidación aparente del oxígeno en los superóxidos?;-1;-2;-0,5;0,5;C
+311;¿Qué metales forman superóxidos?;Metales de transición;Alcalino-térreos;Metales alcalinos;Metales nobles;C
+312;¿Cuál es otro nombre para los superóxidos?;Peróxidos;Hiperóxidos;Óxidos mixtos;Óxidos salinos;B
+313;¿Cuál es la fórmula del superóxido de litio?;Li₂O;LiO;LiO₂;Li₂O₂;C
+314;¿Cómo se nombra el RbO₂ en nomenclatura tradicional?;Óxido de rubidio;Peróxido de rubidio;Superóxido de rubidio;Trióxido de rubidio;C
+315;¿Qué carácter tienen muchos óxidos no metálicos?;Básico;Ácido;Neutro;Anfótero;B
+316;¿Cómo se denominan también los óxidos no metálicos?;Óxidos básicos;Anhídridos u óxidos ácidos;Peróxidos;Hidróxidos;B
+317;¿Qué forman los óxidos no metálicos al reaccionar con agua?;Bases;Sales;Ácidos oxácidos;Hidruros;C
+318;¿Cuál es el nombre tradicional del B₂O₃?;Anhídrido boroso;Anhídrido bórico;Óxido de boro;Trióxido de boro;B
+319;¿Qué terminación se usa para el número de oxidación +1 en óxidos no metálicos?;oso;ico;hipo-oso;per-ico;C
+320;¿Cuál es el nombre tradicional del Cl₂O₇?;Anhídrido clórico;Anhídrido cloroso;Anhídrido perclórico;Anhídrido hipocloroso;C
+321;¿Cómo se nombra el SO₃ en nomenclatura tradicional?;Anhídrido sulfuroso;Anhídrido sulfúrico;Trióxido de azufre;Óxido de azufre;B
+322;¿Cuál es el nombre Stock del N₂O₅?;Óxido de nitrógeno (III);Óxido de nitrógeno (V);Anhídrido nítrico;Pentóxido de nitrógeno;B
+323;¿Cuál es el nombre sistemático del SO₂?;Monóxido de azufre;Dióxido de azufre;Trióxido de azufre;Óxido sulfuroso;B
+324;¿Cuál es el nombre sistemático del Cl₂O₅?;Trióxido de cloro;Pentaóxido de dicloro;Dióxido de cloro;Heptaóxido de cloro;B
+325;¿Cuál es el nombre tradicional del CO?;Anhídrido carbónico;Anhídrido carbonoso;Monóxido de carbono;Óxido de carbono;C
+326;¿Cuál es el nombre tradicional del N₂O₃?;Anhídrido nítrico;Anhídrido nitroso;Trióxido de nitrógeno;Óxido de nitrógeno;B
+327;¿Cuál es el nombre tradicional del As₂O₃?;Anhídrido arsénico;Anhídrido arsenioso;Trióxido de arsénico;Óxido arsenioso;B
+328;¿Qué número de oxidación tiene el cloro en el Cl₂O?;1;3;5;7;A
+329;¿Qué número de oxidación tiene el azufre en el SO₃?;2;4;6;-2;C
+330;¿Cuál es el nombre tradicional del Mn₂O₇?;Anhídrido manganoso;Anhídrido mangánico;Anhídrido permangánico;Óxido de manganeso;C
+331;¿Qué símbolo se escribe primero al formular un óxido metálico?;El oxígeno;El metal;Cualquiera de los dos;Depende del caso;B
+332;¿Cuál es el nombre tradicional del MnO₂ cuando el manganeso tiene número de oxidación +4?;Óxido manganoso;Óxido mangánico;Anhídrido manganoso;Dióxido de manganeso;C
+333;¿Qué porcentaje en masa de la corteza terrestre constituye el oxígeno aproximadamente?;21%;30%;50%;78%;C
+334;¿Cuál es el nombre Stock del Co₃O₄?;Óxido de cobalto (II);Óxido de cobalto (III);Óxido de cobalto (II) y (III);Tetraóxido de cobalto;C
+335;¿Qué prefijo indica 7 átomos en la nomenclatura IUPAC?;Penta;Hexa;Hepta;Octa;C
